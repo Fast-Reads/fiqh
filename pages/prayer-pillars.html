@@ -1,0 +1,1674 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>أركان الصلاة وواجباتها | سجود السهو - Prayer: Pillars, Obligations & Sujood As-Sahw</title>
+    <meta name="description" content="الفرق بين أركان الصلاة وواجبات الصلاة وأحكام سجود السهو - من كتاب دليل الطالب والشرح الممتع على زاد المستقنع">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Inter:wght@300;400;500;600;700&family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        /* ======================================
+           PAGE-SPECIFIC STYLES: PRAYER PILLARS
+           ====================================== */
+
+        /* --- Override body for full RTL Arabic --- */
+        body {
+            font-family: 'Noto Naskh Arabic', 'Amiri', serif;
+            direction: rtl;
+            text-align: right;
+        }
+
+        /* --- Color Variables for this page --- */
+        :root {
+            --accent-blue: #2980b9;
+            --accent-blue-light: #ebf5fb;
+            --accent-blue-dark: #1a5276;
+            --accent-blue-border: #aed6f1;
+            --pillar-green: #1e8449;
+            --pillar-green-light: #eafaf1;
+            --pillar-green-border: #82e0aa;
+            --obligation-amber: #b7950b;
+            --obligation-amber-light: #fef9e7;
+            --obligation-amber-border: #f9e79f;
+        }
+
+        /* --- Navbar Overrides for RTL --- */
+        .navbar {
+            position: sticky;
+            top: 0;
+            z-index: 200;
+            background: #fff;
+            border-bottom: 1px solid #e0e6e8;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+        }
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 60px;
+            direction: ltr;
+        }
+        .nav-brand {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            text-decoration: none;
+            color: #1a535c;
+            font-family: 'Inter', sans-serif;
+            font-weight: 700;
+            font-size: 1.1rem;
+        }
+        .brand-icon {
+            font-size: 1.5rem;
+            color: #c9a84c;
+        }
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 4px;
+            margin: 0;
+            padding: 0;
+        }
+        .nav-links a {
+            display: inline-block;
+            padding: 8px 16px;
+            text-decoration: none;
+            color: #555;
+            font-family: 'Inter', sans-serif;
+            font-size: 0.88rem;
+            font-weight: 500;
+            border-radius: 8px;
+            transition: all 0.2s;
+        }
+        .nav-links a:hover {
+            background: #e6f3f5;
+            color: #1a535c;
+            text-decoration: none;
+        }
+        .nav-links a.active {
+            background: #ebf5fb;
+            color: #2980b9;
+            font-weight: 600;
+        }
+        .menu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            cursor: pointer;
+            padding: 8px;
+            flex-direction: column;
+            gap: 5px;
+        }
+        .menu-toggle span {
+            display: block;
+            width: 22px;
+            height: 2px;
+            background: #333;
+            border-radius: 2px;
+            transition: 0.3s;
+        }
+
+        /* --- Hero Section --- */
+        .page-hero {
+            background: linear-gradient(135deg, #1a5276 0%, #2980b9 50%, #1a535c 80%, #c9a84c 100%);
+            color: white;
+            padding: 100px 20px 70px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        .page-hero::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background: url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.04'%3E%3Cpath d='M40 0l40 40-40 40L0 40zm0 10L10 40l30 30 30-30z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E") repeat;
+            animation: patternDrift 60s linear infinite;
+        }
+        @keyframes patternDrift {
+            from { background-position: 0 0; }
+            to { background-position: 80px 80px; }
+        }
+        .page-hero::after {
+            content: '';
+            position: absolute;
+            bottom: 0; left: 0; right: 0;
+            height: 80px;
+            background: linear-gradient(to top, var(--color-cream, #fdf6e3), transparent);
+        }
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            max-width: 850px;
+            margin: 0 auto;
+        }
+        .page-hero .content-ar,
+        .section-header .content-ar {
+            text-align: center;
+        }
+        .hero-content .bismillah {
+            font-family: 'Amiri', serif;
+            font-size: 2.2rem;
+            color: #c9a84c;
+            margin-bottom: 24px;
+            opacity: 0.9;
+        }
+        .hero-content h1 {
+            font-family: 'Noto Naskh Arabic', 'Amiri', serif;
+            font-size: 2.8rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+            line-height: 1.6;
+            color: white;
+            border: none;
+            padding: 0;
+        }
+        .hero-content .subtitle-en {
+            font-family: 'Inter', sans-serif;
+            font-size: 1.3rem;
+            color: #aed6f1;
+            display: block;
+            margin-bottom: 16px;
+            direction: ltr;
+            letter-spacing: -0.3px;
+        }
+        .hero-content .hero-desc {
+            font-family: 'Noto Naskh Arabic', 'Amiri', serif;
+            font-size: 1.15rem;
+            opacity: 0.85;
+            max-width: 640px;
+            margin: 0 auto;
+            line-height: 2;
+        }
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(41, 128, 185, 0.25);
+            border: 1px solid rgba(174, 214, 241, 0.4);
+            color: #aed6f1;
+            padding: 8px 22px;
+            border-radius: 30px;
+            font-size: 0.9rem;
+            font-weight: 500;
+            margin-top: 22px;
+            letter-spacing: 0.3px;
+        }
+
+        /* --- Breadcrumb --- */
+        .breadcrumb-bar {
+            background: #f0f4f5;
+            padding: 14px 20px;
+            font-size: 0.9rem;
+            border-bottom: 1px solid #e0e6e8;
+            direction: rtl;
+        }
+        .breadcrumb-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+        .breadcrumb-inner a {
+            color: #1a535c;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.2s;
+        }
+        .breadcrumb-inner a:hover { color: #2980b9; text-decoration: none; }
+        .breadcrumb-inner .sep { color: #aaa; font-size: 0.8rem; }
+        .breadcrumb-inner .current { color: #888; font-weight: 400; }
+
+        /* --- Main Container --- */
+        .main-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px 20px 60px;
+        }
+
+        /* --- Section Headers --- */
+        .section-header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding-bottom: 20px;
+            border-bottom: 2px solid var(--accent-blue-border);
+        }
+        .section-header h2 {
+            font-family: 'Noto Naskh Arabic', 'Amiri', serif;
+            font-size: 2rem;
+            color: var(--accent-blue-dark);
+            margin-bottom: 8px;
+            border: none;
+            padding: 0;
+            line-height: 1.7;
+        }
+        .section-header .section-subtitle {
+            font-size: 1rem;
+            color: #5a5a5a;
+            line-height: 1.8;
+        }
+        .section-header .section-number {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--accent-blue), var(--accent-blue-dark));
+            color: white;
+            font-family: 'Inter', sans-serif;
+            font-size: 1.1rem;
+            font-weight: 700;
+            margin-bottom: 16px;
+            box-shadow: 0 3px 12px rgba(41, 128, 185, 0.3);
+        }
+
+        /* --- Two-Column Layout --- */
+        .columns-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin-bottom: 50px;
+        }
+
+        /* --- Pillar / Obligation Card --- */
+        .ruling-card {
+            background: white;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+            border: 1px solid #e8ecef;
+            transition: box-shadow 0.3s, transform 0.3s;
+        }
+        .ruling-card:hover {
+            box-shadow: 0 6px 24px rgba(0,0,0,0.1);
+            transform: translateY(-2px);
+        }
+        .ruling-card__header {
+            padding: 30px 32px 22px;
+            position: relative;
+        }
+        .ruling-card--pillars .ruling-card__header {
+            background: linear-gradient(135deg, var(--pillar-green-light), #d5f5e3);
+            border-bottom: 3px solid var(--pillar-green-border);
+        }
+        .ruling-card--obligations .ruling-card__header {
+            background: linear-gradient(135deg, var(--obligation-amber-light), #fcf3cf);
+            border-bottom: 3px solid var(--obligation-amber-border);
+        }
+        .ruling-card__header .card-badge {
+            display: inline-block;
+            padding: 4px 14px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            margin-bottom: 12px;
+        }
+        .ruling-card--pillars .card-badge {
+            background: var(--pillar-green);
+            color: white;
+        }
+        .ruling-card--obligations .card-badge {
+            background: var(--obligation-amber);
+            color: white;
+        }
+        .ruling-card__header h3 {
+            font-family: 'Noto Naskh Arabic', 'Amiri', serif;
+            font-size: 1.5rem;
+            color: #2d2d2d;
+            margin-bottom: 10px;
+            line-height: 1.7;
+        }
+        .ruling-card__header .source-note {
+            font-size: 0.88rem;
+            color: #777;
+            line-height: 1.8;
+        }
+        .ruling-card__body {
+            padding: 24px 30px 30px;
+        }
+
+        /* --- Numbered List --- */
+        .ruling-list {
+            list-style: none;
+            padding: 0;
+            margin: 0 0 28px 0;
+            counter-reset: ruling-counter;
+        }
+        .ruling-list li {
+            counter-increment: ruling-counter;
+            display: flex;
+            align-items: baseline;
+            gap: 16px;
+            padding: 16px 0;
+            border-bottom: 1px solid #eceef0;
+            font-size: 1.08rem;
+            line-height: 1.75;
+            margin: 0;
+        }
+        .ruling-list li:last-child {
+            border-bottom: none;
+        }
+        .ruling-list li::before {
+            content: counter(ruling-counter, arabic-indic);
+            flex-shrink: 0;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            font-family: 'Inter', sans-serif;
+            font-size: 0.82rem;
+            font-weight: 700;
+            color: white;
+        }
+        .ruling-card--pillars .ruling-list li::before {
+            background: linear-gradient(135deg, var(--pillar-green), #27ae60);
+            box-shadow: 0 2px 6px rgba(30, 132, 73, 0.25);
+        }
+        .ruling-card--obligations .ruling-list li::before {
+            background: linear-gradient(135deg, var(--obligation-amber), #d4ac0d);
+            box-shadow: 0 2px 6px rgba(183, 149, 11, 0.25);
+        }
+
+        /* --- Ruling Note Boxes --- */
+        .ruling-note {
+            border-radius: 12px;
+            padding: 22px 26px;
+            margin: 24px 0;
+            border-right: 4px solid;
+            border-left: none;
+        }
+        .ruling-note--critical {
+            background: #fdedec;
+            border-right-color: #e74c3c;
+        }
+        .ruling-note--critical .ruling-note__title {
+            color: #c0392b;
+        }
+        .ruling-note--info {
+            background: var(--accent-blue-light);
+            border-right-color: var(--accent-blue);
+        }
+        .ruling-note--info .ruling-note__title {
+            color: var(--accent-blue-dark);
+        }
+        .ruling-note--scholarly {
+            background: #fef9e7;
+            border-right-color: #c9a84c;
+        }
+        .ruling-note--scholarly .ruling-note__title {
+            color: #7d6608;
+        }
+        .ruling-note__title {
+            font-size: 1rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .ruling-note__title .icon {
+            font-size: 1.2rem;
+        }
+        .ruling-note__text {
+            font-size: 1rem;
+            line-height: 2;
+            color: #444;
+        }
+        .ruling-note__text p {
+            margin-bottom: 10px;
+            max-width: none;
+        }
+        .ruling-note__text p:last-child {
+            margin-bottom: 0;
+        }
+
+        /* --- Detailed Ruling Items --- */
+        .detail-list {
+            list-style: none;
+            padding: 0;
+            margin: 16px 0 0 0;
+        }
+        .detail-list li {
+            position: relative;
+            padding: 14px 20px 14px 0;
+            padding-right: 24px;
+            margin-bottom: 8px;
+            background: #f6f8fa;
+            border-radius: 10px;
+            font-size: 0.98rem;
+            line-height: 2;
+            border: 1px solid #e2e6ea;
+        }
+        .detail-list li::before {
+            content: '';
+            position: absolute;
+            right: 0;
+            top: 0;
+            bottom: 0;
+            width: 4px;
+            border-radius: 0 10px 10px 0;
+        }
+        .ruling-card--pillars .detail-list li::before {
+            background: var(--pillar-green);
+        }
+        .ruling-card--obligations .detail-list li::before {
+            background: var(--obligation-amber);
+        }
+
+        /* --- Scenario Boxes (3 states) --- */
+        .scenario-box {
+            background: #f8fafb;
+            border: 1px solid #e4e8eb;
+            border-radius: 12px;
+            padding: 20px 24px;
+            margin: 18px 0;
+        }
+        .scenario-box__label {
+            font-size: 0.92rem;
+            font-weight: 700;
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .scenario-box__label .state-num {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 26px;
+            height: 26px;
+            border-radius: 50%;
+            font-family: 'Inter', sans-serif;
+            font-size: 0.75rem;
+            font-weight: 700;
+            color: white;
+        }
+        .scenario-box--one .state-num { background: var(--pillar-green); }
+        .scenario-box--two .state-num { background: var(--accent-blue); }
+        .scenario-box--three .state-num { background: #8e44ad; }
+        .scenario-box__label .state-text {
+            color: #333;
+        }
+        .scenario-box__content {
+            font-size: 1rem;
+            line-height: 2;
+            color: #444;
+        }
+
+        /* =============================================
+           SECTION 2: SUJOOD AS-SAHW
+           ============================================= */
+        .sujood-section {
+            margin-top: 60px;
+            padding-top: 40px;
+            border-top: 2px solid var(--accent-blue-border);
+        }
+
+        /* --- Scenario Cards --- */
+        .scenario-cards {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 34px;
+            margin-top: 36px;
+        }
+        .scenario-card {
+            background: white;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+            border: 1px solid #e8ecef;
+            transition: box-shadow 0.3s, transform 0.3s;
+        }
+        .scenario-card:hover {
+            box-shadow: 0 6px 24px rgba(0,0,0,0.1);
+            transform: translateY(-2px);
+        }
+        .scenario-card__header {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+            padding: 24px 30px;
+            border-bottom: 2px solid #eef1f4;
+        }
+        .scenario-card__badge {
+            flex-shrink: 0;
+            width: 56px;
+            height: 56px;
+            border-radius: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Inter', sans-serif;
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: white;
+            box-shadow: 0 4px 14px rgba(0,0,0,0.15);
+        }
+        .scenario-card--1 .scenario-card__badge {
+            background: linear-gradient(135deg, var(--accent-blue), #3498db);
+        }
+        .scenario-card--1 .scenario-card__header {
+            background: linear-gradient(135deg, var(--accent-blue-light), #d6eaf8);
+        }
+        .scenario-card--2 .scenario-card__badge {
+            background: linear-gradient(135deg, #8e44ad, #a569bd);
+        }
+        .scenario-card--2 .scenario-card__header {
+            background: linear-gradient(135deg, #f4ecf7, #e8daef);
+        }
+        .scenario-card--3 .scenario-card__badge {
+            background: linear-gradient(135deg, var(--pillar-green), #27ae60);
+        }
+        .scenario-card--3 .scenario-card__header {
+            background: linear-gradient(135deg, var(--pillar-green-light), #d5f5e3);
+        }
+        .scenario-card__title {
+            font-family: 'Noto Naskh Arabic', 'Amiri', serif;
+            font-size: 1.25rem;
+            font-weight: 700;
+            line-height: 1.8;
+            color: #2d2d2d;
+        }
+        .scenario-card__body {
+            padding: 26px 30px 30px;
+        }
+        .scenario-card__text {
+            font-size: 1.05rem;
+            line-height: 2.1;
+            color: #444;
+            margin-bottom: 20px;
+        }
+        .scenario-card__text:last-child {
+            margin-bottom: 0;
+        }
+
+        /* --- Sub-case Visual Cards (Before/After Tasleem) --- */
+        .sub-cases-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+            margin: 20px 0 8px;
+        }
+        .sub-case {
+            border-radius: 14px;
+            padding: 0;
+            margin: 0;
+            border: 1px solid #e8ecef;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+        .sub-case__header {
+            padding: 16px 20px;
+            display: flex;
+            align-items: center;
+            gap: 14px;
+        }
+        .sub-case--before .sub-case__header {
+            background: linear-gradient(135deg, #eaf7ee, #d5f5e3);
+        }
+        .sub-case--after .sub-case__header {
+            background: linear-gradient(135deg, #fdf2e9, #fdebd0);
+        }
+        .sub-case__icon-wrap {
+            width: 42px;
+            height: 42px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+        .sub-case--before .sub-case__icon-wrap {
+            background: linear-gradient(135deg, var(--pillar-green), #27ae60);
+            box-shadow: 0 3px 10px rgba(30, 132, 73, 0.3);
+        }
+        .sub-case--after .sub-case__icon-wrap {
+            background: linear-gradient(135deg, #e67e22, #d35400);
+            box-shadow: 0 3px 10px rgba(230, 126, 34, 0.3);
+        }
+        .sub-case__icon-wrap svg {
+            width: 20px;
+            height: 20px;
+        }
+        .sub-case__label {
+            font-size: 1rem;
+            font-weight: 700;
+            line-height: 1.6;
+        }
+        .sub-case--before .sub-case__label {
+            color: #1a6b3a;
+        }
+        .sub-case--after .sub-case__label {
+            color: #b34700;
+        }
+        /* Flow Diagram */
+        .sub-case__flow {
+            display: flex;
+            align-items: center;
+            padding: 10px 20px;
+            background: #f8fafb;
+            border-top: 1px solid #eef1f4;
+            border-bottom: 1px solid #eef1f4;
+        }
+        .sub-case__flow-step {
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.78rem;
+            font-weight: 600;
+            color: #888;
+            white-space: nowrap;
+            background: white;
+            border: 1px solid #e8ecef;
+        }
+        .sub-case__flow-step--active {
+            color: white;
+            border-color: transparent;
+        }
+        .sub-case--before .sub-case__flow-step--active {
+            background: var(--pillar-green);
+        }
+        .sub-case--after .sub-case__flow-step--active {
+            background: #e67e22;
+        }
+        .sub-case__flow-connector {
+            flex: 1;
+            height: 2px;
+            min-width: 10px;
+            background: #ddd;
+        }
+        .sub-case__body {
+            padding: 16px 20px;
+        }
+        .sub-case__text {
+            font-size: 0.95rem;
+            line-height: 2;
+            color: #444;
+            margin: 0;
+        }
+
+        /* --- Reference / Attribution --- */
+        .attribution {
+            text-align: center;
+            margin-top: 50px;
+            padding: 24px;
+            background: linear-gradient(135deg, var(--accent-blue-light), #d6eaf8);
+            border-radius: 14px;
+            border: 1px solid var(--accent-blue-border);
+        }
+        .attribution p {
+            font-size: 1.05rem;
+            color: var(--accent-blue-dark);
+            line-height: 2;
+            max-width: none;
+            margin: 0;
+        }
+        .attribution .ref-icon {
+            font-size: 1.4rem;
+            margin-bottom: 8px;
+            display: block;
+        }
+
+        /* --- Footer --- */
+        .page-footer {
+            background: #133e45;
+            color: rgba(255,255,255,0.75);
+            text-align: center;
+            padding: 40px 20px;
+            margin-top: 60px;
+        }
+        .page-footer .footer-brand {
+            font-family: 'Amiri', serif;
+            font-size: 1.5rem;
+            color: #c9a84c;
+            margin-bottom: 8px;
+        }
+        .page-footer p {
+            font-size: 0.9rem;
+            max-width: none;
+            margin-bottom: 4px;
+        }
+        .page-footer .dua {
+            font-family: 'Amiri', serif;
+            font-size: 1.1rem;
+            color: #c9a84c;
+            opacity: 0.7;
+            margin-top: 16px;
+        }
+
+        /* --- Back to Top --- */
+        .back-to-top-btn {
+            position: fixed;
+            bottom: 24px;
+            left: 24px;
+            right: auto;
+            z-index: 200;
+            width: 48px;
+            height: 48px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: var(--accent-blue);
+            color: white;
+            border: none;
+            border-radius: 50%;
+            cursor: pointer;
+            box-shadow: 0 4px 16px rgba(41, 128, 185, 0.35);
+            opacity: 0;
+            visibility: hidden;
+            transform: translateY(16px);
+            transition: opacity 0.3s, visibility 0.3s, transform 0.3s, background 0.2s;
+            font-size: 1.3rem;
+        }
+        .back-to-top-btn.visible {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+        }
+        .back-to-top-btn:hover {
+            background: var(--accent-blue-dark);
+            transform: translateY(-2px);
+        }
+
+        /* --- Divider Ornament --- */
+        .ornament-divider {
+            text-align: center;
+            margin: 40px 0;
+            color: var(--accent-blue-border);
+            font-size: 1.2rem;
+            letter-spacing: 0.5em;
+        }
+
+        /* =============================================
+           RESPONSIVE
+           ============================================= */
+        @media (max-width: 900px) {
+            .columns-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 60px;
+                left: 0;
+                right: 0;
+                background: white;
+                flex-direction: column;
+                padding: 12px 20px;
+                border-bottom: 1px solid #e0e6e8;
+                box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+            }
+            .nav-links.show {
+                display: flex;
+            }
+            .menu-toggle {
+                display: flex;
+            }
+            .page-hero {
+                padding: 80px 16px 50px;
+            }
+            .hero-content h1 {
+                font-size: 2rem;
+            }
+            .hero-content .subtitle-en {
+                font-size: 1rem;
+            }
+            .section-header h2 {
+                font-size: 1.5rem;
+            }
+            .ruling-card__header {
+                padding: 20px;
+            }
+            .ruling-card__body {
+                padding: 18px 20px 24px;
+            }
+            .ruling-card__header h3 {
+                font-size: 1.25rem;
+            }
+            .scenario-card__header {
+                padding: 18px 20px;
+                gap: 12px;
+            }
+            .scenario-card__badge {
+                width: 44px;
+                height: 44px;
+                font-size: 1.2rem;
+                border-radius: 12px;
+            }
+            .scenario-card__body {
+                padding: 20px;
+            }
+            .sub-cases-grid {
+                grid-template-columns: 1fr;
+            }
+            .main-container {
+                padding: 28px 14px 40px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero-content h1 {
+                font-size: 1.6rem;
+            }
+            .hero-content .bismillah {
+                font-size: 1.6rem;
+            }
+            .ruling-list li {
+                font-size: 0.95rem;
+                gap: 10px;
+            }
+            .ruling-list li::before {
+                width: 28px;
+                height: 28px;
+                font-size: 0.72rem;
+            }
+        }
+
+        /* --- Language Switch (navbar pill) --- */
+        .lang-switch {
+            display: inline-flex;
+            align-items: center;
+            border: 2px solid #ddd;
+            border-radius: 50px;
+            overflow: hidden;
+            background: #fff;
+            margin-left: 16px;
+        }
+        .lang-switch button {
+            border: none;
+            background: transparent;
+            padding: 6px 16px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.25s;
+            color: #666;
+        }
+        .lang-switch button.active {
+            background: var(--accent-blue);
+            color: #fff;
+        }
+        .lang-switch button:first-child {
+            border-radius: 50px 0 0 50px;
+        }
+        .lang-switch button:last-child {
+            border-radius: 0 50px 50px 0;
+            font-family: 'Noto Naskh Arabic', 'Amiri', serif;
+            font-size: 0.95rem;
+        }
+
+        /* --- Language Display Rules --- */
+        body.lang-en .content-ar { display: none !important; }
+        body.lang-ar .content-en { display: none !important; }
+        body.lang-en .content-en { display: block !important; }
+        body.lang-ar .content-ar { display: block !important; }
+        body.lang-en span.content-en { display: inline !important; }
+        body.lang-ar span.content-ar { display: inline !important; }
+        body.lang-ar .lang-switch { margin-left: 0; margin-right: 16px; }
+
+        /* --- English mode LTR overrides --- */
+        body.lang-en {
+            font-family: 'Inter', sans-serif;
+            direction: ltr;
+            text-align: left;
+        }
+        body.lang-en .ruling-note {
+            border-right: none;
+            border-left: 4px solid;
+        }
+        body.lang-en .ruling-note--critical { border-left-color: #e74c3c; }
+        body.lang-en .ruling-note--info { border-left-color: var(--accent-blue); }
+        body.lang-en .ruling-note--scholarly { border-left-color: #c9a84c; }
+        body.lang-en .sub-case__flow {
+            direction: ltr;
+        }
+        body.lang-en .detail-list li {
+            padding-right: 0;
+            padding-left: 24px;
+        }
+        body.lang-en .detail-list li::before {
+            right: auto;
+            left: 0;
+        }
+        body.lang-en .breadcrumb-bar { direction: ltr; }
+        body.lang-en .ruling-list li::before {
+            content: counter(ruling-counter);
+        }
+
+        /* --- Animations --- */
+        .fade-up {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s ease, transform 0.6s ease;
+        }
+        .fade-up.visible-anim {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body class="lang-ar">
+    <!-- ============== NAVIGATION ============== -->
+    <nav class="navbar">
+        <div class="navbar__inner">
+            <a href="../index.html" class="navbar__logo">
+                <span class="navbar__logo-icon">ف</span>
+                <span class="navbar__logo-text">Fiqh <span>Topics</span></span>
+            </a>
+            <button id="menu-toggle" class="navbar__toggle" aria-label="Toggle menu">
+                <span class="navbar__toggle-bar"></span>
+                <span class="navbar__toggle-bar"></span>
+                <span class="navbar__toggle-bar"></span>
+            </button>
+            <ul id="nav-links" class="navbar__menu">
+                <li><a href="../index.html" class="navbar__link"><span class="content-en">Home</span><span class="content-ar">الرئيسية</span></a></li>
+                <li><a href="tahreej.html" class="navbar__link"><span class="content-en">Tahreej</span><span class="content-ar">التحريج</span></a></li>
+                <li><a href="traveller-prayer.html" class="navbar__link"><span class="content-en">Traveller Prayer</span><span class="content-ar">صلاة المسافر</span></a></li>
+                <li><a href="istikhara.html" class="navbar__link"><span class="content-en">Istikhara</span><span class="content-ar">الاستخارة</span></a></li>
+                <li><a href="fasting.html" class="navbar__link"><span class="content-en">Fasting</span><span class="content-ar">الصيام</span></a></li>
+                <li><a href="prayer-pillars.html" class="navbar__link active"><span class="content-en">Prayer</span><span class="content-ar">الصلاة</span></a></li>
+            </ul>
+            <div class="lang-switch" id="lang-switch">
+                <button data-lang="en">English</button>
+                <button class="active" data-lang="ar">&#1575;&#1604;&#1593;&#1585;&#1576;&#1610;&#1577;</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ============== HERO ============== -->
+    <section class="page-hero">
+        <div class="hero-content">
+            <div class="bismillah">&#65010;</div>
+            <div class="content-ar">
+                <h1>الفرق بين أركان الصلاة وواجباتها | سجود السهو</h1>
+                <span class="subtitle-en">Prayer: Pillars, Obligations &amp; Sujood As-Sahw</span>
+                <p class="hero-desc">دراسة تفصيلية لأركان الصلاة الأربعة عشر وواجباتها الثمانية وأحكام سجود السهو وحالات المأموم مع الإمام</p>
+                <div class="hero-badge">موضوعان رئيسيان &middot; أحكام فقهية</div>
+            </div>
+            <div class="content-en">
+                <h1 style="font-family:'Inter',sans-serif; letter-spacing:-0.02em;">Prayer: Pillars, Obligations &amp; Sujood As-Sahw</h1>
+                <span class="subtitle-en" style="color:#c9a84c; direction:ltr;">أركان الصلاة وواجباتها وسجود السهو</span>
+                <p class="hero-desc" style="font-family:'Inter',sans-serif; direction:ltr; text-align:center;">A detailed study of the fourteen pillars of prayer, its eight obligations, and the rulings of Sujood As-Sahw (prostration of forgetfulness) with scenarios for the follower behind the Imam.</p>
+                <div class="hero-badge" style="direction:ltr;">2 Main Topics &middot; Fiqh Rulings</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============== BREADCRUMB ============== -->
+    <div class="breadcrumb-bar">
+        <div class="breadcrumb-inner">
+            <div class="content-ar">
+                <a href="../index.html">الرئيسية</a>
+                <span class="sep">/</span>
+                <a href="../index.html">مواضيع فقهية</a>
+                <span class="sep">/</span>
+                <span class="current">أركان الصلاة وواجباتها</span>
+            </div>
+            <div class="content-en" style="direction:ltr; display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
+                <a href="../index.html">Home</a>
+                <span class="sep">/</span>
+                <a href="../index.html">Fiqh Topics</a>
+                <span class="sep">/</span>
+                <span class="current">Prayer Pillars &amp; Obligations</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============== MAIN CONTENT ============== -->
+    <main class="main-container">
+
+        <!-- ================================================
+             SECTION 1: PILLARS vs OBLIGATIONS
+             ================================================ -->
+        <section id="section-1" class="fade-up">
+            <div class="section-header">
+                <div class="content-ar">
+                    <span class="section-number">&#1633;</span>
+                    <h2>الفرق بين أركان الصلاة وواجبات الصلاة</h2>
+                    <p class="section-subtitle">ما الفرق بين الركن والواجب في الصلاة وما يترتب على ترك كل منهما</p>
+                </div>
+                <div class="content-en" style="direction:ltr; text-align:center;">
+                    <span class="section-number">1</span>
+                    <h2 style="font-family:'Inter',sans-serif;">The Difference Between Pillars and Obligations of Prayer</h2>
+                    <p class="section-subtitle">What is the difference between a pillar (Rukn) and an obligation (Wajib) in prayer, and the consequences of leaving each</p>
+                </div>
+            </div>
+
+            <div class="columns-grid">
+
+                <!-- ====== COLUMN A: PILLARS ====== -->
+                <div class="ruling-card ruling-card--pillars fade-up">
+                    <div class="ruling-card__header">
+                        <div class="content-ar">
+                            <span class="card-badge">الأركان</span>
+                            <h3>أركان الصلاة أربعة عشر ركناً</h3>
+                            <p class="source-note">من كتاب دليل الطالب وهو مختصر معتمد عند فقهاء الحنابلة</p>
+                        </div>
+                        <div class="content-en" style="direction:ltr; text-align:left;">
+                            <span class="card-badge">Pillars</span>
+                            <h3 style="font-family:'Inter',sans-serif;">The Fourteen Pillars of Prayer</h3>
+                            <p class="source-note">From the book Daleel At-Talib, an authoritative summary in the Hanbali school of Fiqh</p>
+                        </div>
+                    </div>
+                    <div class="ruling-card__body">
+                        <div class="content-ar">
+                            <ol class="ruling-list">
+                                <li>القيام</li>
+                                <li>تكبيرة الإحرام</li>
+                                <li>قراءة الفاتحة</li>
+                                <li>الركوع</li>
+                                <li>الرفع منه</li>
+                                <li>السجود على الأعضاء السبعة</li>
+                                <li>الرفع منه</li>
+                                <li>الجلسة بين السجدتين</li>
+                                <li>الطمأنينة في جميع الأركان</li>
+                                <li>الترتيب</li>
+                                <li>التشهد الأخير</li>
+                                <li>الجلوس له</li>
+                                <li>الصلاة على النبي &#65018;</li>
+                                <li>التسليمتان</li>
+                            </ol>
+
+                            <div class="ruling-note ruling-note--critical">
+                                <div class="ruling-note__title">
+                                    <span class="icon">&#9888;</span>
+                                    حكم ترك الركن
+                                </div>
+                                <div class="ruling-note__text">
+                                    <p><strong>من ترك ركناً من أركان الصلاة عمداً أبطلت صلاته.</strong></p>
+                                    <p>من ترك ركناً من أركان الصلاة فلابد أن يأتي به لتتم صلاته ولا يكتفيه سجود السهو.</p>
+                                </div>
+                            </div>
+
+                            <div class="ruling-note ruling-note--scholarly">
+                                <div class="ruling-note__title">
+                                    <span class="icon">&#128218;</span>
+                                    التفصيل في أحكام نسيان الركن
+                                </div>
+                                <div class="ruling-note__text">
+                                    <ul class="detail-list">
+                                        <li>فإن ذكره قبل الوصول إلى موضعه من الركعة التالية فإنه يرجع إلى السجود من نفس الركعة ويتدارك فيه قراءة الركعة... ثم يسجد للسهو</li>
+                                        <li>وإن كان بعض الفقهاء يقولون: إذا نسي ركناً وشرع في الركعة التالية الراجح عنه بقى ما سبق</li>
+                                        <li>وإن ذكر بعض الفقهاء المنسي بعد الوصول إلى موضعه من الركعة التالية ألغى الركعة الناقصة وجعل هذه محلها... وعليه صلاته صحيحة</li>
+                                        <li>وإن كان نسي الركوع الأول ثم تذكر عند ركوع الثانية ألغيت الركعة الأولى وتحتسب التالية وتنبني عليه</li>
+                                        <li>إن كان لم يذكر الركعة إلا بعد السلام من صلاته أو بعد ركعة كاملة ألغيت تلك الركعة الناقصة... الأصل عدم فعله أو قوله</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="content-en" style="direction:ltr; text-align:left;">
+                            <ol class="ruling-list">
+                                <li>Standing (Al-Qiyam)</li>
+                                <li>The opening Takbeer (Takbeerat Al-Ihram)</li>
+                                <li>Reciting Al-Fatihah</li>
+                                <li>Bowing (Rukoo')</li>
+                                <li>Rising from bowing</li>
+                                <li>Prostrating on the seven limbs</li>
+                                <li>Rising from prostration</li>
+                                <li>Sitting between the two prostrations</li>
+                                <li>Tranquility (Tuma'neenah) in all pillars</li>
+                                <li>Performing them in order (At-Tarteeb)</li>
+                                <li>The final Tashahhud</li>
+                                <li>Sitting for the final Tashahhud</li>
+                                <li>Sending blessings upon the Prophet &#65018;</li>
+                                <li>The two Tasleems (saying As-Salaamu Alaykum)</li>
+                            </ol>
+
+                            <div class="ruling-note ruling-note--critical">
+                                <div class="ruling-note__title">
+                                    <span class="icon">&#9888;</span>
+                                    Ruling on Leaving a Pillar
+                                </div>
+                                <div class="ruling-note__text">
+                                    <p><strong>Whoever deliberately leaves a pillar of prayer, his prayer is invalid.</strong></p>
+                                    <p>Whoever leaves a pillar of prayer must perform it for the prayer to be complete; Sujood As-Sahw (prostration of forgetfulness) alone is not sufficient.</p>
+                                </div>
+                            </div>
+
+                            <div class="ruling-note ruling-note--scholarly">
+                                <div class="ruling-note__title">
+                                    <span class="icon">&#128218;</span>
+                                    Details on Forgetting a Pillar
+                                </div>
+                                <div class="ruling-note__text">
+                                    <ul class="detail-list">
+                                        <li>If he remembers before reaching its position in the next rak'ah, he returns and completes the pillar in the same rak'ah, then performs Sujood As-Sahw.</li>
+                                        <li>Some scholars say: if he forgot a pillar and began the next rak'ah, the stronger opinion is that what preceded remains valid.</li>
+                                        <li>If he remembers the missed pillar after reaching its position in the next rak'ah, the incomplete rak'ah is nullified and this one takes its place, and the prayer is valid.</li>
+                                        <li>If he forgot the first rukoo' and remembered at the rukoo' of the second rak'ah, the first rak'ah is nullified and the next one is counted instead.</li>
+                                        <li>If he did not remember until after the tasleem or after a full rak'ah, the incomplete rak'ah is nullified. The default is that the act or statement was not performed.</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ====== COLUMN B: OBLIGATIONS ====== -->
+                <div class="ruling-card ruling-card--obligations fade-up">
+                    <div class="ruling-card__header">
+                        <div class="content-ar">
+                            <span class="card-badge">الواجبات</span>
+                            <h3>واجبات الصلاة ثمانية</h3>
+                            <p class="source-note">من كتاب دليل الطالب وهو مختصر معتمد عند فقهاء الحنابلة</p>
+                        </div>
+                        <div class="content-en" style="direction:ltr; text-align:left;">
+                            <span class="card-badge">Obligations</span>
+                            <h3 style="font-family:'Inter',sans-serif;">The Eight Obligations of Prayer</h3>
+                            <p class="source-note">From the book Daleel At-Talib, an authoritative summary in the Hanbali school of Fiqh</p>
+                        </div>
+                    </div>
+                    <div class="ruling-card__body">
+                        <div class="content-ar">
+                            <ol class="ruling-list">
+                                <li>التكبيرات غير تكبيرة الإحرام</li>
+                                <li>قول سمع الله لمن حمده (للإمام والمنفرد)</li>
+                                <li>قول ربنا ولك الحمد</li>
+                                <li>قول سبحان ربي العظيم في الركوع</li>
+                                <li>قول سبحان ربي الأعلى في السجود</li>
+                                <li>قول رب اغفر لي بين السجدتين</li>
+                                <li>التشهد الأول</li>
+                                <li>الجلوس للتشهد الأول</li>
+                            </ol>
+
+                            <div class="ruling-note ruling-note--critical">
+                                <div class="ruling-note__title">
+                                    <span class="icon">&#9888;</span>
+                                    حكم ترك الواجب
+                                </div>
+                                <div class="ruling-note__text">
+                                    <p><strong>من ترك واجباً من واجبات الصلاة عمداً أبطلت صلاته.</strong></p>
+                                    <p>من ترك واجباً سهواً لا يعصيه لسجود السهو قبل السلام.</p>
+                                </div>
+                            </div>
+
+                            <div class="ruling-note ruling-note--info">
+                                <div class="ruling-note__title">
+                                    <span class="icon">&#128161;</span>
+                                    تفصيل حكم الشك والنسيان
+                                </div>
+                                <div class="ruling-note__text">
+                                    <p>إذا شك في تركه فهو مخير ما لم يسجد السهو لأنه لا لأنه لا ولا عليه.</p>
+                                    <p>فإن قارب موضعه أتى به لا لأنه واجب فلا شيء عليه.</p>
+                                    <p><strong>مثال:</strong> من نسى قال في الركوع سبحان ربي الأعلى بدلاً من سبحان ربي العظيم.</p>
+                                </div>
+                            </div>
+
+                            <div class="ruling-note ruling-note--scholarly">
+                                <div class="ruling-note__title">
+                                    <span class="icon">&#128218;</span>
+                                    حالات نسيان الذكر في موضعه
+                                </div>
+                                <div class="ruling-note__text">
+                                    <div class="scenario-box scenario-box--one">
+                                        <div class="scenario-box__label">
+                                            <span class="state-num">&#1633;</span>
+                                            <span class="state-text">الحالة الأولى</span>
+                                        </div>
+                                        <div class="scenario-box__content">
+                                            أن يتذكر له بأن يأتي بالذكر موضعه قبل أن يرفع... فيقول في السجود سبحان ربي العظيم ثم يرفع من الركوع ويقول في السجود سبحان ربي الأعلى وهو في الصحيح... لا يجب عليه سجود السهو لأنه لم يترك واجباً.
+                                        </div>
+                                    </div>
+                                    <div class="scenario-box scenario-box--two">
+                                        <div class="scenario-box__label">
+                                            <span class="state-num">&#1634;</span>
+                                            <span class="state-text">الحالة الثانية</span>
+                                        </div>
+                                        <div class="scenario-box__content">
+                                            لا يتذكر أن له بأتي بالذكر موضعه إلا بعد الركوع والسجود... فهنا واجب ويحتاج سجود السهو قبل السلام لأنه ترك واجباً.
+                                        </div>
+                                    </div>
+                                    <div class="scenario-box scenario-box--three">
+                                        <div class="scenario-box__label">
+                                            <span class="state-num">&#1635;</span>
+                                            <span class="state-text">الحالة الثالثة</span>
+                                        </div>
+                                        <div class="scenario-box__content">
+                                            أن لا يتذكر له بأتي بالذكر موضعه إلا بعد فراغ الصلاة... الصلاة صحيحة والسجود باقٍ عند أحد من أهل العلم سنة ولم يسجد عليه سجود السهو لأنه ترك.
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="content-en" style="direction:ltr; text-align:left;">
+                            <ol class="ruling-list">
+                                <li>All Takbeers other than Takbeerat Al-Ihram</li>
+                                <li>Saying "Sami' Allahu liman hamidah" (for the Imam and one praying alone)</li>
+                                <li>Saying "Rabbana wa laka al-hamd"</li>
+                                <li>Saying "Subhana Rabbiyal-Adheem" in Rukoo'</li>
+                                <li>Saying "Subhana Rabbiyal-A'la" in Sujood</li>
+                                <li>Saying "Rabbi ighfir li" between the two prostrations</li>
+                                <li>The first Tashahhud</li>
+                                <li>Sitting for the first Tashahhud</li>
+                            </ol>
+
+                            <div class="ruling-note ruling-note--critical">
+                                <div class="ruling-note__title">
+                                    <span class="icon">&#9888;</span>
+                                    Ruling on Leaving an Obligation
+                                </div>
+                                <div class="ruling-note__text">
+                                    <p><strong>Whoever deliberately leaves an obligation of prayer, his prayer is invalid.</strong></p>
+                                    <p>Whoever leaves an obligation out of forgetfulness is not sinful, and it is compensated by Sujood As-Sahw before the Tasleem.</p>
+                                </div>
+                            </div>
+
+                            <div class="ruling-note ruling-note--info">
+                                <div class="ruling-note__title">
+                                    <span class="icon">&#128161;</span>
+                                    Detail on Doubt and Forgetfulness
+                                </div>
+                                <div class="ruling-note__text">
+                                    <p>If one doubts whether he left it, he has a choice as long as he has not performed Sujood As-Sahw, as there is nothing required of him.</p>
+                                    <p>If he is close to its proper position, he may perform it, because it is an obligation and there is nothing upon him.</p>
+                                    <p><strong>Example:</strong> Someone who forgot and said "Subhana Rabbiyal-A'la" in Rukoo' instead of "Subhana Rabbiyal-Adheem".</p>
+                                </div>
+                            </div>
+
+                            <div class="ruling-note ruling-note--scholarly">
+                                <div class="ruling-note__title">
+                                    <span class="icon">&#128218;</span>
+                                    Cases of Forgetting the Dhikr in its Place
+                                </div>
+                                <div class="ruling-note__text">
+                                    <div class="scenario-box scenario-box--one">
+                                        <div class="scenario-box__label">
+                                            <span class="state-num">1</span>
+                                            <span class="state-text">Case One</span>
+                                        </div>
+                                        <div class="scenario-box__content">
+                                            He remembers and says the dhikr in its proper place before moving on. For example, he says "Subhana Rabbiyal-Adheem" in Rukoo' and then "Subhana Rabbiyal-A'la" in Sujood correctly. Sujood As-Sahw is not required because he did not leave an obligation.
+                                        </div>
+                                    </div>
+                                    <div class="scenario-box scenario-box--two">
+                                        <div class="scenario-box__label">
+                                            <span class="state-num">2</span>
+                                            <span class="state-text">Case Two</span>
+                                        </div>
+                                        <div class="scenario-box__content">
+                                            He does not remember until after moving past its position (after Rukoo' and Sujood). In this case, it is an obligation that was missed, and Sujood As-Sahw is required before the Tasleem.
+                                        </div>
+                                    </div>
+                                    <div class="scenario-box scenario-box--three">
+                                        <div class="scenario-box__label">
+                                            <span class="state-num">3</span>
+                                            <span class="state-text">Case Three</span>
+                                        </div>
+                                        <div class="scenario-box__content">
+                                            He does not remember until after finishing the prayer entirely. The prayer is valid. According to some scholars, the Sujood is a Sunnah and he is not required to perform Sujood As-Sahw since the time has passed.
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div><!-- /columns-grid -->
+        </section>
+
+        <!-- Ornamental Divider -->
+        <div class="ornament-divider" aria-hidden="true">&#10022; &nbsp; &#10022; &nbsp; &#10022;</div>
+
+        <!-- ================================================
+             SECTION 2: SUJOOD AS-SAHW -MA'MOOM STATES
+             ================================================ -->
+        <section id="section-2" class="sujood-section fade-up">
+            <div class="section-header">
+                <div class="content-ar">
+                    <span class="section-number">&#1634;</span>
+                    <h2>ما هي أحوال المأموم مع الإمام في حالة سجود السهو</h2>
+                    <p class="section-subtitle">ثلاث حالات للمأموم عندما يسهو الإمام في الصلاة</p>
+                </div>
+                <div class="content-en" style="direction:ltr; text-align:center;">
+                    <span class="section-number">2</span>
+                    <h2 style="font-family:'Inter',sans-serif;">The Follower's States with the Imam in Sujood As-Sahw</h2>
+                    <p class="section-subtitle">Three scenarios for the follower when the Imam makes a mistake in prayer</p>
+                </div>
+            </div>
+
+            <div class="scenario-cards">
+
+                <!-- ====== SCENARIO 1 ====== -->
+                <div class="scenario-card scenario-card--1 fade-up">
+                    <div class="scenario-card__header">
+                        <div class="scenario-card__badge">
+                            <span class="content-ar" style="display:inline;">&#1633;</span>
+                            <span class="content-en" style="display:inline;">1</span>
+                        </div>
+                        <div class="content-ar">
+                            <div class="scenario-card__title">حالة &#1633;: المأموم أدرك جميع الصلاة مع إمامه</div>
+                        </div>
+                        <div class="content-en">
+                            <div class="scenario-card__title" style="font-family:'Inter',sans-serif; direction:ltr; text-align:left;">Scenario 1: The follower caught the entire prayer with his Imam</div>
+                        </div>
+                    </div>
+                    <div class="scenario-card__body">
+                        <div class="content-ar">
+                            <p class="scenario-card__text">
+                                إذا أدرك المأموم جميع الصلاة مع إمامه فسها الإمام وسجد للسهو فإنه يلزمه متابعته سواء كان السجود قبل السلام أو بعده.
+                            </p>
+                            <div class="ruling-note ruling-note--info">
+                                <div class="ruling-note__title">
+                                    <span class="icon">&#128204;</span>
+                                    القاعدة
+                                </div>
+                                <div class="ruling-note__text">
+                                    <p>يجب على المأموم الذي أدرك الصلاة كاملة أن يتابع إمامه في سجود السهو مطلقاً، سواء كان قبل السلام أو بعده.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="content-en" style="direction:ltr; text-align:left;">
+                            <p class="scenario-card__text">
+                                If the follower caught the entire prayer with his Imam, and the Imam made a mistake and prostrated for forgetfulness, then the follower must follow him whether the prostration is before or after the Tasleem.
+                            </p>
+                            <div class="ruling-note ruling-note--info">
+                                <div class="ruling-note__title">
+                                    <span class="icon">&#128204;</span>
+                                    The Rule
+                                </div>
+                                <div class="ruling-note__text">
+                                    <p>The follower who caught the entire prayer must follow his Imam in Sujood As-Sahw in all cases, whether it is before or after the Tasleem.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ====== SCENARIO 2 ====== -->
+                <div class="scenario-card scenario-card--2 fade-up">
+                    <div class="scenario-card__header">
+                        <div class="scenario-card__badge">
+                            <span class="content-ar" style="display:inline;">&#1634;</span>
+                            <span class="content-en" style="display:inline;">2</span>
+                        </div>
+                        <div class="content-ar">
+                            <div class="scenario-card__title">حالة &#1634;: المأموم المسبوق وسها الإمام في الجزء الذي أدركه</div>
+                        </div>
+                        <div class="content-en">
+                            <div class="scenario-card__title" style="font-family:'Inter',sans-serif; direction:ltr; text-align:left;">Scenario 2: The late-joining follower, and the Imam erred in the portion he caught</div>
+                        </div>
+                    </div>
+                    <div class="scenario-card__body">
+                        <div class="content-ar">
+                            <p class="scenario-card__text">
+                                إذا كان المأموم مسبوقاً وسها الإمام في الجزء الذي أدركه المأموم ففيه تفصيل:
+                            </p>
+                            <div class="sub-cases-grid">
+                                <div class="sub-case sub-case--before">
+                                    <div class="sub-case__header">
+                                        <div class="sub-case__icon-wrap">
+                                            <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg>
+                                        </div>
+                                        <div class="sub-case__label">إن سجد الإمام <strong>قبل</strong> السلام</div>
+                                    </div>
+                                    <div class="sub-case__flow">
+                                        <span class="sub-case__flow-step">الصلاة</span>
+                                        <span class="sub-case__flow-connector"></span>
+                                        <span class="sub-case__flow-step sub-case__flow-step--active">سجود السهو</span>
+                                        <span class="sub-case__flow-connector"></span>
+                                        <span class="sub-case__flow-step">التسليم</span>
+                                    </div>
+                                    <div class="sub-case__body">
+                                        <p class="sub-case__text">سجد معه المأموم ثم أتم صلاته، ثم سجد للسهو مرة أخرى لأن سجوده الأول مع إمامه كان في غير موضعه فإن سجود السهو لا يكون في أثناء الصلاة بل يكون في آخر الصلاة وإنما كان سجوده مع إمامه تبعاً لإمامه فقط.</p>
+                                    </div>
+                                </div>
+                                <div class="sub-case sub-case--after">
+                                    <div class="sub-case__header">
+                                        <div class="sub-case__icon-wrap">
+                                            <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/></svg>
+                                        </div>
+                                        <div class="sub-case__label">إن سجد الإمام <strong>بعد</strong> السلام</div>
+                                    </div>
+                                    <div class="sub-case__flow">
+                                        <span class="sub-case__flow-step">الصلاة</span>
+                                        <span class="sub-case__flow-connector"></span>
+                                        <span class="sub-case__flow-step">التسليم</span>
+                                        <span class="sub-case__flow-connector"></span>
+                                        <span class="sub-case__flow-step sub-case__flow-step--active">سجود السهو</span>
+                                    </div>
+                                    <div class="sub-case__body">
+                                        <p class="sub-case__text">لم يسجد المسبوق معه بل يقوم ويتم صلاته ويسلم ثم يسجد للسهو ويسلم.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="content-en" style="direction:ltr; text-align:left;">
+                            <p class="scenario-card__text">
+                                If the follower joined late and the Imam made a mistake in the portion that the follower caught, there are two sub-cases:
+                            </p>
+                            <div class="sub-cases-grid">
+                                <div class="sub-case sub-case--before">
+                                    <div class="sub-case__header">
+                                        <div class="sub-case__icon-wrap">
+                                            <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg>
+                                        </div>
+                                        <div class="sub-case__label">If the Imam prostrated <strong>before</strong> the Tasleem</div>
+                                    </div>
+                                    <div class="sub-case__flow">
+                                        <span class="sub-case__flow-step">Prayer</span>
+                                        <span class="sub-case__flow-connector"></span>
+                                        <span class="sub-case__flow-step sub-case__flow-step--active">Sujood</span>
+                                        <span class="sub-case__flow-connector"></span>
+                                        <span class="sub-case__flow-step">Tasleem</span>
+                                    </div>
+                                    <div class="sub-case__body">
+                                        <p class="sub-case__text">The follower prostrates with him, then completes his prayer, then prostrates for forgetfulness again. This is because his first prostration with the Imam was not in its proper place; Sujood As-Sahw should be at the end of one's prayer, and his first prostration was only in following the Imam.</p>
+                                    </div>
+                                </div>
+                                <div class="sub-case sub-case--after">
+                                    <div class="sub-case__header">
+                                        <div class="sub-case__icon-wrap">
+                                            <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/></svg>
+                                        </div>
+                                        <div class="sub-case__label">If the Imam prostrated <strong>after</strong> the Tasleem</div>
+                                    </div>
+                                    <div class="sub-case__flow">
+                                        <span class="sub-case__flow-step">Prayer</span>
+                                        <span class="sub-case__flow-connector"></span>
+                                        <span class="sub-case__flow-step">Tasleem</span>
+                                        <span class="sub-case__flow-connector"></span>
+                                        <span class="sub-case__flow-step sub-case__flow-step--active">Sujood</span>
+                                    </div>
+                                    <div class="sub-case__body">
+                                        <p class="sub-case__text">The late-joining follower does not prostrate with him. Instead, he stands, completes his prayer, says the Tasleem, then prostrates for forgetfulness and says the Tasleem again.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ====== SCENARIO 3 ====== -->
+                <div class="scenario-card scenario-card--3 fade-up">
+                    <div class="scenario-card__header">
+                        <div class="scenario-card__badge">
+                            <span class="content-ar" style="display:inline;">&#1635;</span>
+                            <span class="content-en" style="display:inline;">3</span>
+                        </div>
+                        <div class="content-ar">
+                            <div class="scenario-card__title">حالة &#1635;: المأموم المسبوق وسها الإمام في الجزء الذي لم يدركه</div>
+                        </div>
+                        <div class="content-en">
+                            <div class="scenario-card__title" style="font-family:'Inter',sans-serif; direction:ltr; text-align:left;">Scenario 3: The late-joining follower, and the Imam erred in the portion he missed</div>
+                        </div>
+                    </div>
+                    <div class="scenario-card__body">
+                        <div class="content-ar">
+                            <p class="scenario-card__text">
+                                إذا كان المأموم مسبوقاً وسها الإمام في الجزء الذي لم يدركه المأموم ففيه تفصيل:
+                            </p>
+                            <div class="sub-case sub-case--before">
+                                <div class="sub-case__label">
+                                    <span class="case-icon">&#9654;</span>
+                                    إن سجد الإمام <strong>قبل</strong> السلام
+                                </div>
+                                <p class="sub-case__text">
+                                    تابعه المأموم ثم أتم صلاته ولا يلزمه السجود مرة أخرى لأنه لم يلحقه حكم سهو إمامه.
+                                </p>
+                            </div>
+                            <div class="sub-case sub-case--after">
+                                <div class="sub-case__label">
+                                    <span class="case-icon">&#9654;</span>
+                                    إن سجد الإمام <strong>بعد</strong> السلام
+                                </div>
+                                <p class="sub-case__text">
+                                    لم يتابعه المأموم ولم يلزمه السجود في نهاية الصلاة أيضاً لأنه لم يلحقه حكم سهو إمامه لأن السهو وقع قبل أن يلتحق بإمامه في الصلاة.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="content-en" style="direction:ltr; text-align:left;">
+                            <p class="scenario-card__text">
+                                If the follower joined late and the Imam made a mistake in the portion that the follower missed (before the follower joined), there are two sub-cases:
+                            </p>
+                            <div class="sub-case sub-case--before">
+                                <div class="sub-case__label">
+                                    <span class="case-icon">&#9654;</span>
+                                    If the Imam prostrated <strong>before</strong> the Tasleem
+                                </div>
+                                <p class="sub-case__text">
+                                    The follower follows the Imam in the prostration, then completes his prayer. He does not need to prostrate again because the ruling of the Imam's forgetfulness does not apply to him (since the mistake occurred before he joined).
+                                </p>
+                            </div>
+                            <div class="sub-case sub-case--after">
+                                <div class="sub-case__label">
+                                    <span class="case-icon">&#9654;</span>
+                                    If the Imam prostrated <strong>after</strong> the Tasleem
+                                </div>
+                                <p class="sub-case__text">
+                                    The follower does not follow the Imam, and he is not required to prostrate at the end of his prayer either, because the ruling of the Imam's forgetfulness does not apply to him, as the mistake occurred before he joined the Imam in prayer.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div><!-- /scenario-cards -->
+
+            <!-- Attribution -->
+            <div class="attribution fade-up">
+                <span class="ref-icon">&#128214;</span>
+                <div class="content-ar">
+                    <p><strong>المرجع:</strong> كتاب الشرح الممتع على زاد المستقنع لفضيلة الشيخ ابن عثيمين رحمه الله</p>
+                </div>
+                <div class="content-en" style="direction:ltr;">
+                    <p><strong>Reference:</strong> Ash-Sharh Al-Mumti' 'ala Zad Al-Mustaqni' by Shaykh Ibn 'Uthaymeen (may Allah have mercy on him)</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ============== FOOTER ============== -->
+    <footer class="page-footer">
+        <div class="content-ar">
+            <div class="footer-brand">مواضيع فقهية</div>
+            <p>مجموعة من المسائل الفقهية المختارة من مصادر علمية موثوقة</p>
+        </div>
+        <div class="content-en" style="direction:ltr;">
+            <div class="footer-brand">Fiqh Topics</div>
+            <p>A collection of selected fiqh topics compiled from trusted scholarly sources.</p>
+        </div>
+        <p class="dua">اللهم علمنا ما ينفعنا وانفعنا بما علمتنا وزدنا علماً</p>
+    </footer>
+
+    <!-- ============== BACK TO TOP ============== -->
+    <button class="back-to-top-btn" id="backToTop" aria-label="العودة للأعلى">&#8593;</button>
+
+    <!-- ============== SCRIPTS ============== -->
+    <script src="../js/main.js"></script>
+    <script>
+        // --- Mobile Menu Toggle ---
+        (function() {
+            const toggle = document.getElementById('menu-toggle');
+            const navLinks = document.getElementById('nav-links');
+            if (toggle && navLinks) {
+                toggle.addEventListener('click', function() {
+                    navLinks.classList.toggle('show');
+                });
+            }
+        })();
+
+        // --- Back to Top ---
+        (function() {
+            const btn = document.getElementById('backToTop');
+            if (!btn) return;
+            window.addEventListener('scroll', function() {
+                if (window.scrollY > 400) {
+                    btn.classList.add('visible');
+                } else {
+                    btn.classList.remove('visible');
+                }
+            });
+            btn.addEventListener('click', function() {
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            });
+        })();
+
+        // --- Scroll Reveal Animation ---
+        (function() {
+            const targets = document.querySelectorAll('.fade-up');
+            if (!targets.length) return;
+
+            const observer = new IntersectionObserver(function(entries) {
+                entries.forEach(function(entry) {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible-anim');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, {
+                threshold: 0.1,
+                rootMargin: '0px 0px -40px 0px'
+            });
+
+            targets.forEach(function(el) {
+                observer.observe(el);
+            });
+        })();
+        // --- Language Toggle (2-state: EN / AR) ---
+        (function() {
+            var LANG_KEY = 'fiqh-preferred-lang';
+            var body = document.body;
+            var buttons = document.querySelectorAll('#lang-switch button');
+            var saved = localStorage.getItem(LANG_KEY) || 'ar';
+
+            function setLang(lang) {
+                document.querySelectorAll('.content-ar, .content-en').forEach(function(el) {
+                    el.style.display = '';
+                });
+                body.classList.remove('lang-en', 'lang-ar');
+                body.classList.add('lang-' + lang);
+                document.documentElement.lang = lang;
+                document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+                buttons.forEach(function(btn) {
+                    btn.classList.toggle('active', btn.getAttribute('data-lang') === lang);
+                });
+                localStorage.setItem(LANG_KEY, lang);
+            }
+
+            setLang(saved);
+
+            buttons.forEach(function(btn) {
+                btn.addEventListener('click', function() {
+                    setLang(btn.getAttribute('data-lang'));
+                });
+            });
+        })();
+    </script>
+</body>
+</html>

@@ -1,0 +1,1828 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Common Questions Regarding Traveller Prayer | Fiqh Topics</title>
+    <meta name="description" content="Comprehensive bilingual guide covering common questions about prayer during travel: shortening, combining, travel distance, Qiblah direction, Sunnah prayers, and more.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Inter:wght@300;400;500;600;700&family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        /* ── Page-specific styles ── */
+        .page-hero {
+            position: relative;
+            background: linear-gradient(135deg, #0d3b42 0%, #1a535c 40%, #2a7a87 70%, #c9a84c 100%);
+            color: white;
+            padding: 100px 20px 70px;
+            text-align: center;
+            overflow: hidden;
+        }
+        .page-hero::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background: url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.04'%3E%3Cpath d='M40 0L80 40L40 80L0 40z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E") repeat;
+            pointer-events: none;
+        }
+        .page-hero::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(circle at 80% 20%, rgba(201,168,76,0.15) 0%, transparent 50%),
+                        radial-gradient(circle at 20% 80%, rgba(255,255,255,0.05) 0%, transparent 40%);
+            pointer-events: none;
+        }
+        .page-hero-content {
+            position: relative;
+            z-index: 1;
+            max-width: 820px;
+            margin: 0 auto;
+        }
+        .page-hero .hero-icon {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 72px;
+            height: 72px;
+            border-radius: 50%;
+            background: rgba(201,168,76,0.15);
+            border: 2px solid rgba(201,168,76,0.3);
+            margin-bottom: 20px;
+            color: #c9a84c;
+            animation: gentleFloat 3s ease-in-out infinite;
+        }
+        .page-hero .hero-icon svg {
+            width: 36px;
+            height: 36px;
+        }
+        .page-hero h1 {
+            font-family: 'Inter', sans-serif;
+            font-size: 2.8rem;
+            font-weight: 800;
+            margin-bottom: 8px;
+            color: #fff;
+            border: none;
+            padding: 0;
+            letter-spacing: -0.02em;
+        }
+        .page-hero .hero-arabic {
+            font-family: 'Noto Naskh Arabic', 'Amiri', serif;
+            font-size: 2.2rem;
+            color: #c9a84c;
+            margin-bottom: 20px;
+            display: block;
+            line-height: 1.6;
+        }
+        .page-hero p {
+            font-size: 1.15rem;
+            opacity: 0.9;
+            max-width: 620px;
+            margin: 0 auto;
+            line-height: 1.8;
+        }
+
+        /* --- Language Switch (navbar pill) --- */
+        .lang-switch {
+            display: inline-flex;
+            align-items: center;
+            border: 2px solid #ddd;
+            border-radius: 50px;
+            overflow: hidden;
+            background: #fff;
+            margin-left: 16px;
+        }
+        .lang-switch button {
+            border: none;
+            background: transparent;
+            padding: 6px 16px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.25s;
+            color: #666;
+        }
+        .lang-switch button.active {
+            background: #1a535c;
+            color: #fff;
+        }
+        .lang-switch button:first-child {
+            border-radius: 50px 0 0 50px;
+        }
+        .lang-switch button:last-child {
+            border-radius: 0 50px 50px 0;
+            font-family: 'Noto Naskh Arabic', 'Amiri', serif;
+            font-size: 0.95rem;
+        }
+
+        /* --- Language Display Rules --- */
+        body.lang-en .content-ar { display: none !important; }
+        body.lang-ar .content-en { display: none !important; }
+        body.lang-en .content-en { display: block !important; }
+        body.lang-ar .content-ar { display: block !important; }
+        body.lang-en span.content-en { display: inline !important; }
+        body.lang-ar span.content-ar { display: inline !important; }
+        body.lang-ar { direction: rtl; text-align: right; }
+        body.lang-ar .lang-switch { margin-left: 0; margin-right: 16px; }
+        body.lang-ar .page-hero { text-align: center; }
+        body.lang-ar .page-hero .content-ar { text-align: center; }
+        body.lang-ar .summary-card .content-ar { text-align: center; }
+        body.lang-ar .section-intro .content-ar { text-align: right; }
+        body.lang-ar .qa-trigger { text-align: right; flex-direction: row-reverse; }
+        body.lang-ar .qa-trigger .q-badge { margin-left: 0; }
+        body.lang-ar .qa-trigger .q-icon { margin-left: 0; margin-right: auto; }
+        body.lang-ar .qa-content .answer-label { direction: rtl; text-align: right; }
+        body.lang-ar .summary-card { text-align: center; }
+        body.lang-ar .breadcrumb-nav { direction: rtl; }
+
+        /* Main content area */
+        .main-content {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px 80px;
+        }
+
+        /* Section intro card */
+        .section-intro {
+            background: #fff;
+            border-radius: 16px;
+            padding: 32px;
+            margin-bottom: 40px;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+            border: 1px solid #ede9e0;
+            border-top: 4px solid #1a535c;
+        }
+        .section-intro h2 {
+            font-family: 'Inter', sans-serif;
+            font-size: 1.4rem;
+            color: #133e45;
+            border: none;
+            padding: 0;
+            margin-bottom: 12px;
+            text-align: center;
+        }
+        .section-intro p {
+            color: #4a4a4a;
+            line-height: 1.8;
+            max-width: none;
+        }
+
+        /* Q&A Accordion overrides for this page */
+        .qa-section {
+            margin-bottom: 20px;
+            scroll-margin-top: 90px;
+        }
+        .qa-accordion {
+            background: #fff;
+            border: 1px solid #ede9e0;
+            border-radius: 12px;
+            overflow: hidden;
+            transition: border-color 0.25s, box-shadow 0.25s;
+        }
+        .qa-accordion:hover {
+            border-color: #f5e6b8;
+        }
+        .qa-accordion.active {
+            border-color: #c9a84c;
+            box-shadow: 0 4px 20px rgba(201,168,76,0.12);
+        }
+        .qa-trigger {
+            display: flex;
+            align-items: center;
+            width: 100%;
+            padding: 20px 24px;
+            background: none;
+            border: none;
+            cursor: pointer;
+            font-family: 'Inter', sans-serif;
+            font-size: 1rem;
+            font-weight: 600;
+            color: #133e45;
+            text-align: left;
+            gap: 14px;
+            transition: background 0.2s;
+            line-height: 1.5;
+        }
+        .qa-trigger:hover {
+            background: #faf9f6;
+        }
+        .qa-accordion.active .qa-trigger {
+            background: #faf0d4;
+        }
+        .qa-trigger .q-badge {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            min-width: 34px;
+            height: 34px;
+            background: linear-gradient(135deg, #1a535c, #2a7a87);
+            color: #fff;
+            border-radius: 50%;
+            font-size: 0.8rem;
+            font-weight: 700;
+            flex-shrink: 0;
+        }
+        .qa-trigger .q-text {
+            flex: 1;
+        }
+        .qa-trigger .q-text .q-title-ar {
+            font-family: 'Noto Naskh Arabic', 'Amiri', serif;
+            font-size: 1.1rem;
+            color: #133e45;
+            font-weight: 600;
+            direction: rtl;
+            text-align: right;
+        }
+        .qa-trigger .q-icon {
+            flex-shrink: 0;
+            width: 24px;
+            height: 24px;
+            position: relative;
+            margin-left: auto;
+            transition: transform 0.3s;
+        }
+        .qa-trigger .q-icon::before,
+        .qa-trigger .q-icon::after {
+            content: '';
+            position: absolute;
+            background: #1a535c;
+            border-radius: 2px;
+            transition: transform 0.3s;
+        }
+        .qa-trigger .q-icon::before {
+            top: 50%; left: 3px; right: 3px;
+            height: 2px; transform: translateY(-50%);
+        }
+        .qa-trigger .q-icon::after {
+            left: 50%; top: 3px; bottom: 3px;
+            width: 2px; transform: translateX(-50%);
+        }
+        .qa-accordion.active .qa-trigger .q-icon::after {
+            transform: translateX(-50%) rotate(90deg);
+            opacity: 0;
+        }
+        .qa-body {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.45s ease;
+        }
+        .qa-accordion.active .qa-body {
+            max-height: 5000px;
+        }
+        .qa-content {
+            padding: 0 24px 28px;
+        }
+        .qa-content .answer-label {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 16px;
+            font-size: 0.8rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: #27ae60;
+        }
+        .qa-content .answer-label .a-badge {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 24px;
+            height: 24px;
+            background: #27ae60;
+            color: #fff;
+            border-radius: 50%;
+            font-size: 0.7rem;
+            font-weight: 800;
+        }
+        .qa-content p {
+            color: #4a4a4a;
+            line-height: 1.85;
+            margin-bottom: 16px;
+            max-width: none;
+        }
+        .qa-content .content-ar p {
+            font-family: 'Noto Naskh Arabic', 'Amiri', serif;
+            direction: rtl;
+            text-align: right;
+            line-height: 2;
+            font-size: 1.1rem;
+            color: #2d2d2d;
+        }
+
+        /* Duaa / Hadith block styling */
+        .duaa-block {
+            position: relative;
+            background: linear-gradient(135deg, #faf0d4, #fdf6e3);
+            border-left: 4px solid #c9a84c;
+            border-radius: 0 10px 10px 0;
+            padding: 24px 28px;
+            margin: 20px 0;
+        }
+        .duaa-block::before {
+            content: '\201C';
+            position: absolute;
+            top: -6px;
+            left: 14px;
+            font-size: 3.5rem;
+            font-family: Georgia, serif;
+            color: #c9a84c;
+            opacity: 0.3;
+            line-height: 1;
+            pointer-events: none;
+        }
+        .duaa-block .duaa-label {
+            font-size: 0.8rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: #a68a3a;
+            margin-bottom: 10px;
+        }
+        .duaa-block .duaa-text-ar {
+            font-family: 'Noto Naskh Arabic', 'Amiri', serif;
+            font-size: 1.25rem;
+            line-height: 2.1;
+            color: #133e45;
+            direction: rtl;
+            text-align: right;
+            margin-bottom: 12px;
+        }
+        .duaa-block .duaa-text-en {
+            font-size: 0.95rem;
+            color: #4a4a4a;
+            font-style: italic;
+            line-height: 1.8;
+            padding-top: 12px;
+            border-top: 1px dashed #f5e6b8;
+        }
+
+        /* RTL duaa block */
+        .content-ar .duaa-block {
+            border-left: none;
+            border-right: 4px solid #c9a84c;
+            border-radius: 10px 0 0 10px;
+        }
+        .content-ar .duaa-block::before {
+            left: auto;
+            right: 14px;
+            content: '\201D';
+        }
+
+        /* Hadith reference block */
+        .hadith-ref {
+            position: relative;
+            background: #e6f3f5;
+            border-left: 4px solid #1a535c;
+            border-radius: 0 10px 10px 0;
+            padding: 20px 24px;
+            margin: 20px 0;
+        }
+        .hadith-ref::before {
+            content: '\201C';
+            position: absolute;
+            top: -6px;
+            left: 10px;
+            font-size: 3rem;
+            font-family: Georgia, serif;
+            color: #1a535c;
+            opacity: 0.2;
+            line-height: 1;
+            pointer-events: none;
+        }
+        .hadith-ref p {
+            font-style: italic;
+            color: #133e45;
+            font-size: 0.95rem;
+            line-height: 1.8;
+        }
+        .hadith-ref .hadith-source {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 0.82rem;
+            color: #1a535c;
+            font-weight: 600;
+            font-style: normal;
+            margin-top: 12px;
+            padding-top: 10px;
+            border-top: 1px solid rgba(26,83,92,0.15);
+        }
+        .hadith-ref .hadith-source::before {
+            content: '\2014';
+            color: #2a7a87;
+        }
+        .content-ar .hadith-ref {
+            border-left: none;
+            border-right: 4px solid #1a535c;
+            border-radius: 10px 0 0 10px;
+        }
+        .content-ar .hadith-ref::before {
+            left: auto;
+            right: 10px;
+            content: '\201D';
+        }
+        .content-ar .hadith-ref p {
+            font-family: 'Noto Naskh Arabic', 'Amiri', serif;
+            direction: rtl;
+            text-align: right;
+            font-style: normal;
+            font-size: 1.1rem;
+            line-height: 2;
+        }
+        .content-ar .hadith-ref .hadith-source {
+            direction: rtl;
+            text-align: right;
+            font-family: 'Noto Naskh Arabic', 'Amiri', serif;
+        }
+
+        /* Scholar reference */
+        .scholar-ref {
+            display: inline-block;
+            font-size: 0.82rem;
+            font-weight: 600;
+            color: #a68a3a;
+            background: #faf0d4;
+            padding: 4px 12px;
+            border-radius: 999px;
+            margin-top: 8px;
+        }
+        .content-ar .scholar-ref {
+            font-family: 'Noto Naskh Arabic', 'Amiri', serif;
+            direction: rtl;
+        }
+
+        /* Evidence numbering */
+        .evidence-list {
+            margin: 16px 0;
+            padding: 0;
+            list-style: none;
+            counter-reset: evidence;
+        }
+        .evidence-list li {
+            counter-increment: evidence;
+            position: relative;
+            padding-left: 36px;
+            margin-bottom: 14px;
+            line-height: 1.8;
+            color: #4a4a4a;
+        }
+        .evidence-list li::before {
+            content: counter(evidence);
+            position: absolute;
+            left: 0;
+            top: 2px;
+            width: 24px;
+            height: 24px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #1a535c;
+            color: #fff;
+            border-radius: 50%;
+            font-size: 0.72rem;
+            font-weight: 700;
+        }
+        .content-ar .evidence-list li {
+            padding-left: 0;
+            padding-right: 36px;
+            direction: rtl;
+            text-align: right;
+            font-family: 'Noto Naskh Arabic', 'Amiri', serif;
+            font-size: 1.05rem;
+            line-height: 2;
+        }
+        .content-ar .evidence-list li::before {
+            left: auto;
+            right: 0;
+        }
+
+        /* Summary section */
+        .summary-section {
+            margin-top: 60px;
+            scroll-margin-top: 90px;
+        }
+        .summary-card {
+            background: linear-gradient(135deg, #133e45 0%, #1a535c 50%, #2a7a87 100%);
+            border-radius: 20px;
+            padding: 40px;
+            color: #fff;
+            position: relative;
+            overflow: hidden;
+        }
+        .summary-card::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.04'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E") repeat;
+            pointer-events: none;
+        }
+        .summary-card h2 {
+            font-family: 'Inter', sans-serif;
+            font-size: 1.8rem;
+            color: #fff;
+            border: none;
+            padding: 0;
+            margin-bottom: 8px;
+            position: relative;
+        }
+        .summary-card .summary-arabic-title {
+            font-family: 'Noto Naskh Arabic', 'Amiri', serif;
+            font-size: 1.4rem;
+            color: #c9a84c;
+            margin-bottom: 28px;
+            display: block;
+            position: relative;
+        }
+        .summary-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 20px;
+            position: relative;
+        }
+        .summary-item {
+            background: rgba(255,255,255,0.1);
+            backdrop-filter: blur(4px);
+            border: 1px solid rgba(255,255,255,0.12);
+            border-radius: 12px;
+            padding: 20px;
+            transition: all 0.3s ease;
+        }
+        .summary-item:hover {
+            background: rgba(255,255,255,0.16);
+            transform: translateY(-2px);
+        }
+        .summary-item .item-icon {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            border-radius: 10px;
+            background: rgba(201,168,76,0.15);
+            margin-bottom: 14px;
+        }
+        .summary-item .item-icon svg {
+            width: 20px;
+            height: 20px;
+            stroke: #c9a84c;
+            fill: none;
+            stroke-width: 1.8;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+        }
+        .summary-item .item-label {
+            font-size: 0.78rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: #c9a84c;
+            margin-bottom: 6px;
+        }
+        .summary-item .item-value {
+            font-size: 0.95rem;
+            line-height: 1.7;
+            color: rgba(255,255,255,0.9);
+        }
+        .summary-item .item-value-ar {
+            font-family: 'Noto Naskh Arabic', 'Amiri', serif;
+            font-size: 1rem;
+            line-height: 1.9;
+            color: rgba(255,255,255,0.85);
+            direction: rtl;
+            text-align: right;
+            margin-top: 6px;
+            padding-top: 6px;
+            border-top: 1px solid rgba(255,255,255,0.1);
+        }
+
+        /* Section divider with label */
+        .section-divider {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin: 48px 0 28px;
+        }
+        .section-divider::before,
+        .section-divider::after {
+            content: '';
+            flex: 1;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, #e0ddd5 30%, #e0ddd5 70%, transparent);
+        }
+        .section-divider .divider-label {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 6px 18px;
+            background: #f8f6f1;
+            border: 1px solid #ede9e0;
+            border-radius: 999px;
+            font-size: 0.78rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: #1a535c;
+            white-space: nowrap;
+        }
+        .section-divider .divider-label svg {
+            width: 14px;
+            height: 14px;
+            stroke: #c9a84c;
+            fill: none;
+            stroke-width: 2;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+        }
+        .section-divider .divider-label-ar {
+            font-family: 'Noto Naskh Arabic', 'Amiri', serif;
+            font-size: 0.88rem;
+            letter-spacing: 0;
+            text-transform: none;
+        }
+
+        /* Quick-nav TOC */
+        .toc-card {
+            background: #fff;
+            border-radius: 16px;
+            padding: 28px 32px;
+            margin-bottom: 40px;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+            border: 1px solid #ede9e0;
+        }
+        .toc-card .toc-title {
+            font-family: 'Inter', sans-serif;
+            font-size: 0.82rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: #1a535c;
+            margin-bottom: 16px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .toc-card .toc-title svg {
+            width: 16px;
+            height: 16px;
+            stroke: #c9a84c;
+            fill: none;
+            stroke-width: 2;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+        }
+        .toc-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 8px;
+        }
+        .toc-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 10px 14px;
+            border-radius: 10px;
+            text-decoration: none;
+            color: #4a4a4a;
+            font-size: 0.88rem;
+            font-weight: 500;
+            line-height: 1.4;
+            transition: all 0.2s ease;
+            border: 1px solid transparent;
+        }
+        .toc-item:hover {
+            background: #e6f3f5;
+            border-color: #d0eaef;
+            color: #1a535c;
+            text-decoration: none;
+        }
+        .toc-item .toc-num {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            min-width: 26px;
+            height: 26px;
+            background: linear-gradient(135deg, #1a535c, #2a7a87);
+            color: #fff;
+            border-radius: 50%;
+            font-size: 0.7rem;
+            font-weight: 700;
+            flex-shrink: 0;
+        }
+        body.lang-ar .toc-item {
+            text-align: right;
+        }
+        body.lang-ar .toc-card .toc-title {
+            direction: rtl;
+        }
+        .toc-num span.content-en,
+        .toc-num span.content-ar,
+        .q-badge span.content-en,
+        .q-badge span.content-ar {
+            display: inline !important;
+        }
+        body.lang-en .toc-num span.content-ar,
+        body.lang-en .q-badge span.content-ar { display: none !important; }
+        body.lang-ar .toc-num span.content-en,
+        body.lang-ar .q-badge span.content-en { display: none !important; }
+        body.lang-ar .toc-card { text-align: right; }
+        body.lang-ar .toc-item .content-ar {
+            font-family: 'Noto Naskh Arabic', 'Amiri', serif;
+            font-size: 0.92rem;
+        }
+        @media (max-width: 479px) {
+            .toc-grid { grid-template-columns: 1fr; }
+        }
+
+        /* Floating progress pill */
+        .progress-pill {
+            position: fixed;
+            top: 80px;
+            right: 24px;
+            z-index: 150;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 4px;
+            opacity: 0;
+            transform: translateX(20px);
+            transition: all 0.35s ease;
+            pointer-events: none;
+        }
+        .progress-pill.visible {
+            opacity: 1;
+            transform: translateX(0);
+            pointer-events: auto;
+        }
+        .progress-pill .pill-track {
+            width: 4px;
+            height: 180px;
+            background: #e0ddd5;
+            border-radius: 4px;
+            position: relative;
+            overflow: hidden;
+        }
+        .progress-pill .pill-fill {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(180deg, #1a535c, #c9a84c);
+            border-radius: 4px;
+            transition: height 0.3s ease;
+        }
+        .progress-pill .pill-label {
+            font-size: 0.65rem;
+            font-weight: 700;
+            color: #1a535c;
+            background: #fff;
+            border: 1px solid #e0ddd5;
+            border-radius: 999px;
+            padding: 3px 8px;
+            white-space: nowrap;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+        }
+        body.lang-ar .progress-pill {
+            right: auto;
+            left: 24px;
+        }
+        @media (max-width: 1100px) {
+            .progress-pill { display: none; }
+        }
+
+        /* Breadcrumb adjustments */
+        .breadcrumb-wrapper {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 16px 20px 0;
+        }
+        .breadcrumb-nav {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 6px;
+            font-size: 0.85rem;
+            color: #4a4a4a;
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        .breadcrumb-nav a {
+            color: #2a7a87;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.2s;
+        }
+        .breadcrumb-nav a:hover {
+            color: #a68a3a;
+            text-decoration: underline;
+        }
+        .breadcrumb-nav .sep {
+            color: #e0ddd5;
+            font-size: 0.7rem;
+            margin: 0 4px;
+            user-select: none;
+        }
+        .breadcrumb-nav .current {
+            color: #2d2d2d;
+            font-weight: 600;
+        }
+
+        /* Back to top */
+        .back-to-top-btn {
+            position: fixed;
+            bottom: 28px;
+            right: 28px;
+            z-index: 200;
+            width: 48px;
+            height: 48px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #1a535c;
+            color: #fff;
+            border: none;
+            border-radius: 50%;
+            cursor: pointer;
+            box-shadow: 0 4px 16px rgba(26,83,92,0.3);
+            opacity: 0;
+            visibility: hidden;
+            transform: translateY(16px);
+            transition: all 0.3s ease;
+            font-size: 1.2rem;
+        }
+        .back-to-top-btn.visible {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+        }
+        .back-to-top-btn:hover {
+            background: #c9a84c;
+            box-shadow: 0 4px 16px rgba(201,168,76,0.35);
+            transform: translateY(-2px);
+        }
+
+        /* Navbar legacy compat (from index.html nav pattern) */
+        .navbar {
+            position: sticky;
+            top: 0;
+            z-index: 200;
+            background: #fff;
+            border-bottom: 1px solid #e0ddd5;
+            box-shadow: 0 1px 3px rgba(29,29,29,0.08);
+        }
+        .nav-container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            height: 64px;
+        }
+        .nav-brand {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            text-decoration: none;
+            color: #133e45;
+            font-weight: 700;
+            font-size: 1.1rem;
+        }
+        .nav-brand .brand-icon {
+            font-size: 1.3rem;
+            color: #c9a84c;
+        }
+        .menu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            cursor: pointer;
+            padding: 8px;
+            flex-direction: column;
+            gap: 5px;
+        }
+        .menu-toggle span {
+            display: block;
+            width: 22px;
+            height: 2px;
+            background: #2d2d2d;
+            border-radius: 2px;
+            transition: all 0.3s;
+        }
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 4px;
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        .nav-links a {
+            display: inline-flex;
+            align-items: center;
+            padding: 8px 16px;
+            font-size: 0.875rem;
+            font-weight: 500;
+            color: #4a4a4a;
+            text-decoration: none;
+            border-radius: 8px;
+            transition: all 0.15s;
+            white-space: nowrap;
+        }
+        .nav-links a:hover {
+            color: #1a535c;
+            background: #e6f3f5;
+            text-decoration: none;
+        }
+        .nav-links a.active {
+            color: #1a535c;
+            background: #e6f3f5;
+            font-weight: 600;
+        }
+
+        /* Responsive for page */
+        @media (max-width: 767px) {
+            .menu-toggle {
+                display: flex;
+            }
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 64px;
+                left: 0; right: 0;
+                background: #fff;
+                border-bottom: 1px solid #e0ddd5;
+                box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+                flex-direction: column;
+                padding: 16px;
+                gap: 4px;
+            }
+            .nav-links.open {
+                display: flex;
+            }
+            .nav-links a {
+                width: 100%;
+                padding: 12px 16px;
+            }
+            .page-hero h1 { font-size: 2rem; }
+            .page-hero .hero-arabic { font-size: 1.6rem; }
+            .page-hero { padding: 70px 16px 50px; }
+            .main-content { padding: 30px 16px 60px; }
+            .qa-trigger { padding: 16px 18px; font-size: 0.92rem; }
+            .qa-content { padding: 0 18px 22px; }
+            .summary-card { padding: 28px 20px; }
+            .summary-grid { grid-template-columns: 1fr; }
+            .section-intro { padding: 24px 20px; }
+            .duaa-block { padding: 20px; }
+            .duaa-block .duaa-text-ar { font-size: 1.1rem; }
+        }
+        @media (max-width: 479px) {
+            .page-hero h1 { font-size: 1.6rem; }
+            .page-hero .hero-arabic { font-size: 1.3rem; }
+            .qa-trigger .q-text .q-title-ar { font-size: 0.85rem; }
+            .toc-grid { grid-template-columns: 1fr; }
+        }
+
+        /* Hero stats badge */
+        .hero-stats {
+            display: inline-flex;
+            align-items: center;
+            gap: 20px;
+            margin-top: 24px;
+            padding: 10px 24px;
+            background: rgba(255,255,255,0.08);
+            border: 1px solid rgba(255,255,255,0.12);
+            border-radius: 999px;
+            backdrop-filter: blur(8px);
+        }
+        .hero-stats .stat {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 0.82rem;
+            font-weight: 600;
+            color: rgba(255,255,255,0.85);
+        }
+        .hero-stats .stat-num {
+            color: #c9a84c;
+            font-weight: 800;
+            font-size: 0.95rem;
+        }
+        .hero-stats .stat-dot {
+            width: 3px;
+            height: 3px;
+            border-radius: 50%;
+            background: rgba(255,255,255,0.3);
+        }
+
+        /* Active accordion glow */
+        .qa-accordion.active {
+            border-color: #c9a84c;
+            box-shadow: 0 4px 24px rgba(201,168,76,0.12), 0 1px 3px rgba(0,0,0,0.04);
+        }
+
+        /* Summary card label in AR */
+        .content-ar .item-label {
+            font-family: 'Noto Naskh Arabic', 'Amiri', serif;
+            text-transform: none;
+            letter-spacing: 0;
+            font-size: 0.92rem;
+        }
+    </style>
+</head>
+<body class="lang-en">
+
+    <!-- ══════════════════════════════════════════════════════════
+         NAVIGATION
+         ══════════════════════════════════════════════════════════ -->
+    <nav class="navbar">
+        <div class="navbar__inner">
+            <a href="../index.html" class="navbar__logo">
+                <span class="navbar__logo-icon">ف</span>
+                <span class="navbar__logo-text">Fiqh <span>Topics</span></span>
+            </a>
+            <button id="menu-toggle" class="navbar__toggle" aria-label="Toggle menu">
+                <span class="navbar__toggle-bar"></span>
+                <span class="navbar__toggle-bar"></span>
+                <span class="navbar__toggle-bar"></span>
+            </button>
+            <ul id="nav-links" class="navbar__menu">
+                <li><a href="../index.html" class="navbar__link"><span class="content-en">Home</span><span class="content-ar">الرئيسية</span></a></li>
+                <li><a href="tahreej.html" class="navbar__link"><span class="content-en">Tahreej</span><span class="content-ar">التحريج</span></a></li>
+                <li><a href="traveller-prayer.html" class="navbar__link active"><span class="content-en">Traveller Prayer</span><span class="content-ar">صلاة المسافر</span></a></li>
+                <li><a href="istikhara.html" class="navbar__link"><span class="content-en">Istikhara</span><span class="content-ar">الاستخارة</span></a></li>
+                <li><a href="fasting.html" class="navbar__link"><span class="content-en">Fasting</span><span class="content-ar">الصيام</span></a></li>
+                <li><a href="prayer-pillars.html" class="navbar__link"><span class="content-en">Prayer</span><span class="content-ar">الصلاة</span></a></li>
+            </ul>
+            <div class="lang-switch" id="lang-switch">
+                <button class="active" data-lang="en">English</button>
+                <button data-lang="ar">&#1575;&#1604;&#1593;&#1585;&#1576;&#1610;&#1577;</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ══════════════════════════════════════════════════════════
+         HERO
+         ══════════════════════════════════════════════════════════ -->
+    <section class="page-hero">
+        <div class="page-hero-content">
+            <div class="hero-icon"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M17.8 19.2L16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></svg></div>
+            <div class="content-en">
+                <h1>Common Questions Regarding Traveller Prayer</h1>
+                <p>A comprehensive bilingual reference covering the essential rulings of prayer during travel, compiled from trusted scholarly sources.</p>
+            </div>
+            <div class="content-ar">
+                <h1 style="color:#c9a84c; font-size:2.2rem;">أسئلة شائعة حول صلاة المسافر</h1>
+                <p style="color:white;">مرجع شامل يغطي الأحكام الأساسية للصلاة أثناء السفر، جُمع من مصادر علمية موثوقة.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════════════
+         BREADCRUMBS
+         ══════════════════════════════════════════════════════════ -->
+    <div class="breadcrumb-wrapper">
+        <nav aria-label="Breadcrumb">
+            <ol class="breadcrumb-nav content-en">
+                <li><a href="../index.html">Home</a></li>
+                <li><span class="sep">&#9656;</span></li>
+                <li><span class="current">Traveller Prayer</span></li>
+            </ol>
+            <ol class="breadcrumb-nav content-ar">
+                <li><a href="../index.html">الرئيسية</a></li>
+                <li><span class="sep">&#9666;</span></li>
+                <li><span class="current">صلاة المسافر</span></li>
+            </ol>
+        </nav>
+    </div>
+
+    <!-- ══════════════════════════════════════════════════════════
+         MAIN CONTENT
+         ══════════════════════════════════════════════════════════ -->
+    <main class="main-content">
+
+        <!-- Intro Card -->
+        <div class="section-intro reveal">
+            <div class="content-en">
+                <h2>About This Topic</h2>
+                <p>Travel brings unique circumstances that affect how a Muslim performs their prayers. Islam provides specific concessions (rukhsah) to ease the burden of worship during travel. Below you will find answers to the most common questions about traveller's prayer, including shortening and combining prayers, the travel distance, Sunnah prayers, Qiblah direction, and more. Each question is answered with references from the Quran, Sunnah, and trusted scholars.</p>
+            </div>
+            <div class="content-ar">
+                <h2>عن هذا الموضوع</h2>
+                <p style="font-size:1.1rem; line-height:2;">يواجه المسافر ظروفا خاصة تؤثر على كيفية أداء صلاته. وقد يسّر الإسلام على المسافرين بتشريع رخص تخفف عنهم عبء العبادة أثناء السفر. فيما يلي إجابات لأكثر الأسئلة شيوعا حول صلاة المسافر، تشمل القصر والجمع ومسافة السفر والسنن الرواتب والقبلة وغير ذلك، مع الاستدلال من الكتاب والسنة وأقوال العلماء الموثوقين.</p>
+            </div>
+        </div>
+
+        <!-- Quick Jump TOC -->
+        <div class="toc-card reveal">
+            <div class="toc-title content-en"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h10M4 18h14"/></svg> Quick Jump</div>
+            <div class="toc-title content-ar"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h10M4 18h14"/></svg> انتقال سريع</div>
+            <div class="toc-grid">
+                <a href="#q1" class="toc-item"><span class="toc-num"><span class="content-en">1</span><span class="content-ar">١</span></span> <span class="content-en">Duaa of Riding &amp; Travel</span><span class="content-ar">دعاء الركوب والسفر</span></a>
+                <a href="#q2" class="toc-item"><span class="toc-num"><span class="content-en">2</span><span class="content-ar">٢</span></span> <span class="content-en">Sunnah Prayers While Travelling</span><span class="content-ar">السنن الرواتب في السفر</span></a>
+                <a href="#q3" class="toc-item"><span class="toc-num"><span class="content-en">3</span><span class="content-ar">٣</span></span> <span class="content-en">Distance to Shorten Prayers</span><span class="content-ar">مسافة قصر الصلاة</span></a>
+                <a href="#q4" class="toc-item"><span class="toc-num"><span class="content-en">4</span><span class="content-ar">٤</span></span> <span class="content-en">Praying Behind a Resident</span><span class="content-ar">الصلاة خلف المقيم</span></a>
+                <a href="#q5" class="toc-item"><span class="toc-num"><span class="content-en">5</span><span class="content-ar">٥</span></span> <span class="content-en">Maghrib Behind Isha Prayer</span><span class="content-ar">المغرب خلف صلاة العشاء</span></a>
+                <a href="#q6" class="toc-item"><span class="toc-num"><span class="content-en">6</span><span class="content-ar">٦</span></span> <span class="content-en">When Can He Start Shortening?</span><span class="content-ar">متى يبدأ القصر؟</span></a>
+                <a href="#q7" class="toc-item"><span class="toc-num"><span class="content-en">7</span><span class="content-ar">٧</span></span> <span class="content-en">Duration of Shortening</span><span class="content-ar">مدة القصر</span></a>
+                <a href="#q8" class="toc-item"><span class="toc-num"><span class="content-en">8</span><span class="content-ar">٨</span></span> <span class="content-en">Adhkaar When Combining</span><span class="content-ar">الأذكار عند الجمع</span></a>
+                <a href="#q9" class="toc-item"><span class="toc-num"><span class="content-en">9</span><span class="content-ar">٩</span></span> <span class="content-en">Who Leads the Prayer?</span><span class="content-ar">من الأولى بالإمامة؟</span></a>
+                <a href="#q10" class="toc-item"><span class="toc-num"><span class="content-en">10</span><span class="content-ar">١٠</span></span> <span class="content-en">Qiblah Direction</span><span class="content-ar">اتجاه القبلة</span></a>
+                <a href="#q11" class="toc-item"><span class="toc-num"><span class="content-en">11</span><span class="content-ar">١١</span></span> <span class="content-en">Didn't Pray Before Travelling</span><span class="content-ar">لم يصلِّ حتى سافر</span></a>
+                <a href="#q12" class="toc-item"><span class="toc-num"><span class="content-en">12</span><span class="content-ar">١٢</span></span> <span class="content-en">Traveller Behind Resident</span><span class="content-ar">المسافر خلف المقيم</span></a>
+            </div>
+        </div>
+
+        <div class="section-divider" style="margin-top:0;">
+            <span class="divider-label content-en"><svg viewBox="0 0 24 24"><path d="M17.8 19.2L16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></svg> Travel Essentials</span>
+            <span class="divider-label divider-label-ar content-ar"><svg viewBox="0 0 24 24"><path d="M17.8 19.2L16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></svg> أساسيات السفر</span>
+        </div>
+
+        <!-- ─── Q1: Duaa of Riding and Travel ─── -->
+        <div class="qa-section reveal" id="q1">
+            <div class="qa-accordion">
+                <button class="qa-trigger" aria-expanded="false">
+                    <span class="q-badge"><span class="content-en">1</span><span class="content-ar">١</span></span>
+                    <span class="q-text">
+                        <span class="content-en">The Duaa of Riding and of Travel</span>
+                        <span class="content-ar q-title-ar">دعاء الركوب ودعاء السفر</span>
+                    </span>
+                    <span class="q-icon"></span>
+                </button>
+                <div class="qa-body">
+                    <div class="qa-content">
+                        <div class="content-en">
+                            <div class="answer-label"><span class="a-badge">A</span> Answer</div>
+
+                            <div class="duaa-block">
+                                <div class="duaa-label">Duaa of Riding</div>
+                                <div class="duaa-text-ar">بسم الله، والحمد لله، والله أكبر الله أكبر الله أكبر "سبحان الذي سخَّر لنا هذا وما كُنَّا له مقرنين وإنَّا إلى ربنا لمنقلبون"</div>
+                                <div class="duaa-text-en">"In the name of Allaah, and all praise is due to Allaah, and Allaah is the greatest; Allaah is the greatest; Allaah is the greatest. 'Flawless is He who provided us with this [i.e. means of transportation], and if it was not for him, we would not be able to create it ourselves. Verily, to our Lord we shall return."</div>
+                            </div>
+
+                            <div class="duaa-block">
+                                <div class="duaa-label">Duaa of Travel</div>
+                                <div class="duaa-text-ar">اللهم إنا نسألك في سفرنا هذا البر والتقوى، ومن العمل ما ترضى، اللهم هوِّن علينا سفرنا هذا واطو عنا بعده، اللهم أنت الصاحب في السفر والخليفة في الأهل، اللهم إني أعوذ بك من وعثاء السفر وكآبة المنظر وسوء المنقلب في المال والأهل</div>
+                                <div class="duaa-text-en">"O Allaah, we ask You, in this journey of ours, for goodness and piety, and for deeds that are pleasing to You. O Allaah, lighten this journey for us, and shorten its distance. O Allaah, You are our Companion in travel, and the caretaker of our family [back home]. O Allaah, I seek refuge in You from the hardships of travel, and from the bleak sights [i.e. as in deserted land], and from finding our family and property in misfortune upon returning."</div>
+                            </div>
+                        </div>
+
+                        <div class="content-ar">
+                            <div class="answer-label"><span class="a-badge">ج</span> الجواب</div>
+
+                            <div class="duaa-block">
+                                <div class="duaa-label">دعاء الركوب</div>
+                                <div class="duaa-text-ar">بسم الله، والحمد لله، والله أكبر الله أكبر الله أكبر "سبحان الذي سخَّر لنا هذا وما كُنَّا له مقرنين وإنَّا إلى ربنا لمنقلبون"</div>
+                            </div>
+
+                            <div class="duaa-block">
+                                <div class="duaa-label">دعاء السفر</div>
+                                <div class="duaa-text-ar">اللهم إنا نسألك في سفرنا هذا البر والتقوى، ومن العمل ما ترضى، اللهم هوِّن علينا سفرنا هذا واطو عنا بعده، اللهم أنت الصاحب في السفر والخليفة في الأهل، اللهم إني أعوذ بك من وعثاء السفر وكآبة المنظر وسوء المنقلب في المال والأهل</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ─── Q2: Should a Traveller Pray Sunnah? ─── -->
+        <div class="qa-section reveal" id="q2">
+            <div class="qa-accordion">
+                <button class="qa-trigger" aria-expanded="false">
+                    <span class="q-badge"><span class="content-en">2</span><span class="content-ar">٢</span></span>
+                    <span class="q-text">
+                        <span class="content-en">Should a Traveller Pray Sunnah?</span>
+                        <span class="content-ar q-title-ar">هل جميع النوافل تسقط في حال السفر؟</span>
+                    </span>
+                    <span class="q-icon"></span>
+                </button>
+                <div class="qa-body">
+                    <div class="qa-content">
+                        <div class="content-en">
+                            <div class="answer-label"><span class="a-badge">A</span> Answer</div>
+                            <p>The Traveller may offer whatever naafil prayers he wants. It is not Sunnah for him to omit any of the naafil prayers apart from the Sunnah prayers before and after Zuhr and the regular Sunnah prayers of Maghrib and 'Isha'. But apart from that the Traveller may offer any of the Sunnah prayers.</p>
+
+                            <div class="hadith-ref">
+                                <p>Muslim (680) narrated from Abu Qataadah that the Prophet prayed the regular Sunnah prayer of Fajr when travelling. And it was also proven that the Prophet prayed Duha with eight rak'ahs in Makkah.</p>
+                                <div class="hadith-source">Muslim 680</div>
+                            </div>
+
+                            <p>Shaykh Ibn 'Uthaymeen said: With regard to the regular Sunnah prayers, I have studied what was narrated in the Sunnah, and it seems to me that the regular Sunnah prayers of Zuhr, Maghrib and 'Isha' need not be offered (by the traveller), but he may offer other naafil prayers apart from that, such as the Sunnah of Fajr, the Sunnah of Witr, qiyaam al-layl, Duha and tahiyyat al-masjid.</p>
+                            <span class="scholar-ref">Majmoo' Fataawa Ibn 'Uthaymeen, 15/258. Islam Q&amp;A 48997</span>
+                        </div>
+
+                        <div class="content-ar">
+                            <div class="answer-label"><span class="a-badge">ج</span> الجواب</div>
+                            <p>السنن الرواتب التي تسقط في السفر هي سنة الظهر القبلية والبعدية وراتبة المغرب - وهي بعدية - وراتبة العشاء - وهي بعدية - ولا تسقط سنة الفجر ولا يسقط الوتر بل يصلي سنة الفجر والوتر. وله أن يصلي صلاة الضحى، وبعد الوضوء، وعند دخول المسجد.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ─── Q3: Distance to Shorten Prayers ─── -->
+        <div class="qa-section reveal" id="q3">
+            <div class="qa-accordion">
+                <button class="qa-trigger" aria-expanded="false">
+                    <span class="q-badge"><span class="content-en">3</span><span class="content-ar">٣</span></span>
+                    <span class="q-text">
+                        <span class="content-en">Distance to Shorten Prayers</span>
+                        <span class="content-ar q-title-ar">ما المسافة التي يجوز فيها قصر الصلاة؟</span>
+                    </span>
+                    <span class="q-icon"></span>
+                </button>
+                <div class="qa-body">
+                    <div class="qa-content">
+                        <div class="content-en">
+                            <div class="answer-label"><span class="a-badge">A</span> Answer</div>
+                            <p>The Standing Committee was asked about the distance at which a traveler may shorten his prayers. They replied: The distance at which a traveler may shorten his prayers is approximately 80 km, some scholars are of the view that traveling is not to be defined by a specific distance, rather it should be defined according to custom: whatever people customarily regard as traveling is the traveling to which the shar'i rulings apply, such as joining and shortening prayers, and not fasting.</p>
+                            <p>If the Traveller reaches the city and intends to stay there for more than four days, then he cannot avail himself of the concession of travelling. If he intends to stay for four days or less, he may avail himself of the concession. If he does not know when he will finish his business, he may avail himself of the concessions even if that goes on for a lengthy period.</p>
+                            <span class="scholar-ref">Islam Q&amp;A 105844/38079</span>
+                        </div>
+
+                        <div class="content-ar">
+                            <div class="answer-label"><span class="a-badge">ج</span> الجواب</div>
+                            <p>إذا كان المكان مما يعد في عرف الناس سفراً، فأنتم مسافرون فيجوز لكم أن تترخصوا برخص السفر الأربع... ويجوز لكم بل الأفضل لكم القصر(قصر الصلاة الرباعية)، أما الجمع الأفضل أن لا تجمعوا إلا أن يشق عليكم ترك الجمع فاجمعوا.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ─── Q4: Prayer of Traveller Behind a Non-Traveller ─── -->
+        <div class="qa-section reveal" id="q4">
+            <div class="qa-accordion">
+                <button class="qa-trigger" aria-expanded="false">
+                    <span class="q-badge"><span class="content-en">4</span><span class="content-ar">٤</span></span>
+                    <span class="q-text">
+                        <span class="content-en">Prayer of the Traveller Behind a Non-Traveller</span>
+                        <span class="content-ar q-title-ar">صلاة المسافر خلف المقيم</span>
+                    </span>
+                    <span class="q-icon"></span>
+                </button>
+                <div class="qa-body">
+                    <div class="qa-content">
+                        <div class="content-en">
+                            <div class="answer-label"><span class="a-badge">A</span> Answer</div>
+                            <p>When the traveller prays behind a non-traveller, he has to offer the prayer in full, whether he catches up with the entire prayer or just one rak'ah, or less.</p>
+                            <p>Al-Athram said: I asked Abu 'Abd-Allaah (i.e., Imam Ahmad) about the traveller: should he join in the tashahhud of residents? He said: He should pray four rak'ahs. That was narrated from Ibn 'Umar, Ibn 'Abbaas and a number of the Taabi'een, and was also the view of al-Shaafa'i and Abu Haneefah.</p>
+
+                            <p><strong>The Evidence:</strong></p>
+                            <ol class="evidence-list">
+                                <li>The words of the Prophet: <em>"The imam is appointed to be followed, so do not differ from him."</em> (Bukhaari 722; Muslim 4141)</li>
+                                <li>The report narrated by Ahmad from Ibn 'Abbaas: <em>"Why does the traveller pray two rak'ahs when he is alone and four when he follows an imam who is a resident?"</em> He said: <em>"That is the Sunnah."</em> (Classed as saheeh by al-Albaani in Irwa' al-Ghaleel, 571. Islam Q&amp;A 21996)</li>
+                            </ol>
+                        </div>
+
+                        <div class="content-ar">
+                            <div class="answer-label"><span class="a-badge">ج</span> الجواب</div>
+                            <p>إذا صلى مسافر خلف مقيم فيلزمه أن يتم الصلاة، سواء أدرك الصلاة من أولها أو أدرك ركعة واحدة فقط أو أقل.</p>
+                            <div class="hadith-ref">
+                                <p>قال النبي صلى الله عليه وسلم: "إنما جعل الإمام ليؤتم به فلا تختلفوا عليه"</p>
+                                <div class="hadith-source">رواه البخاري (722) ومسلم (4141)</div>
+                            </div>
+                            <p>وعن ابن عباس رضي الله عنهما أنه سئل: ما بال المسافر يصلي ركعتين إذا انفرد وأربعا إذا ائتم بمقيم؟ قال: تلك السنة.</p>
+                            <span class="scholar-ref">صححه الألباني في إرواء الغليل (571). الإسلام سؤال وجواب 21996</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ─── Q5: Praying Maghrib Behind One Praying Isha ─── -->
+        <div class="qa-section reveal" id="q5">
+            <div class="qa-accordion">
+                <button class="qa-trigger" aria-expanded="false">
+                    <span class="q-badge"><span class="content-en">5</span><span class="content-ar">٥</span></span>
+                    <span class="q-text">
+                        <span class="content-en">Praying Maghrib Behind One Praying Isha</span>
+                        <span class="content-ar q-title-ar">من دخل المسجد والإمام يصلي العشاء وهو لم يصلِّ المغرب</span>
+                    </span>
+                    <span class="q-icon"></span>
+                </button>
+                <div class="qa-body">
+                    <div class="qa-content">
+                        <div class="content-en">
+                            <div class="answer-label"><span class="a-badge">A</span> Answer</div>
+                            <p>Shaykh Ibn 'Uthaymeen said: The correct view is that if a person comes to the mosque and the imam is praying 'Isha', whether he is with a group or not, he should join the imam, with the intention of praying Maghrib. It does not matter if the imam's intention is different. The Prophet said: <em>"Actions are but by intentions, and each person will have but that which he intended."</em></p>
+                            <p>If they join him in the second rak'ah, they can say the tasleem with him, because they will have prayed three rak'ahs. If they join him in the first rak'ah, then when he stands up for the fourth rak'ah, they can sit and recite the Tashahhud and say the tasleem, then join him in what remains of 'Isha prayer.</p>
+                            <p>The second opinion is that they should join him with the intention of praying 'Isha', then pray Maghrib after that. But the first view which we mentioned is the correct one.</p>
+                            <span class="scholar-ref">Liqaa'at al-Baab il-Maftooh, 3/425. Islam Q&amp;A 21996</span>
+                        </div>
+
+                        <div class="content-ar">
+                            <div class="answer-label"><span class="a-badge">ج</span> الجواب</div>
+                            <p>الصحيح أنه يدخل معهم بنية المغرب، وهم يصلون العشاء، ولا يضر اختلاف النية بين الإمام والمأموم. فإذا صلى الإمام ثلاثاً وقام للرابعة جلس هذا المقيم وقرأ التشهد وهو مخير بين أن ينتظر الإمام فإذا سلم سلمه معه أو يجوز له أن يسلم قبل الإمام.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ─── Q6: Can He Shorten Prayers Before Leaving His House? ─── -->
+        <div class="qa-section reveal" id="q6">
+            <div class="qa-accordion">
+                <button class="qa-trigger" aria-expanded="false">
+                    <span class="q-badge"><span class="content-en">6</span><span class="content-ar">٦</span></span>
+                    <span class="q-text">
+                        <span class="content-en">Can He Shorten Prayers Before Leaving His House?</span>
+                        <span class="content-ar q-title-ar">متى يشرع للمسافر الترخص برخص السفر؟</span>
+                    </span>
+                    <span class="q-icon"></span>
+                </button>
+                <div class="qa-body">
+                    <div class="qa-content">
+                        <div class="content-en">
+                            <div class="answer-label"><span class="a-badge">A</span> Answer</div>
+                            <p>The traveller cannot avail himself of the concessions for travelling until he has left his town and passed the boundary, then he may avail himself of those concessions so long as he continues to travel, until he returns to his home. It is not permissible for him to shorten his prayers when he is still in his house or town.</p>
+                            <p>The scholars differed with regard to his breaking the fast. Some said that it is permissible for him to break his fast once he has resolved to travel for sure and has prepared his means of transportation, but the majority said that he is not allowed to break his fast until it becomes permissible for him to shorten his prayers, which is when he has passed the last buildings. This view is stronger and is more on the safe side.</p>
+                            <span class="scholar-ref">Islam Q&amp;A 21996</span>
+                        </div>
+
+                        <div class="content-ar">
+                            <div class="answer-label"><span class="a-badge">ج</span> الجواب</div>
+                            <p>المسافر لا يترخص بأحكام السفر إلا إذا خرج من بلده وجاوزها. وعليه فلا يجوز له أن يقصر الصلاة إلا أن يتجاوز بنيان بلده أو عامر قريته. واختلف العلماء في الفطر... والأحوط وهذا القول هو الأقوى.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="section-divider">
+            <span class="divider-label content-en"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg> Duration &amp; Adhkaar</span>
+            <span class="divider-label divider-label-ar content-ar"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg> المدة والأذكار</span>
+        </div>
+
+        <!-- ─── Q7: Duration of Shortening Prayer ─── -->
+        <div class="qa-section reveal" id="q7">
+            <div class="qa-accordion">
+                <button class="qa-trigger" aria-expanded="false">
+                    <span class="q-badge"><span class="content-en">7</span><span class="content-ar">٧</span></span>
+                    <span class="q-text">
+                        <span class="content-en">Duration of Shortening Prayer</span>
+                        <span class="content-ar q-title-ar">كم المدة التي يجوز فيها قصر الصلاة للمسافر؟</span>
+                    </span>
+                    <span class="q-icon"></span>
+                </button>
+                <div class="qa-body">
+                    <div class="qa-content">
+                        <div class="content-en">
+                            <div class="answer-label"><span class="a-badge">A</span> Answer</div>
+                            <p>The traveller may shorten prayers if the stay is four days or less. If a person intends to stay for more than four days, he must complete the prayer in full. However, if someone is staying for a prolonged period for study or other affairs and intends a long stay, then he is obligated to pray in full. The relied-upon ruling in this matter is that the stay should be four days or less for the shortening concession to apply.</p>
+                        </div>
+
+                        <div class="content-ar">
+                            <div class="answer-label"><span class="a-badge">ج</span> الجواب</div>
+                            <p>يقصر المسافر إذا كانت الإقامة أربعة أيام فأقل... أما من أقام إقامة طويلة للدراسة أو لغيرها من الشئون وهو يعزم على الإقامة مدة طويلة فهذا الواجب عليه الإتمام... المعتمد في هذا كله هو أن الإقامة تكون أربعة أيام فأقل.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ─── Q8: When to Say Adhkaar When Combining Prayers ─── -->
+        <div class="qa-section reveal" id="q8">
+            <div class="qa-accordion">
+                <button class="qa-trigger" aria-expanded="false">
+                    <span class="q-badge"><span class="content-en">8</span><span class="content-ar">٨</span></span>
+                    <span class="q-text">
+                        <span class="content-en">When to Say Adhkaar When Combining Prayers</span>
+                        <span class="content-ar q-title-ar">متى نقرأ الأذكار عند جمع الصلوات؟</span>
+                    </span>
+                    <span class="q-icon"></span>
+                </button>
+                <div class="qa-body">
+                    <div class="qa-content">
+                        <div class="content-en">
+                            <div class="answer-label"><span class="a-badge">A</span> Answer</div>
+                            <p>When combining prayers, how should he say the Adhkaar that are said after the prayer? With regard to the adhkaar, it seems that it is sufficient to say them only once, because it is as if the two prayers have become one, so it is sufficient to say the adhkaar once. But one should stick to that which is more general.</p>
+                            <p>For example, when combining Maghrib and 'Isha', in the case of Maghrib it is Sunnah to mention Allaah ten times [i.e., to say <em>Laa ilaaha ill-Allaah wahdahu laa shareeka lah, lahu'l-mulk wa lahu'l-hamd wa huwa 'ala kulli shay'in qadeer</em> ten times], and in the case of 'Isha' it is Sunnah to say it three times, so one should choose the higher number, because the lower number is included in the higher number.</p>
+                            <span class="scholar-ref">Shaykh Ibn 'Uthaymeen, Islam Q&amp;A 108375</span>
+                        </div>
+
+                        <div class="content-ar">
+                            <div class="answer-label"><span class="a-badge">ج</span> الجواب</div>
+                            <p>إذا كان الإمام يترك فرصة للأذكار بعد الصلاة الأولى... وللمصلي أن يأتيَ لكل صلاة بأذكارها، فالأمر في هذا واسع بفضل الله تعالى.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ─── Q9: Who Has Right of Imamah? ─── -->
+        <div class="qa-section reveal" id="q9">
+            <div class="qa-accordion">
+                <button class="qa-trigger" aria-expanded="false">
+                    <span class="q-badge"><span class="content-en">9</span><span class="content-ar">٩</span></span>
+                    <span class="q-text">
+                        <span class="content-en">Who Has Right of Imamah - Traveler or Resident?</span>
+                        <span class="content-ar q-title-ar">من الأولى بالإمامة المسافر أم المقيم؟</span>
+                    </span>
+                    <span class="q-icon"></span>
+                </button>
+                <div class="qa-body">
+                    <div class="qa-content">
+                        <div class="content-en">
+                            <div class="answer-label"><span class="a-badge">A</span> Answer</div>
+                            <p>The person who is best versed in the recitation of the Book of Allah, should lead the prayer, according to the text from the Prophet. So, the one who has the more right is the more capable of recitation Qura'an, whether he was a traveler or non-traveler.</p>
+                            <p>However, in case their skills are close, then the resident has more right of leading the prayer. That is because if the traveler prayed, he will shorten his prayer. If he shortens his prayer, this means that a portion of the prayer of the non-travelers behind him will be completed individually.</p>
+                            <span class="scholar-ref">Shaykh Saad Ibn Turki Al Khathlan</span>
+                        </div>
+
+                        <div class="content-ar">
+                            <div class="answer-label"><span class="a-badge">ج</span> الجواب</div>
+                            <p>الأولى بالإمامة الأقرأ لكتاب الله عز وجل... ولكن عند التقارب أن يكونوا متقاربين في حفظ القرآن وفي العلم ونحو ذلك فالأولى في هذه الحال أن يؤمَّ المقيم.</p>
+                            <span class="scholar-ref">الشيخ سعد بن تركي الخثلان</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ─── Q10: Cannot Determine Direction of Qiblah ─── -->
+        <div class="qa-section reveal" id="q10">
+            <div class="qa-accordion">
+                <button class="qa-trigger" aria-expanded="false">
+                    <span class="q-badge"><span class="content-en">10</span><span class="content-ar">١٠</span></span>
+                    <span class="q-text">
+                        <span class="content-en">Cannot Determine Direction of Qiblah</span>
+                        <span class="content-ar q-title-ar">إذا صلى المسافر لغير القبلة فهل عليه إعادة الصلاة؟</span>
+                    </span>
+                    <span class="q-icon"></span>
+                </button>
+                <div class="qa-body">
+                    <div class="qa-content">
+                        <div class="content-en">
+                            <div class="answer-label"><span class="a-badge">A</span> Answer</div>
+                            <p>If the Muslim is in a place where he cannot determine the direction of the qiblah, then he should pray facing the direction which he thinks is most likely to be the direction of the qiblah, and he does not have to repeat the prayer after that. Rather his prayer is valid but he does not have to do anything else.</p>
+                            <p>Shaykh Ibn Baaz was asked about the ruling on one who prays facing a direction other than the qiblah after trying to work it out. He replied: If the Muslim is on a journey or is in a land where it is not easy for him to find someone who can show him the direction of the qiblah, then his prayer is valid, if he did his best to work out the direction. But if he is in a Muslim country, then his prayer is not valid, because he could have asked someone.</p>
+                            <span class="scholar-ref">Majmoo' al-Fataawa, 10/420. Islam Q&amp;A 148900</span>
+                        </div>
+
+                        <div class="content-ar">
+                            <div class="answer-label"><span class="a-badge">ج</span> الجواب</div>
+                            <p>إذا صلى الإنسان ثم تبين له أنه كان منحرفا عن القبلة، فإن كان الانحراف قليلاً فإن هذا لا يضر ولا تبطل به الصلاة...</p>
+                            <ol class="evidence-list">
+                                <li>فإن كان الإنسان قد تحرى واجتهد، فلا يلزمه إعادة الصلاة.</li>
+                                <li>وأما إذا لم يجتهد ولم يتحرَّ، فيلزمه إعادة الصلاة.</li>
+                            </ol>
+                            <span class="scholar-ref">مجموع الفتاوى 10/420. الإسلام سؤال وجواب 148900</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="section-divider">
+            <span class="divider-label content-en"><svg viewBox="0 0 24 24"><path d="M12 22V2"/><path d="M5 12l7-7 7 7"/><path d="M3 22h18"/></svg> Special Cases</span>
+            <span class="divider-label divider-label-ar content-ar"><svg viewBox="0 0 24 24"><path d="M12 22V2"/><path d="M5 12l7-7 7 7"/><path d="M3 22h18"/></svg> حالات خاصة</span>
+        </div>
+
+        <!-- ─── Q11: Didn't Pray and Traveled ─── -->
+        <div class="qa-section reveal" id="q11">
+            <div class="qa-accordion">
+                <button class="qa-trigger" aria-expanded="false">
+                    <span class="q-badge"><span class="content-en">11</span><span class="content-ar">١١</span></span>
+                    <span class="q-text">
+                        <span class="content-en">Didn't Pray and Traveled - Shorten or Complete?</span>
+                        <span class="content-ar q-title-ar">حلت عليه الصلاة وهو مقيم ولم يصلها حتى سافر</span>
+                    </span>
+                    <span class="q-icon"></span>
+                </button>
+                <div class="qa-body">
+                    <div class="qa-content">
+                        <div class="content-en">
+                            <div class="answer-label"><span class="a-badge">A</span> Answer</div>
+                            <p><strong>Case 1:</strong> If the prayer time entered while he was a resident and he did not pray until he traveled, it is prescribed for him to shorten, taking into consideration his state at the time of performing the prayer, because he is a traveller. This is the view chosen by Shaykh al-Islam Ibn Taymiyyah.</p>
+                            <p><strong>Case 2:</strong> If the prayer time entered while he was travelling and he did not pray until he became a resident, then he must pray in full, taking into consideration his state at the time of performing the prayer, because he is a resident and the reason for shortening (travel) has ceased.</p>
+                        </div>
+
+                        <div class="content-ar">
+                            <div class="answer-label"><span class="a-badge">ج</span> الجواب</div>
+                            <p>يشرع أن يقصر، اعتبار بحاله عند فعل الصلاة، لأنه مسافر، وهو اختيار شيخ الإسلام ابن تيمية.</p>
+                            <p>ومن حلت عليه الصلاة وهو مسافر ولم يصلها حتى أقام، يلزمه أن يتم، اعتبار بحاله عند فعل الصلاة، لأنه مقيم ولأن علة السفر قد زالت.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ─── Q12: Traveller Behind Resident ─── -->
+        <div class="qa-section reveal" id="q12">
+            <div class="qa-accordion">
+                <button class="qa-trigger" aria-expanded="false">
+                    <span class="q-badge"><span class="content-en">12</span><span class="content-ar">١٢</span></span>
+                    <span class="q-text">
+                        <span class="content-en">Traveller Behind Resident - Shorten or Complete?</span>
+                        <span class="content-ar q-title-ar">إذا صلى مسافر خلف مقيم فهل يقصر الصلاة أم يتمها؟</span>
+                    </span>
+                    <span class="q-icon"></span>
+                </button>
+                <div class="qa-body">
+                    <div class="qa-content">
+                        <div class="content-en">
+                            <div class="answer-label"><span class="a-badge">A</span> Answer</div>
+                            <p>If a traveller prays behind a resident (non-traveller), he must complete the prayer in full. This applies whether he caught the prayer from the beginning, or caught only one rak'ah, two rak'ahs, or three. It is not permissible for him to shorten.</p>
+                        </div>
+
+                        <div class="content-ar">
+                            <div class="answer-label"><span class="a-badge">ج</span> الجواب</div>
+                            <p>يلزمه أن يتم، سواء كان أدرك الصلاة من أولها أو أدرك ركعة واحدة فقط أو ركعتين أو ثلاث، ولا يجوز له القصر.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ══════════════════════════════════════════════════════════
+             SUMMARY SECTION
+             ══════════════════════════════════════════════════════════ -->
+        <section class="summary-section reveal" id="summary">
+            <div class="summary-card">
+                <div class="content-en">
+                    <h2>Key Traveller Prayer Rulings</h2>
+                </div>
+                <div class="content-ar">
+                    <h2 style="color:#fff;">ملخص أحكام صلاة المسافر</h2>
+                </div>
+
+                <div class="summary-grid">
+                    <div class="summary-item">
+                        <span class="item-icon"><svg viewBox="0 0 24 24"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg></span>
+                        <div class="content-en">
+                            <div class="item-label">Shortening</div>
+                            <div class="item-value">4-rak'ah prayers become 2 rak'ahs</div>
+                        </div>
+                        <div class="content-ar">
+                            <div class="item-label">القصر</div>
+                            <div class="item-value">الصلاة الرباعية تقصر إلى ركعتين</div>
+                        </div>
+                    </div>
+
+                    <div class="summary-item">
+                        <span class="item-icon"><svg viewBox="0 0 24 24"><path d="M16 3h5v5"/><path d="M8 3H3v5"/><path d="M21 3l-7 7"/><path d="M3 3l7 7"/><path d="M16 21h5v-5"/><path d="M8 21H3v-5"/><path d="M21 21l-7-7"/><path d="M3 21l7-7"/></svg></span>
+                        <div class="content-en">
+                            <div class="item-label">Combining</div>
+                            <div class="item-value">Zuhr + Asr, Maghrib + Isha</div>
+                        </div>
+                        <div class="content-ar">
+                            <div class="item-label">الجمع</div>
+                            <div class="item-value">الظهر مع العصر، المغرب مع العشاء</div>
+                        </div>
+                    </div>
+
+                    <div class="summary-item">
+                        <span class="item-icon"><svg viewBox="0 0 24 24"><path d="M18 6L6 18"/><circle cx="6" cy="6" r="2"/><circle cx="18" cy="18" r="2"/></svg></span>
+                        <div class="content-en">
+                            <div class="item-label">Distance</div>
+                            <div class="item-value">~80 km or what is customarily considered travel</div>
+                        </div>
+                        <div class="content-ar">
+                            <div class="item-label">المسافة</div>
+                            <div class="item-value">حوالي ٨٠ كم أو ما يعده الناس سفرا في العرف</div>
+                        </div>
+                    </div>
+
+                    <div class="summary-item">
+                        <span class="item-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></span>
+                        <div class="content-en">
+                            <div class="item-label">Duration</div>
+                            <div class="item-value">4 days or less to continue shortening</div>
+                        </div>
+                        <div class="content-ar">
+                            <div class="item-label">المدة</div>
+                            <div class="item-value">أربعة أيام فأقل يجوز فيها القصر</div>
+                        </div>
+                    </div>
+
+                    <div class="summary-item">
+                        <span class="item-icon"><svg viewBox="0 0 24 24"><path d="M12 22V2"/><path d="M5 12l7-7 7 7"/><path d="M3 22h18"/></svg></span>
+                        <div class="content-en">
+                            <div class="item-label">Start of Concession</div>
+                            <div class="item-value">After passing the boundary of one's city</div>
+                        </div>
+                        <div class="content-ar">
+                            <div class="item-label">بداية الرخصة</div>
+                            <div class="item-value">بعد تجاوز بنيان البلد</div>
+                        </div>
+                    </div>
+
+                    <div class="summary-item">
+                        <span class="item-icon"><svg viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/><path d="M8 7h8"/><path d="M8 11h6"/></svg></span>
+                        <div class="content-en">
+                            <div class="item-label">Sunnah Prayers</div>
+                            <div class="item-value">Drop Zuhr/Maghrib/Isha regular sunnah; keep Fajr sunnah, Witr, Duha</div>
+                        </div>
+                        <div class="content-ar">
+                            <div class="item-label">السنن الرواتب</div>
+                            <div class="item-value">تسقط راتبة الظهر والمغرب والعشاء، وتبقى سنة الفجر والوتر والضحى</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ══════════════════════════════════════════════════════════
+         FOOTER
+         ══════════════════════════════════════════════════════════ -->
+    <footer style="background:#133e45; color:rgba(255,255,255,0.8); text-align:center; padding:50px 20px 30px;">
+        <div class="content-en">
+            <div style="font-family:'Amiri',serif; font-size:1.5rem; color:#c9a84c; margin-bottom:12px;">Fiqh Topics</div>
+            <p style="font-size:0.9rem; margin-bottom:6px; max-width:none;">Compiled from the works of trusted scholars for educational purposes.</p>
+            <div style="margin-top:20px; font-size:0.8rem; opacity:0.5;">
+                <p style="max-width:none;">Sources include: Shaykh Khalid Ibn Ibrahim Al-Hibshi, Shaykh Ibn 'Uthaymeen, Shaykh Ibn Baaz,<br>Islam Question &amp; Answer, and the Standing Committee for Scholarly Research and Ifta.</p>
+            </div>
+        </div>
+        <div class="content-ar">
+            <div style="font-family:'Amiri',serif; font-size:1.5rem; color:#c9a84c; margin-bottom:12px;">مواضيع فقهية</div>
+            <p style="font-size:0.9rem; margin-bottom:6px; max-width:none;">جُمعت من أعمال العلماء الموثوقين لأغراض تعليمية.</p>
+            <div style="margin-top:20px; font-size:0.8rem; opacity:0.5;">
+                <p style="max-width:none;">المصادر: الشيخ خالد بن إبراهيم الحبشي، الشيخ ابن عثيمين، الشيخ ابن باز،<br>الإسلام سؤال وجواب، واللجنة الدائمة للبحوث العلمية والإفتاء.</p>
+            </div>
+        </div>
+        <div style="margin-top:24px; font-family:'Amiri',serif; font-size:1.1rem; color:#c9a84c; opacity:0.5; direction:rtl;">سبحانك اللهم وبحمدك أشهد أن لا إله إلا أنت أستغفرك وأتوب إليك</div>
+    </footer>
+
+    <!-- ══════════════════════════════════════════════════════════
+         BACK TO TOP
+         ══════════════════════════════════════════════════════════ -->
+    <!-- Progress Pill -->
+    <div class="progress-pill" id="progressPill">
+        <div class="pill-label" id="progressLabel">1 / 12</div>
+        <div class="pill-track">
+            <div class="pill-fill" id="progressFill" style="height:0%"></div>
+        </div>
+    </div>
+
+    <button id="backToTop" class="back-to-top-btn" aria-label="Back to top" title="Back to top">&#8593;</button>
+
+    <!-- ══════════════════════════════════════════════════════════
+         JAVASCRIPT
+         ══════════════════════════════════════════════════════════ -->
+    <script src="../js/main.js"></script>
+    <script>
+    (function() {
+        'use strict';
+
+        /* ── Mobile menu toggle ── */
+        var menuToggle = document.getElementById('menu-toggle');
+        var navLinks = document.getElementById('nav-links');
+        if (menuToggle && navLinks) {
+            menuToggle.addEventListener('click', function() {
+                navLinks.classList.toggle('open');
+                menuToggle.classList.toggle('active');
+            });
+        }
+
+        // --- Language Toggle (2-state: EN / AR) ---
+        (function() {
+            var LANG_KEY = 'fiqh-preferred-lang';
+            var body = document.body;
+            var buttons = document.querySelectorAll('#lang-switch button');
+            var saved = localStorage.getItem(LANG_KEY) || 'en';
+
+            function setLang(lang) {
+                document.querySelectorAll('.content-ar, .content-en').forEach(function(el) {
+                    el.style.display = '';
+                });
+                body.classList.remove('lang-en', 'lang-ar', 'show-arabic');
+                body.classList.add('lang-' + lang);
+                document.documentElement.lang = lang;
+                document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+                buttons.forEach(function(btn) {
+                    btn.classList.toggle('active', btn.getAttribute('data-lang') === lang);
+                });
+                localStorage.setItem(LANG_KEY, lang);
+            }
+
+            setLang(saved);
+
+            buttons.forEach(function(btn) {
+                btn.addEventListener('click', function() {
+                    setLang(btn.getAttribute('data-lang'));
+                });
+            });
+        })();
+
+        /* ── Accordion toggle ── */
+        var triggers = document.querySelectorAll('.qa-trigger');
+        triggers.forEach(function(trigger) {
+            trigger.addEventListener('click', function() {
+                var accordion = this.closest('.qa-accordion');
+                var isActive = accordion.classList.contains('active');
+                var expanded = !isActive;
+
+                // Close all others (optional -remove for multi-open)
+                // document.querySelectorAll('.qa-accordion.active').forEach(function(a) {
+                //     a.classList.remove('active');
+                //     a.querySelector('.qa-trigger').setAttribute('aria-expanded', 'false');
+                // });
+
+                accordion.classList.toggle('active');
+                this.setAttribute('aria-expanded', String(expanded));
+            });
+        });
+
+        /* ── Back to top ── */
+        var backToTop = document.getElementById('backToTop');
+        if (backToTop) {
+            window.addEventListener('scroll', function() {
+                if (window.scrollY > 400) {
+                    backToTop.classList.add('visible');
+                } else {
+                    backToTop.classList.remove('visible');
+                }
+            });
+            backToTop.addEventListener('click', function() {
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            });
+        }
+
+        /* ── Scroll reveal (IntersectionObserver) ── */
+        var revealElements = document.querySelectorAll('.reveal');
+        if ('IntersectionObserver' in window) {
+            var observer = new IntersectionObserver(function(entries) {
+                entries.forEach(function(entry) {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
+
+            revealElements.forEach(function(el) {
+                observer.observe(el);
+            });
+        } else {
+            // Fallback: show all
+            revealElements.forEach(function(el) {
+                el.classList.add('visible');
+            });
+        }
+
+        /* ── Smooth scroll for hash links (TOC & others) ── */
+        document.querySelectorAll('a[href^="#"]').forEach(function(anchor) {
+            anchor.addEventListener('click', function(e) {
+                var target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    e.preventDefault();
+                    var yOffset = -80;
+                    var y = target.getBoundingClientRect().top + window.pageYOffset + yOffset;
+                    window.scrollTo({ top: y, behavior: 'smooth' });
+                    // Auto-open the accordion if clicking a question link
+                    var accordion = target.querySelector('.qa-accordion');
+                    if (accordion && !accordion.classList.contains('active')) {
+                        setTimeout(function() {
+                            accordion.classList.add('active');
+                            accordion.querySelector('.qa-trigger').setAttribute('aria-expanded', 'true');
+                        }, 400);
+                    }
+                }
+            });
+        });
+
+        /* ── Progress pill tracker ── */
+        (function() {
+            var pill = document.getElementById('progressPill');
+            var label = document.getElementById('progressLabel');
+            var fill = document.getElementById('progressFill');
+            var sections = document.querySelectorAll('.qa-section');
+            var mainContent = document.querySelector('.main-content');
+            if (!pill || !sections.length) return;
+
+            function updateProgress() {
+                var mainRect = mainContent.getBoundingClientRect();
+                // Show pill only when scrolled into the Q&A area
+                if (mainRect.top < 100 && mainRect.bottom > 200) {
+                    pill.classList.add('visible');
+                } else {
+                    pill.classList.remove('visible');
+                    return;
+                }
+
+                var current = 0;
+                sections.forEach(function(section, i) {
+                    var rect = section.getBoundingClientRect();
+                    if (rect.top < window.innerHeight * 0.4) {
+                        current = i + 1;
+                    }
+                });
+                if (current < 1) current = 1;
+                var pct = (current / sections.length) * 100;
+                label.textContent = current + ' / ' + sections.length;
+                fill.style.height = pct + '%';
+            }
+
+            window.addEventListener('scroll', updateProgress, { passive: true });
+            updateProgress();
+        })();
+
+    })();
+    </script>
+
+</body>
+</html>

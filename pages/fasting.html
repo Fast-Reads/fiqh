@@ -1,0 +1,1253 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fasting Rulings - What Invalidates the Fast and What Does Not</title>
+    <meta name="description" content="A comprehensive bilingual reference of what invalidates the fast and what does not, covering medical procedures, daily activities, and common scenarios with scholarly notes.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Inter:wght@300;400;500;600;700;800&family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        /* ================================================================
+           FASTING PAGE -Inline Styles
+           ================================================================ */
+
+        /* Hero */
+        .fasting-hero {
+            background: linear-gradient(135deg, #1b6d3a 0%, #145a2e 40%, #0d3b42 80%, #1a535c 100%);
+            color: white;
+            padding: 100px 20px 70px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        .fasting-hero::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background: url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.04'%3E%3Cpath d='M40 0C26.745 0 16 10.745 16 24c0 6.63 2.686 12.63 7.029 16.971L40 58l16.971-17.029C61.314 36.63 64 30.63 64 24 64 10.745 53.255 0 40 0zm0 34c-5.523 0-10-4.477-10-10s4.477-10 10-10 10 4.477 10 10-4.477 10-10 10z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E") repeat;
+            opacity: 0.5;
+        }
+        .fasting-hero::after {
+            content: '';
+            position: absolute;
+            bottom: -2px;
+            left: 0;
+            right: 0;
+            height: 60px;
+            background: linear-gradient(to top, var(--color-cream, #fdf6e3), transparent);
+        }
+        .fasting-hero .hero-content {
+            position: relative;
+            z-index: 1;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .fasting-hero .bismillah {
+            font-family: 'Amiri', serif;
+            font-size: 2rem;
+            color: #82e0aa;
+            margin-bottom: 24px;
+            opacity: 0.9;
+        }
+        .fasting-hero h1 {
+            font-family: 'Inter', sans-serif;
+            font-size: 2.8rem;
+            font-weight: 800;
+            margin-bottom: 10px;
+            color: white;
+            letter-spacing: -0.02em;
+        }
+        .fasting-hero .arabic-main-title {
+            font-family: 'Noto Naskh Arabic', 'Amiri', serif;
+            font-size: 2.4rem;
+            color: #82e0aa;
+            margin-bottom: 20px;
+            display: block;
+            direction: rtl;
+        }
+        .fasting-hero .hero-subtitle {
+            font-size: 1.15rem;
+            opacity: 0.88;
+            max-width: 600px;
+            margin: 0 auto;
+            line-height: 1.8;
+        }
+        .fasting-hero .hero-icon {
+            font-size: 3.5rem;
+            margin-bottom: 16px;
+            display: block;
+        }
+
+        /* Page container */
+        .page-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px 60px;
+        }
+
+        /* Breadcrumbs override for this page */
+        .breadcrumb-bar {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 16px 20px 0;
+        }
+
+        /* Summary cards */
+        .summary-strip {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 16px;
+            margin: 30px 0 40px;
+        }
+        .summary-card {
+            background: white;
+            border-radius: 12px;
+            padding: 24px 20px;
+            text-align: center;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+            border: 1px solid #ede9e0;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .summary-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+        }
+        .summary-card .stat-icon {
+            font-size: 2rem;
+            margin-bottom: 8px;
+            display: block;
+        }
+        .summary-card .stat-number {
+            font-size: 2.2rem;
+            font-weight: 800;
+            line-height: 1.2;
+        }
+        .summary-card .stat-label {
+            font-size: 0.85rem;
+            color: #666;
+            margin-top: 4px;
+        }
+        .summary-card.card-invalidates .stat-number { color: #c0392b; }
+        .summary-card.card-valid .stat-number { color: #27ae60; }
+        .summary-card.card-total .stat-number { color: #1a535c; }
+        .summary-card.card-bilingual .stat-number { color: #c9a84c; }
+
+        /* Action bar (language toggle + print) */
+        .action-bar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-bottom: 30px;
+            padding: 16px 20px;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+            border: 1px solid #ede9e0;
+        }
+        .action-bar .action-group {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+        .lang-switch {
+            display: inline-flex;
+            align-items: center;
+            border: 2px solid #e0ddd5;
+            border-radius: 9999px;
+            overflow: hidden;
+            background: #faf9f6;
+        }
+        .lang-switch button {
+            padding: 8px 20px;
+            border: none;
+            background: transparent;
+            cursor: pointer;
+            font-weight: 600;
+            font-size: 0.9rem;
+            transition: all 0.25s ease;
+            color: #666;
+        }
+        .lang-switch button.active {
+            background: #1a535c;
+            color: #fff;
+        }
+        .lang-switch button:first-child {
+            border-radius: 9999px 0 0 9999px;
+        }
+        .lang-switch button:last-child {
+            border-radius: 0 9999px 9999px 0;
+            font-family: 'Noto Naskh Arabic', 'Amiri', serif;
+            font-size: 1rem;
+        }
+        .btn-print {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 8px 18px;
+            background: #1a535c;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 0.88rem;
+            font-weight: 600;
+            transition: background 0.2s ease, transform 0.2s ease;
+        }
+        .btn-print:hover {
+            background: #133e45;
+            transform: translateY(-1px);
+        }
+
+        /* Section headers */
+        .section-block {
+            margin-bottom: 50px;
+        }
+        .section-header {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            margin-bottom: 20px;
+            padding-bottom: 14px;
+            border-bottom: 3px solid;
+        }
+        .section-header.invalidates {
+            border-color: #c0392b;
+        }
+        .section-header.valid {
+            border-color: #27ae60;
+        }
+        .section-header .section-icon {
+            width: 48px;
+            height: 48px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            flex-shrink: 0;
+        }
+        .section-header.invalidates .section-icon {
+            background: #fdecea;
+            color: #c0392b;
+        }
+        .section-header.valid .section-icon {
+            background: #eafaf1;
+            color: #27ae60;
+        }
+        .section-header .section-titles h2 {
+            font-size: 1.5rem;
+            margin: 0;
+            padding: 0;
+            border: none;
+            color: #133e45;
+        }
+        .section-header .section-titles .section-arabic {
+            font-family: 'Noto Naskh Arabic', 'Amiri', serif;
+            font-size: 1.3rem;
+            color: #666;
+            margin-top: 2px;
+        }
+        .section-header .section-count {
+            margin-left: auto;
+            background: #f8f9fa;
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 0.82rem;
+            font-weight: 600;
+            color: #555;
+            white-space: nowrap;
+        }
+
+        /* Table filter */
+        .table-filter-wrap {
+            margin-bottom: 16px;
+        }
+        .table-filter {
+            width: 100%;
+            max-width: 400px;
+            padding: 10px 16px 10px 42px;
+            border: 2px solid #e0ddd5;
+            border-radius: 10px;
+            font-size: 0.95rem;
+            font-family: 'Inter', sans-serif;
+            background: white url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23999' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='11' cy='11' r='8'/%3E%3Cpath d='M21 21l-4.35-4.35'/%3E%3C/svg%3E") 14px center no-repeat;
+            transition: border-color 0.2s ease, box-shadow 0.2s ease;
+            outline: none;
+        }
+        .table-filter:focus {
+            border-color: #27ae60;
+            box-shadow: 0 0 0 3px rgba(39,174,96,0.12);
+        }
+        .table-filter-ar {
+            direction: rtl;
+            font-family: 'Noto Naskh Arabic', 'Amiri', serif;
+            background-position: calc(100% - 14px) center;
+            padding: 10px 42px 10px 16px;
+        }
+
+        /* Enhanced table styling */
+        .fasting-table-wrapper {
+            overflow-x: auto;
+            border-radius: 12px;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+            border: 1px solid #e0ddd5;
+            -webkit-overflow-scrolling: touch;
+        }
+        .fasting-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.92rem;
+        }
+        .fasting-table thead th {
+            padding: 14px 18px;
+            font-weight: 700;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+            white-space: nowrap;
+            border-bottom: 2px solid;
+        }
+        .fasting-table.table-invalidates thead th {
+            background: linear-gradient(135deg, #c0392b, #e74c3c);
+            color: white;
+            border-bottom-color: #a93226;
+        }
+        .fasting-table.table-valid thead th {
+            background: linear-gradient(135deg, #1e8449, #27ae60);
+            color: white;
+            border-bottom-color: #196f3d;
+        }
+        .fasting-table td {
+            padding: 13px 18px;
+            vertical-align: top;
+            line-height: 1.65;
+            border-bottom: 1px solid #ede9e0;
+        }
+        .fasting-table tbody tr:last-child td {
+            border-bottom: none;
+        }
+        .fasting-table.table-invalidates tbody tr:nth-child(odd) {
+            background: #fff;
+        }
+        .fasting-table.table-invalidates tbody tr:nth-child(even) {
+            background: #fef5f4;
+        }
+        .fasting-table.table-invalidates tbody tr:hover {
+            background: #fdecea;
+        }
+        .fasting-table.table-valid tbody tr:nth-child(odd) {
+            background: #fff;
+        }
+        .fasting-table.table-valid tbody tr:nth-child(even) {
+            background: #f2fcf5;
+        }
+        .fasting-table.table-valid tbody tr:hover {
+            background: #e3f8eb;
+        }
+
+        /* Row number */
+        .fasting-table .row-num {
+            width: 42px;
+            text-align: center;
+            font-weight: 700;
+            color: #999;
+            font-size: 0.82rem;
+        }
+        .fasting-table.table-invalidates .row-num {
+            color: #c0392b;
+        }
+        .fasting-table.table-valid .row-num {
+            color: #27ae60;
+        }
+
+        /* Reason column */
+        .fasting-table .reason-cell {
+            font-weight: 600;
+            color: #2d2d2d;
+            min-width: 200px;
+        }
+
+        /* Ruling badge in table */
+        .ruling-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.78rem;
+            font-weight: 700;
+            white-space: nowrap;
+        }
+        .ruling-badge.badge-red {
+            background: #fdecea;
+            color: #c0392b;
+            border: 1px solid rgba(192,57,43,0.15);
+        }
+        .ruling-badge.badge-green {
+            background: #eafaf1;
+            color: #27ae60;
+            border: 1px solid rgba(39,174,96,0.15);
+        }
+        .ruling-badge .badge-dot {
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            background: currentColor;
+        }
+
+        /* Note column */
+        .fasting-table .note-cell {
+            color: #555;
+            font-size: 0.88rem;
+            max-width: 320px;
+        }
+        .fasting-table .note-cell .note-dash {
+            color: #ccc;
+        }
+
+        /* Arabic table */
+        .fasting-table.table-arabic {
+            direction: rtl;
+            font-family: 'Noto Naskh Arabic', 'Amiri', serif;
+        }
+        .fasting-table.table-arabic thead th {
+            text-align: right;
+            font-family: 'Noto Naskh Arabic', serif;
+            letter-spacing: 0;
+            text-transform: none;
+            font-size: 0.95rem;
+        }
+        .fasting-table.table-arabic td {
+            text-align: right;
+            font-family: 'Noto Naskh Arabic', 'Amiri', serif;
+            font-size: 0.98rem;
+            line-height: 1.9;
+        }
+        .fasting-table.table-arabic .row-num {
+            text-align: center;
+        }
+        .fasting-table.table-arabic .ruling-badge {
+            font-family: 'Noto Naskh Arabic', serif;
+            font-size: 0.85rem;
+        }
+
+        /* No results message */
+        .no-results {
+            text-align: center;
+            padding: 40px 20px;
+            color: #999;
+            font-size: 0.95rem;
+            display: none;
+        }
+        .no-results.visible {
+            display: block;
+        }
+
+        /* Hidden language blocks */
+        body.lang-en .lang-ar { display: none !important; }
+        body.lang-ar .lang-en { display: none !important; }
+        body.lang-en .lang-en { display: block !important; }
+        body.lang-ar .lang-ar { display: block !important; }
+        body.lang-ar { direction: rtl; }
+        body.lang-ar .lang-switch { margin-left: 0; margin-right: 16px; }
+
+        /* Print styles */
+        @media print {
+            .navbar, .action-bar, .table-filter-wrap, .back-to-top,
+            .breadcrumb-bar, .btn-print, .lang-switch, .no-results { display: none !important; }
+            .fasting-hero { padding: 30px 20px; background: #27ae60 !important; }
+            .fasting-hero::before, .fasting-hero::after { display: none; }
+            .page-container { padding: 0 10px; }
+            .summary-strip { break-inside: avoid; }
+            .section-block { break-inside: avoid; page-break-inside: avoid; }
+            .fasting-table { font-size: 0.8rem; }
+            .fasting-table td, .fasting-table th { padding: 8px 10px; }
+            .lang-en { display: block !important; }
+            .lang-ar { display: block !important; }
+            .fasting-table-wrapper { box-shadow: none; border: 1px solid #ccc; }
+            body { background: white; }
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .fasting-hero { padding: 80px 16px 50px; }
+            .fasting-hero h1 { font-size: 2rem; }
+            .fasting-hero .arabic-main-title { font-size: 1.8rem; }
+            .fasting-hero .hero-subtitle { font-size: 1rem; }
+            .summary-strip { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+            .summary-card { padding: 16px 12px; }
+            .summary-card .stat-number { font-size: 1.6rem; }
+            .action-bar { flex-direction: column; align-items: stretch; }
+            .action-bar .action-group { justify-content: center; }
+            .section-header { flex-wrap: wrap; }
+            .section-header .section-count { margin-left: 0; margin-top: 8px; width: 100%; text-align: center; }
+            .table-filter { max-width: 100%; }
+            .fasting-table .note-cell { min-width: 180px; }
+        }
+        @media (max-width: 480px) {
+            .summary-strip { grid-template-columns: 1fr 1fr; gap: 8px; }
+            .summary-card .stat-number { font-size: 1.4rem; }
+            .fasting-hero h1 { font-size: 1.6rem; }
+            .fasting-hero .arabic-main-title { font-size: 1.5rem; }
+        }
+    </style>
+</head>
+<body class="lang-en">
+
+    <!-- ================================================================
+         NAVIGATION
+         ================================================================ -->
+    <nav class="navbar">
+        <div class="navbar__inner">
+            <a href="../index.html" class="navbar__logo">
+                <span class="navbar__logo-icon">&#1601;</span>
+                <span class="navbar__logo-text">Fiqh <span>Topics</span></span>
+            </a>
+            <button class="navbar__toggle" id="navToggle" aria-label="Toggle menu">
+                <span class="navbar__toggle-bar"></span>
+                <span class="navbar__toggle-bar"></span>
+                <span class="navbar__toggle-bar"></span>
+            </button>
+            <ul class="navbar__menu" id="navMenu">
+                <li><a href="../index.html" class="navbar__link"><span class="content-en">Home</span><span class="content-ar">الرئيسية</span></a></li>
+                <li><a href="tahreej.html" class="navbar__link"><span class="content-en">Tahreej</span><span class="content-ar">التحريج</span></a></li>
+                <li><a href="traveller-prayer.html" class="navbar__link"><span class="content-en">Traveller Prayer</span><span class="content-ar">صلاة المسافر</span></a></li>
+                <li><a href="istikhara.html" class="navbar__link"><span class="content-en">Istikhara</span><span class="content-ar">الاستخارة</span></a></li>
+                <li><a href="fasting.html" class="navbar__link active"><span class="content-en">Fasting</span><span class="content-ar">الصيام</span></a></li>
+                <li><a href="prayer-pillars.html" class="navbar__link"><span class="content-en">Prayer</span><span class="content-ar">الصلاة</span></a></li>
+            </ul>
+            <div class="lang-switch" id="lang-switch-nav">
+                <button class="active" data-lang="en">English</button>
+                <button data-lang="ar">&#1575;&#1604;&#1593;&#1585;&#1576;&#1610;&#1577;</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ================================================================
+         HERO
+         ================================================================ -->
+    <section class="fasting-hero">
+        <div class="hero-content">
+            <div class="bismillah">&#65021;</div>
+            <span class="hero-icon">&#127769;</span>
+            <h1>Fasting Rulings</h1>
+            <span class="arabic-main-title">&#1605;&#1575; &#1610;&#1615;&#1601;&#1587;&#1583;&#1615; &#1575;&#1604;&#1589;&#1608;&#1605;&#1614; &#1608;&#1605;&#1575; &#1604;&#1575; &#1610;&#1615;&#1601;&#1587;&#1583;&#1615;&#1607;</span>
+            <p class="hero-subtitle">What Invalidates the Fast and What Does Not - A comprehensive bilingual reference covering medical procedures, daily activities, and common scenarios with scholarly notes.</p>
+        </div>
+    </section>
+
+    <!-- ================================================================
+         BREADCRUMBS
+         ================================================================ -->
+    <div class="breadcrumb-bar">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+            <span class="breadcrumb__item">
+                <a href="../index.html" class="breadcrumb__link">Home</a>
+            </span>
+            <span class="breadcrumb__separator">/</span>
+            <span class="breadcrumb__item">
+                <span class="breadcrumb__current">Fasting Rulings</span>
+            </span>
+        </nav>
+    </div>
+
+    <!-- ================================================================
+         MAIN CONTENT
+         ================================================================ -->
+    <div class="page-container">
+
+        <!-- Summary Cards -->
+        <div class="summary-strip">
+            <div class="summary-card card-invalidates">
+                <span class="stat-icon">&#10060;</span>
+                <div class="stat-number">14</div>
+                <div class="stat-label">Things That Invalidate the Fast</div>
+            </div>
+            <div class="summary-card card-valid">
+                <span class="stat-icon">&#9989;</span>
+                <div class="stat-number">18</div>
+                <div class="stat-label">Things That Do Not Invalidate</div>
+            </div>
+            <div class="summary-card card-total">
+                <span class="stat-icon">&#128203;</span>
+                <div class="stat-number">32</div>
+                <div class="stat-label">Total Rulings Covered</div>
+            </div>
+            <div class="summary-card card-bilingual">
+                <span class="stat-icon">&#127760;</span>
+                <div class="stat-number">AR/EN</div>
+                <div class="stat-label">Bilingual Content</div>
+            </div>
+        </div>
+
+        <!-- Action Bar -->
+        <div class="action-bar">
+            <div class="action-group">
+                <span style="font-weight:600; color:#555; font-size:0.88rem;">Language:</span>
+                <div class="lang-switch">
+                    <button class="active" data-lang="en">English</button>
+                    <button data-lang="ar">&#1593;&#1585;&#1576;&#1610;</button>
+                </div>
+            </div>
+            <div class="action-group">
+                <button class="btn-print" onclick="window.print()">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+                    Print Page
+                </button>
+            </div>
+        </div>
+
+
+        <!-- ============================================================
+             SECTION 1: THINGS THAT INVALIDATE THE FAST
+             ============================================================ -->
+        <div class="section-block">
+            <div class="section-header invalidates">
+                <div class="section-icon">&#10060;</div>
+                <div class="section-titles">
+                    <h2 class="lang-en">Things That Invalidate the Fast</h2>
+                    <h2 class="lang-ar" style="direction:rtl;">&#1605;&#1615;&#1601;&#1587;&#1583;&#1575;&#1578; &#1575;&#1604;&#1589;&#1608;&#1605;</h2>
+                    <div class="section-titles__sub lang-en" style="color:#888; font-size:1.1rem; direction:rtl;">&#1605;&#1615;&#1601;&#1587;&#1583;&#1615; &#1604;&#1604;&#1589;&#1608;&#1605;</div>
+                    <div class="section-titles__sub lang-ar" style="color:#888; font-size:0.9rem;">Invalidates the Fast</div>
+                </div>
+                <span class="section-count">14 items</span>
+            </div>
+
+            <!-- English filter -->
+            <div class="table-filter-wrap lang-en">
+                <input type="text" class="table-filter" id="filterInvalidatesEn" placeholder="Search invalidating items..." aria-label="Filter invalidating items">
+            </div>
+            <!-- Arabic filter -->
+            <div class="table-filter-wrap lang-ar">
+                <input type="text" class="table-filter table-filter-ar" id="filterInvalidatesAr" placeholder="&#1575;&#1576;&#1581;&#1579; &#1601;&#1610; &#1575;&#1604;&#1605;&#1601;&#1587;&#1583;&#1575;&#1578;..." aria-label="&#1576;&#1581;&#1579; &#1601;&#1610; &#1605;&#1601;&#1587;&#1583;&#1575;&#1578; &#1575;&#1604;&#1589;&#1608;&#1605;">
+            </div>
+
+            <!-- ENGLISH TABLE: Invalidates -->
+            <div class="lang-en">
+                <div class="fasting-table-wrapper">
+                    <table class="fasting-table table-invalidates" id="tableInvalidatesEn">
+                        <thead>
+                            <tr>
+                                <th class="row-num">#</th>
+                                <th>Reason</th>
+                                <th>Ruling</th>
+                                <th>Note</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="row-num">1</td>
+                                <td class="reason-cell">Deliberate Intercourse During the Day of Fasting</td>
+                                <td><span class="ruling-badge badge-red"><span class="badge-dot"></span> Invalidates the fast</span></td>
+                                <td class="note-cell">Obligation to refrain from eating and drinking for the rest of the day, make up the fast and offering severe expiation (Kaffarah).</td>
+                            </tr>
+                            <tr>
+                                <td class="row-num">2</td>
+                                <td class="reason-cell">Deliberate Eating and Drinking During the Day of Fasting</td>
+                                <td><span class="ruling-badge badge-red"><span class="badge-dot"></span> Invalidates the fast</span></td>
+                                <td class="note-cell">Obligation to refrain from eating and drinking for the rest of the day and make up the fast.</td>
+                            </tr>
+                            <tr>
+                                <td class="row-num">3</td>
+                                <td class="reason-cell">Deliberate Vomits</td>
+                                <td><span class="ruling-badge badge-red"><span class="badge-dot"></span> Invalidates the fast</span></td>
+                                <td class="note-cell"><span class="note-dash">-</span></td>
+                            </tr>
+                            <tr>
+                                <td class="row-num">4</td>
+                                <td class="reason-cell">Masturbation (Deliberate ejaculating semen)</td>
+                                <td><span class="ruling-badge badge-red"><span class="badge-dot"></span> Invalidates the fast</span></td>
+                                <td class="note-cell">Whether by Touching, Direct Contact, Looking or Other Means</td>
+                            </tr>
+                            <tr>
+                                <td class="row-num">5</td>
+                                <td class="reason-cell">Cupping &amp; Phlebotomy</td>
+                                <td><span class="ruling-badge badge-red"><span class="badge-dot"></span> Invalidates the fast</span></td>
+                                <td class="note-cell">This is the preferred opinion</td>
+                            </tr>
+                            <tr>
+                                <td class="row-num">6</td>
+                                <td class="reason-cell">Menstruation &amp; Postnatal Blood</td>
+                                <td><span class="ruling-badge badge-red"><span class="badge-dot"></span> Invalidates the fast</span></td>
+                                <td class="note-cell"><span class="note-dash">-</span></td>
+                            </tr>
+                            <tr>
+                                <td class="row-num">7</td>
+                                <td class="reason-cell">Upper Endoscopy (Bronchoscopy)</td>
+                                <td><span class="ruling-badge badge-red"><span class="badge-dot"></span> Invalidates the fast</span></td>
+                                <td class="note-cell">If lubricated or accompanied by solutions such as saline solution</td>
+                            </tr>
+                            <tr>
+                                <td class="row-num">8</td>
+                                <td class="reason-cell">Nutritional intravenous injection</td>
+                                <td><span class="ruling-badge badge-red"><span class="badge-dot"></span> Invalidates the fast</span></td>
+                                <td class="note-cell"><span class="note-dash">-</span></td>
+                            </tr>
+                            <tr>
+                                <td class="row-num">9</td>
+                                <td class="reason-cell">Blood Transfusion</td>
+                                <td><span class="ruling-badge badge-red"><span class="badge-dot"></span> Invalidates the fast</span></td>
+                                <td class="note-cell"><span class="note-dash">-</span></td>
+                            </tr>
+                            <tr>
+                                <td class="row-num">10</td>
+                                <td class="reason-cell">Smoking while Fasting</td>
+                                <td><span class="ruling-badge badge-red"><span class="badge-dot"></span> Invalidates the fast</span></td>
+                                <td class="note-cell"><span class="note-dash">-</span></td>
+                            </tr>
+                            <tr>
+                                <td class="row-num">11</td>
+                                <td class="reason-cell">Losing Consciousness</td>
+                                <td><span class="ruling-badge badge-red"><span class="badge-dot"></span> Invalidates the fast</span></td>
+                                <td class="note-cell">If he intention of fasting but the fainting take up the whole day, his fast is invalid. But if he wakes up during the Day even for a moment, his fast is valid.</td>
+                            </tr>
+                            <tr>
+                                <td class="row-num">12</td>
+                                <td class="reason-cell">Blood Donation</td>
+                                <td><span class="ruling-badge badge-red"><span class="badge-dot"></span> Invalidates the fast</span></td>
+                                <td class="note-cell"><span class="note-dash">-</span></td>
+                            </tr>
+                            <tr>
+                                <td class="row-num">13</td>
+                                <td class="reason-cell">Kidney Dialysis</td>
+                                <td><span class="ruling-badge badge-red"><span class="badge-dot"></span> Invalidates the fast</span></td>
+                                <td class="note-cell">This is the Preferred Opinions</td>
+                            </tr>
+                            <tr>
+                                <td class="row-num">14</td>
+                                <td class="reason-cell">Nebulizer Machine (vaporizer)</td>
+                                <td><span class="ruling-badge badge-red"><span class="badge-dot"></span> Invalidates the fast</span></td>
+                                <td class="note-cell">If Medications or Water are added to it the fast invalidated, but if it only air it does not break the fast.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="no-results" id="noResultsInvalidatesEn">No matching results found.</div>
+            </div>
+
+            <!-- ARABIC TABLE: Invalidates -->
+            <div class="lang-ar">
+                <div class="fasting-table-wrapper">
+                    <table class="fasting-table table-invalidates table-arabic" id="tableInvalidatesAr">
+                        <thead>
+                            <tr>
+                                <th class="row-num">#</th>
+                                <th>&#1575;&#1604;&#1587;&#1576;&#1576;</th>
+                                <th>&#1575;&#1604;&#1581;&#1603;&#1605;</th>
+                                <th>&#1578;&#1606;&#1576;&#1610;&#1607;</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="row-num">1</td>
+                                <td class="reason-cell">&#1575;&#1604;&#1580;&#1605;&#1575;&#1593; &#1601;&#1610; &#1606;&#1607;&#1575;&#1585; &#1585;&#1605;&#1590;&#1575;&#1606; &#1605;&#1578;&#1593;&#1605;&#1583;&#1575;&#1611;</td>
+                                <td><span class="ruling-badge badge-red"><span class="badge-dot"></span> &#1605;&#1615;&#1601;&#1587;&#1583;&#1616; &#1604;&#1604;&#1589;&#1608;&#1605;</span></td>
+                                <td class="note-cell">&#1593;&#1604;&#1610;&#1607; &#1575;&#1604;&#1578;&#1608;&#1576;&#1577; &#1608;&#1575;&#1604;&#1603;&#1601;&#1575;&#1585;&#1577; &#1575;&#1604;&#1605;&#1594;&#1604;&#1592;&#1577; &#1608;&#1575;&#1604;&#1602;&#1590;&#1575;&#1569; &#1608;&#1573;&#1605;&#1587;&#1575;&#1603; &#1576;&#1575;&#1602;&#1610; &#1575;&#1604;&#1610;&#1608;&#1605;</td>
+                            </tr>
+                            <tr>
+                                <td class="row-num">2</td>
+                                <td class="reason-cell">&#1575;&#1604;&#1571;&#1603;&#1604; &#1608;&#1575;&#1604;&#1588;&#1585;&#1576; &#1606;&#1607;&#1575;&#1585;&#1575;&#1611; &#1605;&#1578;&#1593;&#1605;&#1583;&#1575;&#1611;</td>
+                                <td><span class="ruling-badge badge-red"><span class="badge-dot"></span> &#1605;&#1615;&#1601;&#1587;&#1583;&#1616; &#1604;&#1604;&#1589;&#1608;&#1605;</span></td>
+                                <td class="note-cell">&#1593;&#1604;&#1610;&#1607; &#1575;&#1604;&#1578;&#1608;&#1576;&#1577; &#1608;&#1575;&#1604;&#1602;&#1590;&#1575;&#1569; &#1608;&#1573;&#1605;&#1587;&#1575;&#1603; &#1576;&#1575;&#1602;&#1610; &#1575;&#1604;&#1610;&#1608;&#1605;</td>
+                            </tr>
+                            <tr>
+                                <td class="row-num">3</td>
+                                <td class="reason-cell">&#1575;&#1587;&#1578;&#1583;&#1593;&#1575;&#1569; &#1575;&#1604;&#1602;&#1610;&#1569; &#1605;&#1578;&#1593;&#1605;&#1583;&#1575;&#1611;</td>
+                                <td><span class="ruling-badge badge-red"><span class="badge-dot"></span> &#1605;&#1615;&#1601;&#1587;&#1583;&#1616; &#1604;&#1604;&#1589;&#1608;&#1605;</span></td>
+                                <td class="note-cell"><span class="note-dash">-</span></td>
+                            </tr>
+                            <tr>
+                                <td class="row-num">4</td>
+                                <td class="reason-cell">&#1575;&#1604;&#1573;&#1587;&#1578;&#1605;&#1606;&#1575;&#1569; (&#1573;&#1582;&#1585;&#1575;&#1580; &#1575;&#1604;&#1605;&#1606;&#1610;)</td>
+                                <td><span class="ruling-badge badge-red"><span class="badge-dot"></span> &#1605;&#1615;&#1601;&#1587;&#1583;&#1616; &#1604;&#1604;&#1589;&#1608;&#1605;</span></td>
+                                <td class="note-cell">&#1587;&#1608;&#1575;&#1569; &#1576;&#1575;&#1604;&#1605;&#1583;&#1575;&#1593;&#1576;&#1577; &#1571;&#1608; &#1575;&#1604;&#1605;&#1576;&#1575;&#1588;&#1585;&#1577; &#1571;&#1608; &#1575;&#1604;&#1606;&#1592;&#1585; &#1571;&#1608; &#1594;&#1610;&#1585;&#1607;</td>
+                            </tr>
+                            <tr>
+                                <td class="row-num">5</td>
+                                <td class="reason-cell">&#1575;&#1604;&#1581;&#1580;&#1575;&#1605;&#1577; &#1608;&#1575;&#1604;&#1602;&#1589;&#1583;</td>
+                                <td><span class="ruling-badge badge-red"><span class="badge-dot"></span> &#1605;&#1615;&#1601;&#1587;&#1583;&#1616; &#1604;&#1604;&#1589;&#1608;&#1605;</span></td>
+                                <td class="note-cell">&#1608;&#1607;&#1584;&#1575; &#1607;&#1608; &#1575;&#1604;&#1602;&#1608;&#1604; &#1575;&#1604;&#1585;&#1575;&#1580;&#1581;</td>
+                            </tr>
+                            <tr>
+                                <td class="row-num">6</td>
+                                <td class="reason-cell">&#1583;&#1605; &#1575;&#1604;&#1581;&#1610;&#1590; &#1608;&#1575;&#1604;&#1606;&#1601;&#1575;&#1587;</td>
+                                <td><span class="ruling-badge badge-red"><span class="badge-dot"></span> &#1605;&#1615;&#1601;&#1587;&#1583;&#1616; &#1604;&#1604;&#1589;&#1608;&#1605;</span></td>
+                                <td class="note-cell"><span class="note-dash">-</span></td>
+                            </tr>
+                            <tr>
+                                <td class="row-num">7</td>
+                                <td class="reason-cell">&#1575;&#1604;&#1605;&#1606;&#1592;&#1575;&#1585; &#1575;&#1604;&#1591;&#1576;&#1610; &#1575;&#1604;&#1593;&#1604;&#1608;&#1610;</td>
+                                <td><span class="ruling-badge badge-red"><span class="badge-dot"></span> &#1605;&#1615;&#1601;&#1587;&#1583;&#1616; &#1604;&#1604;&#1589;&#1608;&#1605;</span></td>
+                                <td class="note-cell">&#1573;&#1584;&#1575; &#1608;&#1615;&#1590;&#1593; &#1593;&#1604;&#1610;&#1607; &#1605;&#1608;&#1575;&#1583; &#1583;&#1607;&#1606;&#1610;&#1577; &#1571;&#1608; &#1576;&#1593;&#1590; &#1575;&#1604;&#1605;&#1581;&#1575;&#1604;&#1610;&#1604; &#1603;&#1605;&#1581;&#1604;&#1608;&#1604; &#1575;&#1604;&#1605;&#1604;&#1581;</td>
+                            </tr>
+                            <tr>
+                                <td class="row-num">8</td>
+                                <td class="reason-cell">&#1575;&#1604;&#1581;&#1615;&#1602;&#1606; &#1575;&#1604;&#1608;&#1585;&#1610;&#1583;&#1610;&#1577; &#1575;&#1604;&#1605;&#1594;&#1584;&#1610;&#1577;</td>
+                                <td><span class="ruling-badge badge-red"><span class="badge-dot"></span> &#1605;&#1615;&#1601;&#1587;&#1583;&#1616; &#1604;&#1604;&#1589;&#1608;&#1605;</span></td>
+                                <td class="note-cell"><span class="note-dash">-</span></td>
+                            </tr>
+                            <tr>
+                                <td class="row-num">9</td>
+                                <td class="reason-cell">&#1606;&#1602;&#1604; &#1575;&#1604;&#1583;&#1605; &#1604;&#1604;&#1605;&#1585;&#1610;&#1590;</td>
+                                <td><span class="ruling-badge badge-red"><span class="badge-dot"></span> &#1605;&#1615;&#1601;&#1587;&#1583;&#1616; &#1604;&#1604;&#1589;&#1608;&#1605;</span></td>
+                                <td class="note-cell"><span class="note-dash">-</span></td>
+                            </tr>
+                            <tr>
+                                <td class="row-num">10</td>
+                                <td class="reason-cell">&#1575;&#1604;&#1583;&#1617;&#1615;&#1582;&#1575;&#1606; (&#1575;&#1604;&#1587;&#1580;&#1575;&#1574;&#1585;)</td>
+                                <td><span class="ruling-badge badge-red"><span class="badge-dot"></span> &#1605;&#1615;&#1601;&#1587;&#1583;&#1616; &#1604;&#1604;&#1589;&#1608;&#1605;</span></td>
+                                <td class="note-cell"><span class="note-dash">-</span></td>
+                            </tr>
+                            <tr>
+                                <td class="row-num">11</td>
+                                <td class="reason-cell">&#1575;&#1604;&#1573;&#1594;&#1605;&#1575;&#1569;</td>
+                                <td><span class="ruling-badge badge-red"><span class="badge-dot"></span> &#1605;&#1615;&#1601;&#1587;&#1583;&#1616; &#1604;&#1604;&#1589;&#1608;&#1605;</span></td>
+                                <td class="note-cell">&#1576;&#1588;&#1585;&#1591; &#1571;&#1606; &#1610;&#1606;&#1608;&#1610; &#1575;&#1604;&#1589;&#1610;&#1575;&#1605; &#1608;&#1610;&#1587;&#1578;&#1608;&#1593;&#1576; &#1575;&#1604;&#1573;&#1594;&#1605;&#1575;&#1569; &#1580;&#1605;&#1610;&#1593; &#1575;&#1604;&#1606;&#1607;&#1575;&#1585;</td>
+                            </tr>
+                            <tr>
+                                <td class="row-num">12</td>
+                                <td class="reason-cell">&#1575;&#1604;&#1578;&#1576;&#1585;&#1593; &#1576;&#1575;&#1604;&#1583;&#1605;</td>
+                                <td><span class="ruling-badge badge-red"><span class="badge-dot"></span> &#1605;&#1615;&#1601;&#1587;&#1583;&#1616; &#1604;&#1604;&#1589;&#1608;&#1605;</span></td>
+                                <td class="note-cell"><span class="note-dash">-</span></td>
+                            </tr>
+                            <tr>
+                                <td class="row-num">13</td>
+                                <td class="reason-cell">&#1575;&#1604;&#1594;&#1587;&#1610;&#1604; &#1575;&#1604;&#1603;&#1604;&#1608;&#1610;</td>
+                                <td><span class="ruling-badge badge-red"><span class="badge-dot"></span> &#1605;&#1615;&#1601;&#1587;&#1583;&#1616; &#1604;&#1604;&#1589;&#1608;&#1605;</span></td>
+                                <td class="note-cell">&#1608;&#1607;&#1584;&#1575; &#1607;&#1608; &#1575;&#1604;&#1602;&#1608;&#1604; &#1575;&#1604;&#1585;&#1575;&#1580;&#1581;</td>
+                            </tr>
+                            <tr>
+                                <td class="row-num">14</td>
+                                <td class="reason-cell">&#1580;&#1607;&#1575;&#1586; &#1575;&#1604;&#1576;&#1615;&#1582;&#1575;&#1585; &#1604;&#1590;&#1610;&#1602; &#1575;&#1604;&#1578;&#1606;&#1601;&#1587;</td>
+                                <td><span class="ruling-badge badge-red"><span class="badge-dot"></span> &#1605;&#1615;&#1601;&#1587;&#1583;&#1616; &#1604;&#1604;&#1589;&#1608;&#1605;</span></td>
+                                <td class="note-cell">&#1573;&#1584;&#1575; &#1603;&#1575;&#1606; &#1605;&#1606; &#1575;&#1604;&#1606;&#1608;&#1593; &#1575;&#1604;&#1584;&#1610; &#1610;&#1615;&#1590;&#1575;&#1601; &#1573;&#1604;&#1610;&#1607; &#1605;&#1575;&#1569; &#1608;&#1571;&#1583;&#1608;&#1610;&#1577; &#1605;&#1608;&#1587;&#1593;&#1577; &#1604;&#1604;&#1588;&#1593;&#1576; &#1575;&#1604;&#1607;&#1608;&#1575;&#1574;&#1610;&#1577;</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="no-results" id="noResultsInvalidatesAr">&#1604;&#1575; &#1578;&#1608;&#1580;&#1583; &#1606;&#1578;&#1575;&#1574;&#1580; &#1605;&#1591;&#1575;&#1576;&#1602;&#1577;.</div>
+            </div>
+        </div>
+
+
+        <!-- ============================================================
+             SECTION 2: THINGS THAT DO NOT INVALIDATE THE FAST
+             ============================================================ -->
+        <div class="section-block">
+            <div class="section-header valid">
+                <div class="section-icon">&#9989;</div>
+                <div class="section-titles">
+                    <h2 class="lang-en">Things That Do Not Invalidate the Fast</h2>
+                    <h2 class="lang-ar" style="direction:rtl;">&#1605;&#1575; &#1604;&#1575; &#1610;&#1615;&#1601;&#1587;&#1583;&#1615; &#1575;&#1604;&#1589;&#1608;&#1605;</h2>
+                    <div class="section-titles__sub lang-en" style="color:#888; font-size:1.1rem; direction:rtl;">&#1594;&#1610;&#1585; &#1605;&#1615;&#1601;&#1587;&#1583;&#1616; &#1604;&#1604;&#1589;&#1608;&#1605;</div>
+                    <div class="section-titles__sub lang-ar" style="color:#888; font-size:0.9rem;">Does Not Invalidate the Fast</div>
+                </div>
+                <span class="section-count">18 items</span>
+            </div>
+
+            <!-- English filter -->
+            <div class="table-filter-wrap lang-en">
+                <input type="text" class="table-filter" id="filterValidEn" placeholder="Search non-invalidating items..." aria-label="Filter non-invalidating items">
+            </div>
+            <!-- Arabic filter -->
+            <div class="table-filter-wrap lang-ar">
+                <input type="text" class="table-filter table-filter-ar" id="filterValidAr" placeholder="&#1575;&#1576;&#1581;&#1579; &#1601;&#1610;&#1605;&#1575; &#1604;&#1575; &#1610;&#1601;&#1587;&#1583; &#1575;&#1604;&#1589;&#1608;&#1605;..." aria-label="&#1576;&#1581;&#1579; &#1601;&#1610;&#1605;&#1575; &#1604;&#1575; &#1610;&#1601;&#1587;&#1583; &#1575;&#1604;&#1589;&#1608;&#1605;">
+            </div>
+
+            <!-- ENGLISH TABLE: Does Not Invalidate -->
+            <div class="lang-en">
+                <div class="fasting-table-wrapper">
+                    <table class="fasting-table table-valid" id="tableValidEn">
+                        <thead>
+                            <tr>
+                                <th class="row-num">#</th>
+                                <th>Reason</th>
+                                <th>Ruling</th>
+                                <th>Note</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="row-num">1</td>
+                                <td class="reason-cell">Lower Endoscopy (Colonoscopy)</td>
+                                <td><span class="ruling-badge badge-green"><span class="badge-dot"></span> Doesn't invalidate the fast</span></td>
+                                <td class="note-cell"><span class="note-dash">-</span></td>
+                            </tr>
+                            <tr>
+                                <td class="row-num">2</td>
+                                <td class="reason-cell">Non-Nutritive injections</td>
+                                <td><span class="ruling-badge badge-green"><span class="badge-dot"></span> Doesn't invalidate the fast</span></td>
+                                <td class="note-cell"><span class="note-dash">-</span></td>
+                            </tr>
+                            <tr>
+                                <td class="row-num">3</td>
+                                <td class="reason-cell">Insulin &amp; Antibiotics Injections</td>
+                                <td><span class="ruling-badge badge-green"><span class="badge-dot"></span> Doesn't invalidate the fast</span></td>
+                                <td class="note-cell"><span class="note-dash">-</span></td>
+                            </tr>
+                            <tr>
+                                <td class="row-num">4</td>
+                                <td class="reason-cell">Suppositories &amp; Enemas</td>
+                                <td><span class="ruling-badge badge-green"><span class="badge-dot"></span> Doesn't invalidate the fast</span></td>
+                                <td class="note-cell"><span class="note-dash">-</span></td>
+                            </tr>
+                            <tr>
+                                <td class="row-num">5</td>
+                                <td class="reason-cell">Wound Disinfectants, Ointments and Perfumes</td>
+                                <td><span class="ruling-badge badge-green"><span class="badge-dot"></span> Doesn't invalidate the fast</span></td>
+                                <td class="note-cell"><span class="note-dash">-</span></td>
+                            </tr>
+                            <tr>
+                                <td class="row-num">6</td>
+                                <td class="reason-cell">Using Kohl &amp; Henna</td>
+                                <td><span class="ruling-badge badge-green"><span class="badge-dot"></span> Doesn't invalidate the fast</span></td>
+                                <td class="note-cell"><span class="note-dash">-</span></td>
+                            </tr>
+                            <tr>
+                                <td class="row-num">7</td>
+                                <td class="reason-cell">Wet Dreams &amp; Pre-Ejaculatory (Madhy)</td>
+                                <td><span class="ruling-badge badge-green"><span class="badge-dot"></span> Doesn't invalidate the fast</span></td>
+                                <td class="note-cell"><span class="note-dash">-</span></td>
+                            </tr>
+                            <tr>
+                                <td class="row-num">8</td>
+                                <td class="reason-cell">Ear or Eye Drops</td>
+                                <td><span class="ruling-badge badge-green"><span class="badge-dot"></span> Doesn't invalidate the fast</span></td>
+                                <td class="note-cell"><span class="note-dash">-</span></td>
+                            </tr>
+                            <tr>
+                                <td class="row-num">9</td>
+                                <td class="reason-cell">Using Toothpaste</td>
+                                <td><span class="ruling-badge badge-green"><span class="badge-dot"></span> Doesn't invalidate the fast</span></td>
+                                <td class="note-cell">Should be careful to avoid Swallowing any of it</td>
+                            </tr>
+                            <tr>
+                                <td class="row-num">10</td>
+                                <td class="reason-cell">Whatever Enters The Body Unintentionally</td>
+                                <td><span class="ruling-badge badge-green"><span class="badge-dot"></span> Doesn't invalidate the fast</span></td>
+                                <td class="note-cell">Examples: road dust, Flies, etc.</td>
+                            </tr>
+                            <tr>
+                                <td class="row-num">11</td>
+                                <td class="reason-cell">Swallowing Saliva</td>
+                                <td><span class="ruling-badge badge-green"><span class="badge-dot"></span> Doesn't invalidate the fast</span></td>
+                                <td class="note-cell"><span class="note-dash">-</span></td>
+                            </tr>
+                            <tr>
+                                <td class="row-num">12</td>
+                                <td class="reason-cell">Blood Test &amp; Oxygen Masks</td>
+                                <td><span class="ruling-badge badge-green"><span class="badge-dot"></span> Doesn't invalidate the fast</span></td>
+                                <td class="note-cell"><span class="note-dash">-</span></td>
+                            </tr>
+                            <tr>
+                                <td class="row-num">13</td>
+                                <td class="reason-cell">Asthma Spray</td>
+                                <td><span class="ruling-badge badge-green"><span class="badge-dot"></span> Doesn't invalidate the fast</span></td>
+                                <td class="note-cell">This is the preferred opinions</td>
+                            </tr>
+                            <tr>
+                                <td class="row-num">14</td>
+                                <td class="reason-cell">Pills Which are Placed Under The Tongue</td>
+                                <td><span class="ruling-badge badge-green"><span class="badge-dot"></span> Doesn't invalidate the fast</span></td>
+                                <td class="note-cell">Should be careful to avoid Swallowing any of it</td>
+                            </tr>
+                            <tr>
+                                <td class="row-num">15</td>
+                                <td class="reason-cell">Incense (Bakhoor)</td>
+                                <td><span class="ruling-badge badge-green"><span class="badge-dot"></span> Doesn't invalidate the fast</span></td>
+                                <td class="note-cell">The prohibited when fasting is inhaling Bakhoor, not merely smelling its fragrance</td>
+                            </tr>
+                            <tr>
+                                <td class="row-num">16</td>
+                                <td class="reason-cell">Minor Bleeding &amp; Nosebleed</td>
+                                <td><span class="ruling-badge badge-green"><span class="badge-dot"></span> Doesn't invalidate the fast</span></td>
+                                <td class="note-cell"><span class="note-dash">-</span></td>
+                            </tr>
+                            <tr>
+                                <td class="row-num">17</td>
+                                <td class="reason-cell">Swimming</td>
+                                <td><span class="ruling-badge badge-green"><span class="badge-dot"></span> Doesn't invalidate the fast</span></td>
+                                <td class="note-cell">There is nothing wrong with swimming while fasting if you think that it is most likely that no water will enter your stomach through the mouth or nose</td>
+                            </tr>
+                            <tr>
+                                <td class="row-num">18</td>
+                                <td class="reason-cell">Tooth Extraction &amp; Filling</td>
+                                <td><span class="ruling-badge badge-green"><span class="badge-dot"></span> Doesn't invalidate the fast</span></td>
+                                <td class="note-cell">Should be careful to avoid Swallowing any medicine or blood.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="no-results" id="noResultsValidEn">No matching results found.</div>
+            </div>
+
+            <!-- ARABIC TABLE: Does Not Invalidate -->
+            <div class="lang-ar">
+                <div class="fasting-table-wrapper">
+                    <table class="fasting-table table-valid table-arabic" id="tableValidAr">
+                        <thead>
+                            <tr>
+                                <th class="row-num">#</th>
+                                <th>&#1575;&#1604;&#1587;&#1576;&#1576;</th>
+                                <th>&#1575;&#1604;&#1581;&#1603;&#1605;</th>
+                                <th>&#1578;&#1606;&#1576;&#1610;&#1607;</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="row-num">1</td>
+                                <td class="reason-cell">&#1575;&#1604;&#1605;&#1606;&#1592;&#1575;&#1585; &#1575;&#1604;&#1591;&#1576;&#1610; &#1575;&#1604;&#1587;&#1615;&#1601;&#1604;&#1610;</td>
+                                <td><span class="ruling-badge badge-green"><span class="badge-dot"></span> &#1594;&#1610;&#1585; &#1605;&#1615;&#1601;&#1587;&#1583;&#1616; &#1604;&#1604;&#1589;&#1608;&#1605;</span></td>
+                                <td class="note-cell"><span class="note-dash">-</span></td>
+                            </tr>
+                            <tr>
+                                <td class="row-num">2</td>
+                                <td class="reason-cell">&#1575;&#1604;&#1581;&#1615;&#1602;&#1606; &#1575;&#1604;&#1608;&#1585;&#1610;&#1583;&#1610;&#1577; &#1594;&#1610;&#1585; &#1575;&#1604;&#1605;&#1594;&#1584;&#1610;&#1577;</td>
+                                <td><span class="ruling-badge badge-green"><span class="badge-dot"></span> &#1594;&#1610;&#1585; &#1605;&#1615;&#1601;&#1587;&#1583;&#1616; &#1604;&#1604;&#1589;&#1608;&#1605;</span></td>
+                                <td class="note-cell"><span class="note-dash">-</span></td>
+                            </tr>
+                            <tr>
+                                <td class="row-num">3</td>
+                                <td class="reason-cell">&#1581;&#1615;&#1602;&#1606;&#1577; &#1575;&#1604;&#1573;&#1606;&#1587;&#1615;&#1608;&#1604;&#1610;&#1606; &#1608;&#1581;&#1615;&#1602;&#1606;&#1577; &#1575;&#1604;&#1605;&#1615;&#1590;&#1575;&#1583; &#1575;&#1604;&#1581;&#1610;&#1608;&#1610;</td>
+                                <td><span class="ruling-badge badge-green"><span class="badge-dot"></span> &#1594;&#1610;&#1585; &#1605;&#1615;&#1601;&#1587;&#1583;&#1616; &#1604;&#1604;&#1589;&#1608;&#1605;</span></td>
+                                <td class="note-cell"><span class="note-dash">-</span></td>
+                            </tr>
+                            <tr>
+                                <td class="row-num">4</td>
+                                <td class="reason-cell">&#1575;&#1604;&#1578;&#1581;&#1575;&#1605;&#1610;&#1604; &#1608;&#1575;&#1604;&#1581;&#1615;&#1602;&#1606; &#1575;&#1604;&#1588;&#1585;&#1580;&#1610;&#1577;</td>
+                                <td><span class="ruling-badge badge-green"><span class="badge-dot"></span> &#1594;&#1610;&#1585; &#1605;&#1615;&#1601;&#1587;&#1583;&#1616; &#1604;&#1604;&#1589;&#1608;&#1605;</span></td>
+                                <td class="note-cell"><span class="note-dash">-</span></td>
+                            </tr>
+                            <tr>
+                                <td class="row-num">5</td>
+                                <td class="reason-cell">&#1605;&#1615;&#1591;&#1607;&#1585;&#1575;&#1578; &#1575;&#1604;&#1580;&#1585;&#1608;&#1581; &#1608;&#1575;&#1604;&#1605;&#1614;&#1585;&#1575;&#1607;&#1605; &#1608;&#1575;&#1604;&#1593;&#1591;&#1608;&#1585;</td>
+                                <td><span class="ruling-badge badge-green"><span class="badge-dot"></span> &#1594;&#1610;&#1585; &#1605;&#1615;&#1601;&#1587;&#1583;&#1616; &#1604;&#1604;&#1589;&#1608;&#1605;</span></td>
+                                <td class="note-cell"><span class="note-dash">-</span></td>
+                            </tr>
+                            <tr>
+                                <td class="row-num">6</td>
+                                <td class="reason-cell">&#1575;&#1587;&#1578;&#1582;&#1583;&#1575;&#1605; &#1575;&#1604;&#1603;&#1615;&#1581;&#1604; &#1608;&#1575;&#1604;&#1581;&#1606;&#1575;&#1569;</td>
+                                <td><span class="ruling-badge badge-green"><span class="badge-dot"></span> &#1594;&#1610;&#1585; &#1605;&#1615;&#1601;&#1587;&#1583;&#1616; &#1604;&#1604;&#1589;&#1608;&#1605;</span></td>
+                                <td class="note-cell"><span class="note-dash">-</span></td>
+                            </tr>
+                            <tr>
+                                <td class="row-num">7</td>
+                                <td class="reason-cell">&#1582;&#1615;&#1585;&#1608;&#1580; &#1575;&#1604;&#1605;&#1584;&#1610; &#1608;&#1575;&#1604;&#1575;&#1581;&#1578;&#1604;&#1575;&#1605;</td>
+                                <td><span class="ruling-badge badge-green"><span class="badge-dot"></span> &#1594;&#1610;&#1585; &#1605;&#1615;&#1601;&#1587;&#1583;&#1616; &#1604;&#1604;&#1589;&#1608;&#1605;</span></td>
+                                <td class="note-cell"><span class="note-dash">-</span></td>
+                            </tr>
+                            <tr>
+                                <td class="row-num">8</td>
+                                <td class="reason-cell">&#1602;&#1591;&#1585;&#1614;&#1577; &#1575;&#1604;&#1593;&#1610;&#1606; &#1608;&#1575;&#1604;&#1571;&#1584;&#1606;</td>
+                                <td><span class="ruling-badge badge-green"><span class="badge-dot"></span> &#1594;&#1610;&#1585; &#1605;&#1615;&#1601;&#1587;&#1583;&#1616; &#1604;&#1604;&#1589;&#1608;&#1605;</span></td>
+                                <td class="note-cell"><span class="note-dash">-</span></td>
+                            </tr>
+                            <tr>
+                                <td class="row-num">9</td>
+                                <td class="reason-cell">&#1575;&#1587;&#1578;&#1582;&#1583;&#1575;&#1605; &#1605;&#1593;&#1580;&#1608;&#1606; &#1575;&#1604;&#1571;&#1587;&#1606;&#1575;&#1606;</td>
+                                <td><span class="ruling-badge badge-green"><span class="badge-dot"></span> &#1594;&#1610;&#1585; &#1605;&#1615;&#1601;&#1587;&#1583;&#1616; &#1604;&#1604;&#1589;&#1608;&#1605;</span></td>
+                                <td class="note-cell">&#1576;&#1588;&#1585;&#1591; &#1593;&#1583;&#1605; &#1608;&#1589;&#1608;&#1604;&#1607; &#1604;&#1604;&#1580;&#1608;&#1601;</td>
+                            </tr>
+                            <tr>
+                                <td class="row-num">10</td>
+                                <td class="reason-cell">&#1605;&#1575; &#1610;&#1583;&#1582;&#1615;&#1604; &#1575;&#1604;&#1580;&#1608;&#1601; &#1605;&#1606; &#1594;&#1610;&#1585; &#1602;&#1589;&#1583;</td>
+                                <td><span class="ruling-badge badge-green"><span class="badge-dot"></span> &#1594;&#1610;&#1585; &#1605;&#1615;&#1601;&#1587;&#1583;&#1616; &#1604;&#1604;&#1589;&#1608;&#1605;</span></td>
+                                <td class="note-cell">&#1605;&#1579;&#1604; &#1594;&#1576;&#1575;&#1585; &#1575;&#1604;&#1591;&#1585;&#1610;&#1602; &#1608;&#1575;&#1604;&#1584;&#1615;&#1576;&#1575;&#1576; &#1608;&#1594;&#1610;&#1585;&#1607;</td>
+                            </tr>
+                            <tr>
+                                <td class="row-num">11</td>
+                                <td class="reason-cell">&#1575;&#1576;&#1578;&#1604;&#1575;&#1593; &#1575;&#1604;&#1585;&#1610;&#1602;</td>
+                                <td><span class="ruling-badge badge-green"><span class="badge-dot"></span> &#1594;&#1610;&#1585; &#1605;&#1615;&#1601;&#1587;&#1583;&#1616; &#1604;&#1604;&#1589;&#1608;&#1605;</span></td>
+                                <td class="note-cell"><span class="note-dash">-</span></td>
+                            </tr>
+                            <tr>
+                                <td class="row-num">12</td>
+                                <td class="reason-cell">&#1578;&#1581;&#1604;&#1610;&#1604; &#1575;&#1604;&#1583;&#1605; &#1608;&#1575;&#1587;&#1578;&#1593;&#1605;&#1575;&#1604; &#1575;&#1604;&#1571;&#1603;&#1587;&#1580;&#1610;&#1606;</td>
+                                <td><span class="ruling-badge badge-green"><span class="badge-dot"></span> &#1594;&#1610;&#1585; &#1605;&#1615;&#1601;&#1587;&#1583;&#1616; &#1604;&#1604;&#1589;&#1608;&#1605;</span></td>
+                                <td class="note-cell"><span class="note-dash">-</span></td>
+                            </tr>
+                            <tr>
+                                <td class="row-num">13</td>
+                                <td class="reason-cell">&#1576;&#1582;&#1575;&#1582; &#1575;&#1604;&#1585;&#1576;&#1608;</td>
+                                <td><span class="ruling-badge badge-green"><span class="badge-dot"></span> &#1594;&#1610;&#1585; &#1605;&#1615;&#1601;&#1587;&#1583;&#1616; &#1604;&#1604;&#1589;&#1608;&#1605;</span></td>
+                                <td class="note-cell">&#1608;&#1607;&#1584;&#1575; &#1607;&#1608; &#1575;&#1604;&#1602;&#1608;&#1604; &#1575;&#1604;&#1585;&#1575;&#1580;&#1581;</td>
+                            </tr>
+                            <tr>
+                                <td class="row-num">14</td>
+                                <td class="reason-cell">&#1575;&#1604;&#1571;&#1602;&#1585;&#1575;&#1589; &#1575;&#1604;&#1583;&#1608;&#1575;&#1574;&#1610;&#1577; &#1578;&#1581;&#1578; &#1575;&#1604;&#1604;&#1587;&#1575;&#1606;</td>
+                                <td><span class="ruling-badge badge-green"><span class="badge-dot"></span> &#1594;&#1610;&#1585; &#1605;&#1615;&#1601;&#1587;&#1583;&#1616; &#1604;&#1604;&#1589;&#1608;&#1605;</span></td>
+                                <td class="note-cell">&#1576;&#1588;&#1585;&#1591; &#1571;&#1604;&#1575; &#1610;&#1576;&#1578;&#1604;&#1593; &#1605;&#1575; &#1602;&#1583; &#1610;&#1582;&#1585;&#1580; &#1605;&#1606;&#1607;&#1575;</td>
+                            </tr>
+                            <tr>
+                                <td class="row-num">15</td>
+                                <td class="reason-cell">&#1575;&#1604;&#1576;&#1615;&#1582;&#1608;&#1585;</td>
+                                <td><span class="ruling-badge badge-green"><span class="badge-dot"></span> &#1594;&#1610;&#1585; &#1605;&#1615;&#1601;&#1587;&#1583;&#1616; &#1604;&#1604;&#1589;&#1608;&#1605;</span></td>
+                                <td class="note-cell">&#1575;&#1604;&#1605;&#1605;&#1606;&#1608;&#1593; &#1601;&#1610; &#1575;&#1604;&#1589;&#1610;&#1575;&#1605; &#1575;&#1587;&#1578;&#1606;&#1588;&#1575;&#1602; &#1575;&#1604;&#1576;&#1615;&#1582;&#1608;&#1585; &#1604;&#1575; &#1605;&#1580;&#1585;&#1583; &#1588;&#1605; &#1585;&#1575;&#1574;&#1581;&#1578;&#1607;</td>
+                            </tr>
+                            <tr>
+                                <td class="row-num">16</td>
+                                <td class="reason-cell">&#1582;&#1585;&#1608;&#1580; &#1575;&#1604;&#1583;&#1605; &#1575;&#1604;&#1610;&#1587;&#1610;&#1585; &#1608;&#1575;&#1604;&#1585;&#1617;&#1615;&#1593;&#1575;&#1601;</td>
+                                <td><span class="ruling-badge badge-green"><span class="badge-dot"></span> &#1594;&#1610;&#1585; &#1605;&#1615;&#1601;&#1587;&#1583;&#1616; &#1604;&#1604;&#1589;&#1608;&#1605;</span></td>
+                                <td class="note-cell"><span class="note-dash">-</span></td>
+                            </tr>
+                            <tr>
+                                <td class="row-num">17</td>
+                                <td class="reason-cell">&#1575;&#1604;&#1587;&#1576;&#1575;&#1581;&#1577;</td>
+                                <td><span class="ruling-badge badge-green"><span class="badge-dot"></span> &#1594;&#1610;&#1585; &#1605;&#1615;&#1601;&#1587;&#1583;&#1616; &#1604;&#1604;&#1589;&#1608;&#1605;</span></td>
+                                <td class="note-cell">&#1576;&#1588;&#1585;&#1591; &#1571;&#1606; &#1610;&#1594;&#1604;&#1576; &#1593;&#1604;&#1609; &#1592;&#1606;&#1607; &#1593;&#1583;&#1605; &#1584;&#1607;&#1575;&#1576; &#1575;&#1604;&#1605;&#1575;&#1569; &#1604;&#1604;&#1571;&#1606;&#1601; &#1608;&#1575;&#1604;&#1601;&#1605;</td>
+                            </tr>
+                            <tr>
+                                <td class="row-num">18</td>
+                                <td class="reason-cell">&#1582;&#1604;&#1593; &#1575;&#1604;&#1587;&#1606; &#1608;&#1575;&#1604;&#1581;&#1588;&#1608;</td>
+                                <td><span class="ruling-badge badge-green"><span class="badge-dot"></span> &#1594;&#1610;&#1585; &#1605;&#1615;&#1601;&#1587;&#1583;&#1616; &#1604;&#1604;&#1589;&#1608;&#1605;</span></td>
+                                <td class="note-cell">&#1576;&#1588;&#1585;&#1591; &#1593;&#1583;&#1605; &#1576;&#1604;&#1593; &#1575;&#1604;&#1583;&#1605; &#1571;&#1608; &#1575;&#1604;&#1583;&#1608;&#1575;&#1569;</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="no-results" id="noResultsValidAr">&#1604;&#1575; &#1578;&#1608;&#1580;&#1583; &#1606;&#1578;&#1575;&#1574;&#1580; &#1605;&#1591;&#1575;&#1576;&#1602;&#1577;.</div>
+            </div>
+        </div>
+
+    </div><!-- /.page-container -->
+
+
+    <!-- ================================================================
+         FOOTER
+         ================================================================ -->
+    <footer class="footer" style="margin-top:0; padding:40px 20px; text-align:center;">
+        <div style="max-width:800px; margin:0 auto;">
+            <div style="font-family:'Amiri',serif; font-size:1.5rem; color:#c9a84c; margin-bottom:10px;">&#1605;&#1608;&#1575;&#1590;&#1610;&#1593; &#1601;&#1602;&#1607;&#1610;&#1577; | Fiqh Topics</div>
+            <p style="font-size:0.9rem; margin-bottom:5px;">Compiled from the works of trusted scholars for educational purposes.</p>
+            <div style="margin-top:20px; font-size:0.8rem; opacity:0.6;">
+                <p>Sources include: Shaykh Khalid Ibn Ibrahim Al-Hibshi, Shaykh Ibn 'Uthaymeen, Shaykh Ibn Baaz,<br>Islam Question &amp; Answer, and the Standing Committee for Scholarly Research and Ifta.</p>
+            </div>
+        </div>
+    </footer>
+
+
+    <!-- ================================================================
+         BACK TO TOP
+         ================================================================ -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top"></button>
+
+
+    <!-- ================================================================
+         SCRIPTS
+         ================================================================ -->
+    <script>
+    (function() {
+        'use strict';
+
+        // --- Language Toggle (2-state: EN / AR) ---
+        (function() {
+            var LANG_KEY = 'fiqh-preferred-lang';
+            var body = document.body;
+            // Select all lang-switch buttons (navbar + action bar)
+            var allLangBtns = document.querySelectorAll('.lang-switch button, .lang-btn');
+            var saved = localStorage.getItem(LANG_KEY) || 'en';
+
+            function setLang(lang) {
+                document.querySelectorAll('.lang-ar, .lang-en, .content-ar, .content-en').forEach(function(el) {
+                    el.style.display = '';
+                });
+                body.classList.remove('lang-en', 'lang-ar', 'show-arabic');
+                body.classList.add('lang-' + lang);
+                document.documentElement.lang = lang;
+                document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+                allLangBtns.forEach(function(btn) {
+                    btn.classList.toggle('active', btn.getAttribute('data-lang') === lang);
+                });
+                localStorage.setItem(LANG_KEY, lang);
+            }
+
+            setLang(saved);
+
+            allLangBtns.forEach(function(btn) {
+                btn.addEventListener('click', function() {
+                    setLang(btn.getAttribute('data-lang'));
+                });
+            });
+        })();
+
+        /* ── Table Filtering ── */
+        function setupFilter(inputId, tableId, noResultsId) {
+            var input = document.getElementById(inputId);
+            var table = document.getElementById(tableId);
+            var noResults = document.getElementById(noResultsId);
+            if (!input || !table) return;
+
+            input.addEventListener('input', function() {
+                var query = this.value.toLowerCase().trim();
+                var rows = table.querySelectorAll('tbody tr');
+                var visibleCount = 0;
+
+                rows.forEach(function(row) {
+                    var text = row.textContent.toLowerCase();
+                    if (query === '' || text.indexOf(query) !== -1) {
+                        row.style.display = '';
+                        visibleCount++;
+                    } else {
+                        row.style.display = 'none';
+                    }
+                });
+
+                if (noResults) {
+                    if (visibleCount === 0 && query !== '') {
+                        noResults.classList.add('visible');
+                    } else {
+                        noResults.classList.remove('visible');
+                    }
+                }
+            });
+        }
+
+        setupFilter('filterInvalidatesEn', 'tableInvalidatesEn', 'noResultsInvalidatesEn');
+        setupFilter('filterInvalidatesAr', 'tableInvalidatesAr', 'noResultsInvalidatesAr');
+        setupFilter('filterValidEn', 'tableValidEn', 'noResultsValidEn');
+        setupFilter('filterValidAr', 'tableValidAr', 'noResultsValidAr');
+
+        /* ── Mobile Nav Toggle ── */
+        var navToggle = document.getElementById('navToggle');
+        var navMenu = document.getElementById('navMenu');
+        if (navToggle && navMenu) {
+            navToggle.addEventListener('click', function() {
+                navToggle.classList.toggle('active');
+                navMenu.classList.toggle('open');
+            });
+        }
+
+        /* ── Navbar Scroll Effect ── */
+        var navbar = document.querySelector('.navbar');
+        window.addEventListener('scroll', function() {
+            if (window.scrollY > 50) {
+                navbar.classList.add('navbar--scrolled');
+            } else {
+                navbar.classList.remove('navbar--scrolled');
+            }
+        });
+
+        /* ── Back to Top ── */
+        var backToTop = document.getElementById('backToTop');
+        window.addEventListener('scroll', function() {
+            if (window.scrollY > 400) {
+                backToTop.classList.add('visible');
+            } else {
+                backToTop.classList.remove('visible');
+            }
+        });
+        backToTop.addEventListener('click', function() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+    })();
+    </script>
+    <script src="../js/main.js"></script>
+</body>
+</html>

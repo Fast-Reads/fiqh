@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fiqh - Islamic Jurisprudence Topics</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Inter:wght@300;400;500;600;700&family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* ---- Hero ---- */
+        .hero {
+            background: linear-gradient(135deg, #1a535c 0%, #0d3b42 60%, #c9a84c 100%);
+            color: white;
+            padding: 80px 20px 60px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E") repeat;
+            opacity: 0.3;
+        }
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .hero h1 {
+            font-family: 'Amiri', serif;
+            font-size: 3.5rem;
+            margin-bottom: 8px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        .hero .arabic-title {
+            font-family: 'Noto Naskh Arabic', 'Amiri', serif;
+            font-size: 2.8rem;
+            color: #c9a84c;
+            margin-bottom: 20px;
+            display: block;
+        }
+        .hero p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            max-width: 600px;
+            margin: 0 auto;
+            line-height: 1.8;
+        }
+        .bismillah {
+            font-family: 'Amiri', serif;
+            font-size: 2rem;
+            color: #c9a84c;
+            margin-bottom: 30px;
+        }
+
+        /* ---- Topics Section ---- */
+        .topics-section {
+            padding: 60px 20px !important;
+            max-width: 1200px !important;
+            margin: 0 auto !important;
+            text-align: center !important;
+        }
+        .topics-section h2 {
+            text-align: center !important;
+            font-family: 'Inter', sans-serif;
+            font-size: 2rem;
+            color: #1a535c;
+            margin-bottom: 10px;
+        }
+        .topics-section .subtitle {
+            text-align: center !important;
+            color: #666;
+            margin-bottom: 50px;
+            font-size: 1.1rem;
+        }
+        .topics-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            max-width: 1140px;
+            margin: 0 auto;
+        }
+
+        /* ---- Cards ---- */
+        .topic-card {
+            background: white;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            cursor: pointer;
+            text-decoration: none;
+            color: inherit;
+            display: block;
+            position: relative;
+        }
+        .topic-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 40px rgba(0,0,0,0.15);
+        }
+        .topic-card .card-accent { height: 6px; width: 100%; }
+        .topic-card .card-body { padding: 30px; }
+        .topic-card .card-icon {
+            width: 56px; height: 56px;
+            border-radius: 14px;
+            display: flex; align-items: center; justify-content: center;
+            margin: 0 auto 20px;
+        }
+        .topic-card .card-icon svg { flex-shrink: 0; }
+        .topic-card h3 {
+            font-family: 'Inter', sans-serif;
+            font-size: 1.3rem;
+            color: #0d2f34;
+            margin-bottom: 6px;
+            text-align: center;
+        }
+        .topic-card .card-arabic {
+            font-family: 'Noto Naskh Arabic', 'Amiri', serif;
+            font-size: 1.2rem;
+            color: #c9a84c;
+            margin-bottom: 12px;
+            text-align: center;
+        }
+        .topic-card p {
+            color: #3d3d3d;
+            line-height: 1.7;
+            font-size: 0.95rem;
+            text-align: center;
+        }
+        .topic-card .card-footer {
+            padding: 15px 30px;
+            background: #f8f9fa;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 0.85rem;
+            color: #888;
+        }
+        .topic-card .card-footer .badge {
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 500;
+        }
+        .topic-card .card-footer .arrow {
+            font-size: 1.2rem;
+            transition: transform 0.3s;
+        }
+        .topic-card:hover .card-footer .arrow {
+            transform: translateX(5px);
+        }
+
+        /* Card colors */
+        .card-tahreej .card-accent { background: linear-gradient(90deg, #c9a84c, #e8d188); }
+        .card-tahreej .card-icon { background: #fef9e7; color: #c9a84c; }
+        .card-tahreej .badge { background: #fef9e7; color: #c9a84c; }
+
+        .card-traveller .card-accent { background: linear-gradient(90deg, #1a535c, #3db8a9); }
+        .card-traveller .card-icon { background: #e8f8f5; color: #1a535c; }
+        .card-traveller .badge { background: #e8f8f5; color: #1a535c; }
+
+        .card-istikhara .card-accent { background: linear-gradient(90deg, #6c3483, #a569bd); }
+        .card-istikhara .card-icon { background: #f4ecf7; color: #6c3483; }
+        .card-istikhara .badge { background: #f4ecf7; color: #6c3483; }
+
+        .card-fasting .card-accent { background: linear-gradient(90deg, #27ae60, #82e0aa); }
+        .card-fasting .card-icon { background: #eafaf1; color: #27ae60; }
+        .card-fasting .badge { background: #eafaf1; color: #27ae60; }
+
+        .card-prayer .card-accent { background: linear-gradient(90deg, #2980b9, #85c1e9); }
+        .card-prayer .card-icon { background: #ebf5fb; color: #2980b9; }
+        .card-prayer .badge { background: #ebf5fb; color: #2980b9; }
+
+        .card-sujood .card-accent { background: linear-gradient(90deg, #c0392b, #f1948a); }
+        .card-sujood .card-icon { background: #fdedec; color: #c0392b; }
+        .card-sujood .badge { background: #fdedec; color: #c0392b; }
+
+        /* ---- Language Toggle in Navbar ---- */
+        .lang-switch {
+            display: inline-flex;
+            align-items: center;
+            border: 2px solid #ddd;
+            border-radius: 50px;
+            overflow: hidden;
+            background: #fff;
+            margin-left: 16px;
+        }
+        .lang-switch button {
+            border: none;
+            background: transparent;
+            padding: 6px 16px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.25s;
+            color: #666;
+        }
+        .lang-switch button.active {
+            background: #1a535c;
+            color: #fff;
+        }
+        .lang-switch button:first-child {
+            border-radius: 50px 0 0 50px;
+        }
+        .lang-switch button:last-child {
+            border-radius: 0 50px 50px 0;
+            font-family: 'Noto Naskh Arabic', 'Amiri', serif;
+            font-size: 0.95rem;
+        }
+
+        /* ---- Override external p max-width and center everything ---- */
+        .hero p, .topics-section p, .footer p {
+            max-width: none !important;
+            margin-left: auto !important;
+            margin-right: auto !important;
+        }
+
+        /* ---- Bilingual visibility ---- */
+        .content-en, .content-ar { text-align: center !important; }
+        body.lang-en .content-en { display: block !important; }
+        body.lang-en .content-ar { display: none !important; }
+        body.lang-ar .content-ar { display: block !important; }
+        body.lang-ar .content-en { display: none !important; }
+        /* Keep spans inline */
+        body.lang-en span.content-en { display: inline !important; }
+        body.lang-ar span.content-ar { display: inline !important; }
+        body.lang-ar { direction: rtl; }
+        body.lang-ar .topic-card .card-footer .arrow { transform: scaleX(-1); }
+        body.lang-ar .topic-card:hover .card-footer .arrow { transform: scaleX(-1) translateX(-5px); }
+        body.lang-ar .lang-switch { margin-left: 0; margin-right: 16px; }
+
+        /* ---- Footer ---- */
+        .footer {
+            background: #1a535c !important;
+            color: rgba(255,255,255,0.8) !important;
+            text-align: center !important;
+            padding: 40px 20px !important;
+            margin-top: 0 !important;
+        }
+        .footer .footer-inner {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+        }
+        .footer .footer-brand {
+            font-family: 'Amiri', serif;
+            font-size: 1.5rem;
+            color: #FFD700;
+            margin-bottom: 10px;
+        }
+        .footer p { font-size: 0.9rem; margin-bottom: 5px; }
+        .footer .sources {
+            margin-top: 20px;
+            font-size: 0.8rem;
+            opacity: 0.6;
+        }
+
+        /* ---- Responsive ---- */
+        @media (max-width: 1024px) {
+            .topics-grid { grid-template-columns: repeat(2, 1fr); }
+        }
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.5rem; }
+            .hero .arabic-title { font-size: 2rem; }
+            .topics-grid { grid-template-columns: 1fr; gap: 20px; }
+            .topic-card .card-body { padding: 20px; }
+            .lang-switch { margin-left: 8px; }
+            .lang-switch button { padding: 5px 12px; font-size: 0.8rem; }
+        }
+        @media (max-width: 480px) {
+            .lang-switch { margin-left: 0; margin-top: 0; }
+        }
+    </style>
+</head>
+<body class="lang-en">
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="navbar__inner">
+            <a href="index.html" class="navbar__logo">
+                <span class="navbar__logo-icon">&#1601;</span>
+                <span class="navbar__logo-text">Fiqh <span>Topics</span></span>
+            </a>
+            <button id="menu-toggle" class="navbar__toggle" aria-label="Toggle menu">
+                <span class="navbar__toggle-bar"></span>
+                <span class="navbar__toggle-bar"></span>
+                <span class="navbar__toggle-bar"></span>
+            </button>
+            <ul id="nav-links" class="navbar__menu">
+                <li><a href="index.html" class="navbar__link active"><span class="content-en">Home</span><span class="content-ar">الرئيسية</span></a></li>
+                <li><a href="pages/tahreej.html" class="navbar__link"><span class="content-en">Tahreej</span><span class="content-ar">التحريج</span></a></li>
+                <li><a href="pages/traveller-prayer.html" class="navbar__link"><span class="content-en">Traveller Prayer</span><span class="content-ar">صلاة المسافر</span></a></li>
+                <li><a href="pages/istikhara.html" class="navbar__link"><span class="content-en">Istikhara</span><span class="content-ar">الاستخارة</span></a></li>
+                <li><a href="pages/fasting.html" class="navbar__link"><span class="content-en">Fasting</span><span class="content-ar">الصيام</span></a></li>
+                <li><a href="pages/prayer-pillars.html" class="navbar__link"><span class="content-en">Prayer</span><span class="content-ar">الصلاة</span></a></li>
+            </ul>
+            <div class="lang-switch" id="lang-switch">
+                <button class="active" data-lang="en">English</button>
+                <button data-lang="ar">&#1575;&#1604;&#1593;&#1585;&#1576;&#1610;&#1577;</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="bismillah">&#1576;&#1616;&#1587;&#1618;&#1605;&#1616; &#1575;&#1604;&#1604;&#1617;&#1614;&#1607;&#1616; &#1575;&#1604;&#1585;&#1617;&#1614;&#1581;&#1618;&#1605;&#1614;&#1648;&#1606;&#1616; &#1575;&#1604;&#1585;&#1617;&#1614;&#1581;&#1616;&#1610;&#1605;&#1616;</div>
+            <div class="content-en">
+                <h1 style="color:#c9a84c;">Fiqh Topics</h1>
+                <p>A curated collection of Islamic jurisprudence topics covering prayer, fasting, travel rulings, and more. Compiled from trusted scholarly sources.</p>
+            </div>
+            <div class="content-ar">
+                <h1 style="color:#c9a84c;">&#1605;&#1608;&#1575;&#1590;&#1610;&#1593; &#1601;&#1602;&#1607;&#1610;&#1577;</h1>
+                <p>&#1605;&#1580;&#1605;&#1608;&#1593;&#1577; &#1605;&#1606;&#1578;&#1602;&#1575;&#1577; &#1605;&#1606; &#1605;&#1608;&#1575;&#1590;&#1610;&#1593; &#1575;&#1604;&#1601;&#1602;&#1607; &#1575;&#1604;&#1573;&#1587;&#1604;&#1575;&#1605;&#1610; &#1578;&#1588;&#1605;&#1604; &#1575;&#1604;&#1589;&#1604;&#1575;&#1577; &#1608;&#1575;&#1604;&#1589;&#1610;&#1575;&#1605; &#1608;&#1571;&#1581;&#1603;&#1575;&#1605; &#1575;&#1604;&#1587;&#1601;&#1585; &#1608;&#1594;&#1610;&#1585;&#1607;&#1575;. &#1580;&#1615;&#1605;&#1593;&#1578; &#1605;&#1606; &#1605;&#1589;&#1575;&#1583;&#1585; &#1593;&#1604;&#1605;&#1610;&#1577; &#1605;&#1608;&#1579;&#1608;&#1602;&#1577;.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Topics Grid -->
+    <section class="topics-section">
+        <div class="content-en">
+            <h2>Explore Topics</h2>
+            <p class="subtitle">Choose a topic to begin learning</p>
+        </div>
+        <div class="content-ar">
+            <h2>&#1575;&#1587;&#1578;&#1603;&#1588;&#1601; &#1575;&#1604;&#1605;&#1608;&#1575;&#1590;&#1610;&#1593;</h2>
+            <p class="subtitle">&#1575;&#1582;&#1578;&#1585; &#1605;&#1608;&#1590;&#1608;&#1593;&#1575;&#1611; &#1604;&#1576;&#1583;&#1569; &#1575;&#1604;&#1578;&#1593;&#1604;&#1605;</p>
+        </div>
+
+        <div class="topics-grid">
+            <!-- Card 1: Tahreej -->
+            <a href="pages/tahreej.html" class="topic-card card-tahreej reveal">
+                <div class="card-accent"></div>
+                <div class="card-body">
+                    <div class="card-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l4-4 4 4"/><path d="M7 5v9a4 4 0 0 0 4 4h1"/><path d="M21 15l-4 4-4-4"/><path d="M17 19v-9a4 4 0 0 0-4-4h-1"/><circle cx="19" cy="5" r="2"/><circle cx="5" cy="19" r="2"/></svg></div>
+                    <div class="content-en">
+                        <h3>Fiqh of Tahreej</h3>
+                    </div>
+                    <div class="content-ar">
+                        <h3>&#1601;&#1602;&#1607; &#1575;&#1604;&#1578;&#1581;&#1585;&#1610;&#1580;</h3>
+                    </div>
+                    <div class="content-en">
+                        <p>Learn the Islamic rulings on dealing with snakes, insects, and creatures that appear in homes. When to warn (Tahreej), when to act, and the Prophetic guidance on Jinn that take the form of animals.</p>
+                    </div>
+                    <div class="content-ar">
+                        <p>&#1578;&#1593;&#1604;&#1617;&#1605; &#1575;&#1604;&#1571;&#1581;&#1603;&#1575;&#1605; &#1575;&#1604;&#1588;&#1585;&#1593;&#1610;&#1577; &#1601;&#1610; &#1575;&#1604;&#1578;&#1593;&#1575;&#1605;&#1604; &#1605;&#1593; &#1575;&#1604;&#1581;&#1588;&#1585;&#1575;&#1578; &#1608;&#1575;&#1604;&#1581;&#1610;&#1575;&#1578; &#1608;&#1575;&#1604;&#1583;&#1608;&#1575;&#1576; &#1575;&#1604;&#1578;&#1610; &#1578;&#1592;&#1607;&#1585; &#1601;&#1610; &#1575;&#1604;&#1576;&#1610;&#1608;&#1578;. &#1605;&#1578;&#1609; &#1606;&#1581;&#1585;&#1617;&#1580;&#1567; &#1608;&#1605;&#1578;&#1609; &#1606;&#1578;&#1589;&#1585;&#1601;&#1567; &#1608;&#1575;&#1604;&#1607;&#1583;&#1610; &#1575;&#1604;&#1606;&#1576;&#1608;&#1610; &#1601;&#1610; &#1575;&#1604;&#1580;&#1606; &#1575;&#1604;&#1578;&#1610; &#1578;&#1578;&#1588;&#1603;&#1604; &#1593;&#1604;&#1609; &#1589;&#1608;&#1585; &#1575;&#1604;&#1581;&#1610;&#1608;&#1575;&#1606;&#1575;&#1578;.</p>
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <span class="badge">13 Sections</span>
+                    <span class="content-en">Bilingual AR/EN</span>
+                    <span class="content-ar">&#1579;&#1606;&#1575;&#1574;&#1610; &#1575;&#1604;&#1604;&#1594;&#1577;</span>
+                    <span class="arrow">&rarr;</span>
+                </div>
+            </a>
+
+            <!-- Card 2: Traveller Prayer -->
+            <a href="pages/traveller-prayer.html" class="topic-card card-traveller reveal">
+                <div class="card-accent"></div>
+                <div class="card-body">
+                    <div class="card-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17.8 19.2L16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></svg></div>
+                    <div class="content-en">
+                        <h3>Traveller's Prayer</h3>
+                    </div>
+                    <div class="content-ar">
+                        <h3>&#1589;&#1604;&#1575;&#1577; &#1575;&#1604;&#1605;&#1587;&#1575;&#1601;&#1585;</h3>
+                    </div>
+                    <div class="content-en">
+                        <p>Common questions about prayer during travel: shortening prayers, combining prayers, travel distance, Qiblah direction, Sunnah prayers, adhkaar, and more.</p>
+                    </div>
+                    <div class="content-ar">
+                        <p>&#1571;&#1587;&#1574;&#1604;&#1577; &#1588;&#1575;&#1574;&#1593;&#1577; &#1581;&#1608;&#1604; &#1575;&#1604;&#1589;&#1604;&#1575;&#1577; &#1601;&#1610; &#1575;&#1604;&#1587;&#1601;&#1585;: &#1575;&#1604;&#1602;&#1589;&#1585; &#1608;&#1575;&#1604;&#1580;&#1605;&#1593; &#1608;&#1605;&#1587;&#1575;&#1601;&#1577; &#1575;&#1604;&#1587;&#1601;&#1585; &#1608;&#1575;&#1578;&#1580;&#1575;&#1607; &#1575;&#1604;&#1602;&#1576;&#1604;&#1577; &#1608;&#1575;&#1604;&#1587;&#1606;&#1606; &#1575;&#1604;&#1585;&#1575;&#1578;&#1576;&#1577; &#1608;&#1575;&#1604;&#1571;&#1584;&#1603;&#1575;&#1585;.</p>
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <span class="badge">10 Questions</span>
+                    <span class="content-en">Bilingual AR/EN</span>
+                    <span class="content-ar">&#1579;&#1606;&#1575;&#1574;&#1610; &#1575;&#1604;&#1604;&#1594;&#1577;</span>
+                    <span class="arrow">&rarr;</span>
+                </div>
+            </a>
+
+            <!-- Card 3: Istikhara -->
+            <a href="pages/istikhara.html" class="topic-card card-istikhara reveal">
+                <div class="card-accent"></div>
+                <div class="card-body">
+                    <div class="card-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2z"/><path d="M12 6v6l4 2"/></svg></div>
+                    <div class="content-en">
+                        <h3>Salat Al-Istikhara</h3>
+                    </div>
+                    <div class="content-ar">
+                        <h3>&#1589;&#1604;&#1575;&#1577; &#1575;&#1604;&#1575;&#1587;&#1578;&#1582;&#1575;&#1585;&#1577;</h3>
+                    </div>
+                    <div class="content-en">
+                        <p>Comprehensive guide to the prayer of seeking guidance (Istikhara): its definition, ruling, the complete dua, when to pray it, common questions and scholarly answers.</p>
+                    </div>
+                    <div class="content-ar">
+                        <p>&#1583;&#1604;&#1610;&#1604; &#1588;&#1575;&#1605;&#1604; &#1604;&#1589;&#1604;&#1575;&#1577; &#1575;&#1604;&#1575;&#1587;&#1578;&#1582;&#1575;&#1585;&#1577;: &#1578;&#1593;&#1585;&#1610;&#1601;&#1607;&#1575;&#1548; &#1581;&#1603;&#1605;&#1607;&#1575;&#1548; &#1575;&#1604;&#1583;&#1593;&#1575;&#1569; &#1575;&#1604;&#1603;&#1575;&#1605;&#1604;&#1548; &#1605;&#1578;&#1609; &#1578;&#1615;&#1589;&#1604;&#1617;&#1609;&#1548; &#1608;&#1571;&#1587;&#1574;&#1604;&#1577; &#1588;&#1575;&#1574;&#1593;&#1577; &#1605;&#1593; &#1573;&#1580;&#1575;&#1576;&#1575;&#1578; &#1575;&#1604;&#1593;&#1604;&#1605;&#1575;&#1569;.</p>
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <span class="badge">22 Questions</span>
+                    <span class="content-en">Arabic</span>
+                    <span class="content-ar">&#1593;&#1585;&#1576;&#1610;</span>
+                    <span class="arrow">&rarr;</span>
+                </div>
+            </a>
+
+            <!-- Card 4: Fasting -->
+            <a href="pages/fasting.html" class="topic-card card-fasting reveal">
+                <div class="card-accent"></div>
+                <div class="card-body">
+                    <div class="card-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></div>
+                    <div class="content-en">
+                        <h3>Fasting Rulings</h3>
+                    </div>
+                    <div class="content-ar">
+                        <h3>&#1571;&#1581;&#1603;&#1575;&#1605; &#1575;&#1604;&#1589;&#1610;&#1575;&#1605;</h3>
+                    </div>
+                    <div class="content-en">
+                        <p>A clear reference table of what invalidates the fast and what does not, covering medical procedures, daily activities, and common scenarios with scholarly notes.</p>
+                    </div>
+                    <div class="content-ar">
+                        <p>&#1580;&#1583;&#1608;&#1604; &#1605;&#1585;&#1580;&#1593;&#1610; &#1608;&#1575;&#1590;&#1581; &#1604;&#1605;&#1575; &#1610;&#1601;&#1587;&#1583; &#1575;&#1604;&#1589;&#1608;&#1605; &#1608;&#1605;&#1575; &#1604;&#1575; &#1610;&#1601;&#1587;&#1583;&#1607;&#1548; &#1610;&#1588;&#1605;&#1604; &#1575;&#1604;&#1573;&#1580;&#1585;&#1575;&#1569;&#1575;&#1578; &#1575;&#1604;&#1591;&#1576;&#1610;&#1577; &#1608;&#1575;&#1604;&#1571;&#1606;&#1588;&#1591;&#1577; &#1575;&#1604;&#1610;&#1608;&#1605;&#1610;&#1577; &#1608;&#1575;&#1604;&#1581;&#1575;&#1604;&#1575;&#1578; &#1575;&#1604;&#1588;&#1575;&#1574;&#1593;&#1577;.</p>
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <span class="badge">30+ Rulings</span>
+                    <span class="content-en">Bilingual AR/EN</span>
+                    <span class="content-ar">&#1579;&#1606;&#1575;&#1574;&#1610; &#1575;&#1604;&#1604;&#1594;&#1577;</span>
+                    <span class="arrow">&rarr;</span>
+                </div>
+            </a>
+
+            <!-- Card 5: Prayer Pillars -->
+            <a href="pages/prayer-pillars.html" class="topic-card card-prayer reveal">
+                <div class="card-accent"></div>
+                <div class="card-body">
+                    <div class="card-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/><line x1="9" y1="7" x2="16" y2="7"/><line x1="9" y1="11" x2="16" y2="11"/><line x1="9" y1="15" x2="13" y2="15"/></svg></div>
+                    <div class="content-en">
+                        <h3>Prayer: Pillars &amp; Obligations</h3>
+                    </div>
+                    <div class="content-ar">
+                        <h3>&#1571;&#1585;&#1603;&#1575;&#1606; &#1575;&#1604;&#1589;&#1604;&#1575;&#1577; &#1608;&#1608;&#1575;&#1580;&#1576;&#1575;&#1578;&#1607;&#1575;</h3>
+                    </div>
+                    <div class="content-en">
+                        <p>Understand the difference between the pillars (Arkan) and obligations (Wajibat) of prayer, what happens when they are missed, and the rulings of Sujood As-Sahw.</p>
+                    </div>
+                    <div class="content-ar">
+                        <p>&#1575;&#1601;&#1607;&#1605; &#1575;&#1604;&#1601;&#1585;&#1602; &#1576;&#1610;&#1606; &#1571;&#1585;&#1603;&#1575;&#1606; &#1575;&#1604;&#1589;&#1604;&#1575;&#1577; &#1608;&#1608;&#1575;&#1580;&#1576;&#1575;&#1578;&#1607;&#1575;&#1548; &#1608;&#1605;&#1575;&#1584;&#1575; &#1610;&#1581;&#1583;&#1579; &#1593;&#1606;&#1583; &#1578;&#1585;&#1603;&#1607;&#1575;&#1548; &#1608;&#1571;&#1581;&#1603;&#1575;&#1605; &#1587;&#1580;&#1608;&#1583; &#1575;&#1604;&#1587;&#1607;&#1608;.</p>
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <span class="badge content-en">Key Reference</span>
+                    <span class="badge content-ar">&#1605;&#1585;&#1580;&#1593; &#1571;&#1587;&#1575;&#1587;&#1610;</span>
+                    <span class="content-en">Arabic</span>
+                    <span class="content-ar">&#1593;&#1585;&#1576;&#1610;</span>
+                    <span class="arrow">&rarr;</span>
+                </div>
+            </a>
+
+            <!-- Card 6: Sujood As-Sahw -->
+            <a href="pages/prayer-pillars.html#sujood-sahw" class="topic-card card-sujood reveal">
+                <div class="card-accent"></div>
+                <div class="card-body">
+                    <div class="card-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg></div>
+                    <div class="content-en">
+                        <h3>Sujood As-Sahw</h3>
+                    </div>
+                    <div class="content-ar">
+                        <h3>&#1587;&#1580;&#1608;&#1583; &#1575;&#1604;&#1587;&#1607;&#1608;</h3>
+                    </div>
+                    <div class="content-en">
+                        <p>The states of the follower (Ma'moom) with the Imam regarding the prostration of forgetfulness, detailed scenarios and rulings for before and after Tasleem.</p>
+                    </div>
+                    <div class="content-ar">
+                        <p>&#1581;&#1575;&#1604;&#1575;&#1578; &#1575;&#1604;&#1605;&#1571;&#1605;&#1608;&#1605; &#1605;&#1593; &#1575;&#1604;&#1573;&#1605;&#1575;&#1605; &#1601;&#1610; &#1587;&#1580;&#1608;&#1583; &#1575;&#1604;&#1587;&#1607;&#1608;&#1548; &#1587;&#1610;&#1606;&#1575;&#1585;&#1610;&#1608;&#1607;&#1575;&#1578; &#1605;&#1601;&#1589;&#1604;&#1577; &#1608;&#1571;&#1581;&#1603;&#1575;&#1605; &#1605;&#1575; &#1602;&#1576;&#1604; &#1575;&#1604;&#1578;&#1587;&#1604;&#1610;&#1605; &#1608;&#1576;&#1593;&#1583;&#1607;.</p>
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <span class="badge content-en">3 Scenarios</span>
+                    <span class="badge content-ar">3 &#1581;&#1575;&#1604;&#1575;&#1578;</span>
+                    <span class="content-en">Arabic</span>
+                    <span class="content-ar">&#1593;&#1585;&#1576;&#1610;</span>
+                    <span class="arrow">&rarr;</span>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-inner">
+            <div class="content-en">
+                <div class="footer-brand">Fiqh Topics</div>
+                <p>Compiled from the works of trusted scholars for educational purposes.</p>
+                <div class="sources">
+                    <p>Sources include: Shaykh Khalid Ibn Ibrahim Al-Hibshi, Shaykh Ibn 'Uthaymeen, Shaykh Ibn Baaz,<br>Islam Question &amp; Answer, and the Standing Committee for Scholarly Research and Ifta.</p>
+                </div>
+            </div>
+            <div class="content-ar">
+                <div class="footer-brand">&#1605;&#1608;&#1575;&#1590;&#1610;&#1593; &#1601;&#1602;&#1607;&#1610;&#1577;</div>
+                <p>&#1580;&#1615;&#1605;&#1593;&#1578; &#1605;&#1606; &#1571;&#1593;&#1605;&#1575;&#1604; &#1575;&#1604;&#1593;&#1604;&#1605;&#1575;&#1569; &#1575;&#1604;&#1605;&#1608;&#1579;&#1608;&#1602;&#1610;&#1606; &#1604;&#1571;&#1594;&#1585;&#1575;&#1590; &#1578;&#1593;&#1604;&#1610;&#1605;&#1610;&#1577;.</p>
+                <div class="sources">
+                    <p>&#1575;&#1604;&#1605;&#1589;&#1575;&#1583;&#1585;: &#1575;&#1604;&#1588;&#1610;&#1582; &#1582;&#1575;&#1604;&#1583; &#1576;&#1606; &#1573;&#1576;&#1585;&#1575;&#1607;&#1610;&#1605; &#1575;&#1604;&#1581;&#1576;&#1588;&#1610;&#1548; &#1575;&#1604;&#1588;&#1610;&#1582; &#1575;&#1576;&#1606; &#1593;&#1579;&#1610;&#1605;&#1610;&#1606;&#1548; &#1575;&#1604;&#1588;&#1610;&#1582; &#1575;&#1576;&#1606; &#1576;&#1575;&#1586;&#1548;<br>&#1575;&#1604;&#1573;&#1587;&#1604;&#1575;&#1605; &#1587;&#1572;&#1575;&#1604; &#1608;&#1580;&#1608;&#1575;&#1576;&#1548; &#1608;&#1575;&#1604;&#1604;&#1580;&#1606;&#1577; &#1575;&#1604;&#1583;&#1575;&#1574;&#1605;&#1577; &#1604;&#1604;&#1576;&#1581;&#1608;&#1579; &#1575;&#1604;&#1593;&#1604;&#1605;&#1610;&#1577; &#1608;&#1575;&#1604;&#1573;&#1601;&#1578;&#1575;&#1569;.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script>
+        // Language switch for main page
+        (function() {
+            var LANG_KEY = 'fiqh-preferred-lang';
+            var body = document.body;
+            var buttons = document.querySelectorAll('#lang-switch button');
+            var saved = localStorage.getItem(LANG_KEY) || 'en';
+
+            function setLang(lang) {
+                // Clear any inline display styles set by main.js so CSS classes take over
+                document.querySelectorAll('.content-ar, .content-en').forEach(function(el) {
+                    el.style.display = '';
+                });
+                body.classList.remove('lang-en', 'lang-ar');
+                body.classList.add('lang-' + lang);
+                document.documentElement.lang = lang;
+                document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+                buttons.forEach(function(btn) {
+                    btn.classList.toggle('active', btn.getAttribute('data-lang') === lang);
+                });
+                localStorage.setItem(LANG_KEY, lang);
+            }
+
+            setLang(saved);
+
+            buttons.forEach(function(btn) {
+                btn.addEventListener('click', function() {
+                    setLang(btn.getAttribute('data-lang'));
+                });
+            });
+        })();
+    </script>
+</body>
+</html>

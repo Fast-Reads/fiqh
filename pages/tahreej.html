@@ -1,0 +1,1322 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fiqh of Tahreej - Warning Jinn | Islamic Rulings</title>
+    <meta name="description" content="Islamic rulings on dealing with creatures in homes: snakes, insects, and the concept of Tahreej (warning Jinn). Bilingual Arabic and English.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        /* ======================================
+           PAGE-SPECIFIC STYLES FOR TAHREEJ
+           ====================================== */
+
+        /* --- Hero Section --- */
+        .page-hero {
+            background: linear-gradient(135deg, #1a535c 0%, #0d3b42 50%, #1a3a2a 80%, #c9a84c 100%);
+            color: white;
+            padding: 100px 20px 70px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        .page-hero::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background: url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23c9a84c' fill-opacity='0.06'%3E%3Cpath d='M40 0l40 40-40 40L0 40zm0 10L10 40l30 30 30-30z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E") repeat;
+            animation: patternDrift 60s linear infinite;
+        }
+        @keyframes patternDrift {
+            from { background-position: 0 0; }
+            to { background-position: 80px 80px; }
+        }
+        .page-hero::after {
+            content: '';
+            position: absolute;
+            bottom: 0; left: 0; right: 0;
+            height: 80px;
+            background: linear-gradient(to top, #fafafa, transparent);
+        }
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .hero-content .bismillah {
+            font-family: 'Amiri', serif;
+            font-size: 2rem;
+            color: #c9a84c;
+            margin-bottom: 24px;
+            opacity: 0.9;
+        }
+        .hero-content h1 {
+            font-family: 'Inter', sans-serif;
+            font-size: 2.8rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+            letter-spacing: -0.5px;
+        }
+        .hero-content .arabic-title {
+            font-family: 'Noto Naskh Arabic', 'Amiri', serif;
+            font-size: 2.6rem;
+            color: #c9a84c;
+            display: block;
+            margin-bottom: 20px;
+            line-height: 1.6;
+        }
+        .hero-content .hero-subtitle {
+            font-size: 1.1rem;
+            opacity: 0.85;
+            max-width: 640px;
+            margin: 0 auto;
+            line-height: 1.8;
+        }
+        .hero-badge {
+            display: inline-block;
+            background: rgba(201, 168, 76, 0.2);
+            border: 1px solid rgba(201, 168, 76, 0.4);
+            color: #e8d188;
+            padding: 6px 18px;
+            border-radius: 30px;
+            font-size: 0.85rem;
+            font-weight: 500;
+            margin-top: 20px;
+            letter-spacing: 0.5px;
+        }
+
+        /* --- Breadcrumb --- */
+        .breadcrumb {
+            background: #f0f4f5;
+            padding: 14px 20px;
+            font-size: 0.9rem;
+            border-bottom: 1px solid #e0e6e8;
+        }
+        .breadcrumb-inner {
+            max-width: 900px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+        .breadcrumb a {
+            color: #1a535c;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.2s;
+        }
+        .breadcrumb a:hover { color: #c9a84c; }
+        .breadcrumb .separator { color: #aaa; }
+        .breadcrumb .current { color: #888; }
+
+        /* --- Language Switch (navbar pill) --- */
+        .lang-switch {
+            display: inline-flex;
+            align-items: center;
+            border: 2px solid #ddd;
+            border-radius: 50px;
+            overflow: hidden;
+            background: #fff;
+            margin-left: 16px;
+        }
+        .lang-switch button {
+            border: none;
+            background: transparent;
+            padding: 6px 16px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.25s;
+            color: #666;
+        }
+        .lang-switch button.active {
+            background: #1a535c;
+            color: #fff;
+        }
+        .lang-switch button:first-child {
+            border-radius: 50px 0 0 50px;
+        }
+        .lang-switch button:last-child {
+            border-radius: 0 50px 50px 0;
+            font-family: 'Noto Naskh Arabic', 'Amiri', serif;
+            font-size: 0.95rem;
+        }
+
+        /* --- Author Info Card --- */
+        .author-card {
+            max-width: 900px;
+            margin: 40px auto 10px;
+            padding: 0 20px;
+        }
+        .author-card-inner {
+            background: linear-gradient(135deg, #fefbf0, #fff9e6);
+            border: 1px solid #e8d188;
+            border-radius: 16px;
+            padding: 35px 40px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        .author-card-inner::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, #c9a84c, #e8d188, #c9a84c);
+        }
+        .author-card .series-title-en {
+            font-family: 'Inter', sans-serif;
+            font-size: 1.6rem;
+            font-weight: 700;
+            color: #1a535c;
+            margin-bottom: 4px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+        .author-card .series-title-ar {
+            font-family: 'Amiri', serif;
+            font-size: 1.8rem;
+            color: #c9a84c;
+            margin-bottom: 24px;
+            direction: rtl;
+        }
+        .author-card .author-line {
+            font-size: 0.95rem;
+            color: #555;
+            line-height: 1.9;
+            margin-bottom: 6px;
+        }
+        .author-card .author-line-ar {
+            font-family: 'Noto Naskh Arabic', 'Amiri', serif;
+            font-size: 1.15rem;
+            font-weight: 400;
+            color: #555;
+            line-height: 2.2;
+            direction: rtl;
+        }
+        .author-card .divider {
+            width: 60px;
+            height: 2px;
+            background: #c9a84c;
+            margin: 18px auto;
+        }
+
+        /* --- Accordion Container --- */
+        .accordion-container {
+            max-width: 900px;
+            margin: 30px auto 60px;
+            padding: 0 20px;
+        }
+
+        /* --- Section Number Badge --- */
+        .section-number {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #c9a84c, #b8943f);
+            color: white;
+            font-size: 0.85rem;
+            font-weight: 700;
+            flex-shrink: 0;
+            margin-right: 14px;
+            box-shadow: 0 2px 6px rgba(201, 168, 76, 0.3);
+        }
+
+        /* --- Accordion Item --- */
+        .accordion-item {
+            background: white;
+            border-radius: 14px;
+            margin-bottom: 16px;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+            border: 1px solid #eee;
+            overflow: hidden;
+            transition: box-shadow 0.3s ease, border-color 0.3s ease;
+        }
+        .accordion-item:hover {
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+            border-color: #d4d4d4;
+        }
+        .accordion-item.active {
+            border-color: #c9a84c;
+            box-shadow: 0 4px 24px rgba(201, 168, 76, 0.15);
+        }
+
+        /* --- Accordion Header --- */
+        .accordion-header {
+            display: flex;
+            align-items: center;
+            padding: 20px 24px;
+            cursor: pointer;
+            user-select: none;
+            transition: background 0.2s;
+            border: none;
+            background: none;
+            width: 100%;
+            text-align: left;
+            font-family: inherit;
+        }
+        .accordion-header:hover {
+            background: #fafafa;
+        }
+        .accordion-header .header-text {
+            flex: 1;
+        }
+        .accordion-header .header-text .title-en {
+            font-family: 'Inter', sans-serif;
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: #1a535c;
+            margin-bottom: 4px;
+            display: block;
+        }
+        .accordion-header .header-text .title-ar {
+            font-family: 'Noto Naskh Arabic', 'Amiri', serif;
+            font-size: 1.25rem;
+            font-weight: 600;
+            color: #555;
+            direction: rtl;
+            display: block;
+        }
+        .accordion-item.active .accordion-header .header-text .title-ar {
+            color: #c9a84c;
+        }
+        .accordion-chevron {
+            width: 28px;
+            height: 28px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            background: #f0f4f5;
+            color: #1a535c;
+            font-size: 1rem;
+            flex-shrink: 0;
+            margin-left: 14px;
+            transition: transform 0.35s cubic-bezier(0.4, 0, 0.2, 1), background 0.3s;
+        }
+        .accordion-item.active .accordion-chevron {
+            transform: rotate(180deg);
+            background: #c9a84c;
+            color: white;
+        }
+
+        /* --- Accordion Body --- */
+        .accordion-body {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.45s cubic-bezier(0.4, 0, 0.2, 1), padding 0.35s ease;
+        }
+        .accordion-item.active .accordion-body {
+            max-height: 3000px;
+        }
+        .accordion-body-inner {
+            padding: 0 24px 28px;
+        }
+        .accordion-body-inner .body-divider {
+            height: 1px;
+            background: linear-gradient(90deg, transparent, #e0e0e0, transparent);
+            margin-bottom: 24px;
+        }
+
+        /* --- Content Language Blocks --- */
+        .content-en {
+            font-family: 'Inter', sans-serif;
+            font-size: 1rem;
+            line-height: 1.85;
+            color: #444;
+            margin-bottom: 24px;
+        }
+        .content-ar {
+            font-family: 'Noto Naskh Arabic', 'Amiri', serif;
+            font-size: 1.25rem;
+            font-weight: 400;
+            line-height: 2.4;
+            color: #333;
+            direction: rtl;
+            text-align: right;
+            letter-spacing: 0;
+        }
+        .content-en p,
+        .content-ar p {
+            margin-bottom: 16px;
+        }
+        .content-en strong,
+        .content-ar strong {
+            color: #1a535c;
+            font-weight: 700;
+        }
+        .content-en ul,
+        .content-ar ul {
+            margin: 12px 0;
+            padding-left: 22px;
+        }
+        .content-ar ul {
+            padding-left: 0;
+            padding-right: 22px;
+        }
+        .content-en ul li,
+        .content-ar ul li {
+            margin-bottom: 12px;
+        }
+        .lang-label {
+            display: inline-block;
+            font-size: 0.75rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            padding: 3px 10px;
+            border-radius: 4px;
+            margin-bottom: 14px;
+        }
+        .lang-label-en {
+            background: #e8f8f5;
+            color: #1a535c;
+        }
+        .lang-label-ar {
+            background: #fef9e7;
+            color: #c9a84c;
+        }
+
+        /* --- Hadith Block --- */
+        .hadith-block {
+            background: linear-gradient(135deg, #fffdf5, #fefbf0);
+            border-left: 4px solid #c9a84c;
+            border-radius: 0 12px 12px 0;
+            padding: 20px 24px;
+            margin: 16px 0;
+            position: relative;
+        }
+        .hadith-block::before {
+            content: '\201C';
+            position: absolute;
+            top: 8px;
+            left: 12px;
+            font-size: 3rem;
+            color: #c9a84c;
+            opacity: 0.25;
+            font-family: 'Amiri', serif;
+            line-height: 1;
+        }
+        .hadith-block p {
+            position: relative;
+            z-index: 1;
+        }
+        .hadith-block .hadith-source {
+            display: block;
+            margin-top: 10px;
+            font-size: 0.85rem;
+            color: #999;
+            font-style: italic;
+        }
+        .hadith-block .hadith-source-ar {
+            font-style: normal;
+            font-family: 'Noto Naskh Arabic', 'Amiri', serif;
+        }
+
+        /* --- Note / Alert Box --- */
+        .note-box {
+            background: #eef7fa;
+            border-left: 4px solid #1a535c;
+            border-radius: 0 10px 10px 0;
+            padding: 16px 20px;
+            margin: 16px 0;
+            font-size: 0.95rem;
+        }
+        .note-box {
+            display: block !important;
+        }
+        .note-box .note-title {
+            font-weight: 700;
+            color: #1a535c;
+            margin-bottom: 6px;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        .alert-box {
+            display: block !important;
+            background: #fdf2e9;
+            border-left: 4px solid #e67e22;
+            border-radius: 0 10px 10px 0;
+            padding: 16px 20px;
+            margin: 16px 0;
+            font-size: 0.95rem;
+        }
+        .alert-box .alert-title {
+            font-weight: 700;
+            color: #e67e22;
+            margin-bottom: 6px;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        /* --- Back to Top --- */
+        .back-to-top {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 48px;
+            height: 48px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #1a535c, #0d3b42);
+            color: white;
+            border: none;
+            cursor: pointer;
+            font-size: 1.3rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 16px rgba(26, 83, 92, 0.35);
+            opacity: 0;
+            visibility: hidden;
+            transform: translateY(20px);
+            transition: all 0.35s ease;
+            z-index: 100;
+        }
+        .back-to-top.visible {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+        }
+        .back-to-top:hover {
+            background: linear-gradient(135deg, #c9a84c, #b8943f);
+            box-shadow: 0 6px 20px rgba(201, 168, 76, 0.4);
+            transform: translateY(-3px);
+        }
+
+        /* --- Footer --- */
+        .page-footer {
+            background: #1a535c;
+            color: rgba(255,255,255,0.8);
+            text-align: center;
+            padding: 40px 20px;
+        }
+        .page-footer .footer-brand {
+            font-family: 'Amiri', serif;
+            font-size: 1.5rem;
+            color: #c9a84c;
+            margin-bottom: 10px;
+        }
+        .page-footer p {
+            font-size: 0.9rem;
+            margin-bottom: 5px;
+        }
+        .page-footer .sources {
+            margin-top: 20px;
+            font-size: 0.8rem;
+            opacity: 0.6;
+        }
+
+        /* --- Language hiding --- */
+        body.lang-en .content-ar { display: none !important; }
+        body.lang-ar .content-en { display: none !important; }
+        body.lang-en .content-en { display: block !important; }
+        body.lang-ar .content-ar { display: block !important; }
+        body.lang-en span.content-en { display: inline !important; }
+        body.lang-ar span.content-ar { display: inline !important; }
+        /* --- RTL / Arabic mode --- */
+        body.lang-ar { direction: rtl; text-align: right; }
+        body.lang-ar .lang-switch { margin-left: 0; margin-right: 16px; }
+
+        /* Hero */
+        body.lang-ar .page-hero { text-align: center; }
+        body.lang-ar .page-hero .content-ar { text-align: center; }
+
+        /* Breadcrumb */
+        body.lang-ar .breadcrumb-inner { direction: rtl; }
+
+        /* Author card */
+        body.lang-ar .author-card-inner { text-align: center; }
+
+        /* Accordion header */
+        body.lang-ar .accordion-header { text-align: right; flex-direction: row-reverse; }
+        body.lang-ar .section-number { margin-right: 0; margin-left: 14px; }
+        body.lang-ar .accordion-chevron { margin-left: 0; margin-right: 14px; }
+        body.lang-ar .accordion-header .header-text .title-ar { text-align: right; }
+
+        /* Accordion body */
+        body.lang-ar .accordion-body-inner { direction: rtl; text-align: right; }
+
+        /* Note, alert, hadith boxes in Arabic */
+        body.lang-ar .note-box,
+        body.lang-ar .alert-box { font-family: 'Noto Naskh Arabic', 'Amiri', serif; font-size: 1.2rem; font-weight: 400; }
+        body.lang-ar .note-box .note-title,
+        body.lang-ar .alert-box .alert-title { text-transform: none; letter-spacing: 0; font-family: 'Noto Naskh Arabic', 'Amiri', serif; font-size: 1.1rem; font-weight: 700; }
+        body.lang-ar .note-box { border-left: none; border-right: 4px solid #1a535c; border-radius: 10px 0 0 10px; }
+        body.lang-ar .alert-box { border-left: none; border-right: 4px solid #e67e22; border-radius: 10px 0 0 10px; }
+        body.lang-ar .hadith-block { border-left: none; border-right: 4px solid #c9a84c; border-radius: 12px 0 0 12px; font-family: 'Noto Naskh Arabic', 'Amiri', serif; }
+        body.lang-ar .hadith-block::before { left: auto; right: 12px; content: '\201D'; }
+
+        /* Expand controls */
+        body.lang-ar .expand-controls { text-align: center; }
+
+        /* Footer */
+        body.lang-ar .page-footer { text-align: center; direction: rtl; }
+        /* Hide ALL lang labels when one language is active (they're redundant) */
+        body.lang-en .lang-label-ar,
+        body.lang-en .lang-label-en,
+        body.lang-ar .lang-label-ar,
+        body.lang-ar .lang-label-en { display: none !important; }
+        body.lang-en .title-ar { display: none !important; }
+        body.lang-ar .title-en { display: none !important; }
+
+        /* Arabic ordered lists */
+        .content-ar ol {
+            padding-left: 0;
+            padding-right: 22px;
+            list-style-position: inside;
+        }
+        .content-ar ol li {
+            margin-bottom: 12px;
+        }
+
+        /* --- Responsive --- */
+        @media (max-width: 768px) {
+            .page-hero { padding: 80px 16px 50px; }
+            .hero-content h1 { font-size: 2rem; }
+            .hero-content .arabic-title { font-size: 1.8rem; }
+            .accordion-header { padding: 16px 18px; }
+            .accordion-header .header-text .title-en { font-size: 1rem; }
+            .accordion-header .header-text .title-ar { font-size: 1rem; }
+            .accordion-body-inner { padding: 0 18px 22px; }
+            .section-number { width: 28px; height: 28px; font-size: 0.75rem; margin-right: 10px; }
+            .author-card-inner { padding: 24px 20px; }
+            .author-card .series-title-en { font-size: 1.2rem; }
+            .author-card .series-title-ar { font-size: 1.4rem; }
+            .hadith-block { padding: 16px 18px; }
+            .back-to-top { bottom: 20px; right: 20px; width: 42px; height: 42px; }
+        }
+
+        @media (max-width: 480px) {
+            .hero-content h1 { font-size: 1.6rem; }
+            .hero-content .arabic-title { font-size: 1.5rem; }
+            .breadcrumb-inner { font-size: 0.8rem; }
+            .accordion-header .header-text .title-en { font-size: 0.95rem; }
+        }
+
+        /* --- Expand All / Collapse All --- */
+        .expand-controls {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        .expand-controls button {
+            background: none;
+            border: 1px solid #ddd;
+            padding: 8px 18px;
+            border-radius: 8px;
+            font-family: 'Inter', sans-serif;
+            font-size: 0.85rem;
+            cursor: pointer;
+            color: #666;
+            margin: 0 4px;
+            transition: all 0.2s;
+        }
+        .expand-controls button:hover {
+            border-color: #c9a84c;
+            color: #c9a84c;
+        }
+
+        /* --- Smooth appearance animation --- */
+        .accordion-item {
+            opacity: 0;
+            transform: translateY(16px);
+            animation: fadeInUp 0.5s ease forwards;
+        }
+        @keyframes fadeInUp {
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .accordion-item:nth-child(1)  { animation-delay: 0.05s; }
+        .accordion-item:nth-child(2)  { animation-delay: 0.1s; }
+        .accordion-item:nth-child(3)  { animation-delay: 0.15s; }
+        .accordion-item:nth-child(4)  { animation-delay: 0.2s; }
+        .accordion-item:nth-child(5)  { animation-delay: 0.25s; }
+        .accordion-item:nth-child(6)  { animation-delay: 0.3s; }
+        .accordion-item:nth-child(7)  { animation-delay: 0.35s; }
+        .accordion-item:nth-child(8)  { animation-delay: 0.4s; }
+        .accordion-item:nth-child(9)  { animation-delay: 0.45s; }
+        .accordion-item:nth-child(10) { animation-delay: 0.5s; }
+        .accordion-item:nth-child(11) { animation-delay: 0.55s; }
+        .accordion-item:nth-child(12) { animation-delay: 0.6s; }
+        .accordion-item:nth-child(13) { animation-delay: 0.65s; }
+    </style>
+</head>
+<body class="lang-en">
+    <!-- ============== NAVIGATION ============== -->
+    <nav class="navbar">
+        <div class="navbar__inner">
+            <a href="../index.html" class="navbar__logo">
+                <span class="navbar__logo-icon">ف</span>
+                <span class="navbar__logo-text">Fiqh <span>Topics</span></span>
+            </a>
+            <button id="menu-toggle" class="navbar__toggle" aria-label="Toggle menu">
+                <span class="navbar__toggle-bar"></span>
+                <span class="navbar__toggle-bar"></span>
+                <span class="navbar__toggle-bar"></span>
+            </button>
+            <ul id="nav-links" class="navbar__menu">
+                <li><a href="../index.html" class="navbar__link"><span class="content-en">Home</span><span class="content-ar">الرئيسية</span></a></li>
+                <li><a href="tahreej.html" class="navbar__link active"><span class="content-en">Tahreej</span><span class="content-ar">التحريج</span></a></li>
+                <li><a href="traveller-prayer.html" class="navbar__link"><span class="content-en">Traveller Prayer</span><span class="content-ar">صلاة المسافر</span></a></li>
+                <li><a href="istikhara.html" class="navbar__link"><span class="content-en">Istikhara</span><span class="content-ar">الاستخارة</span></a></li>
+                <li><a href="fasting.html" class="navbar__link"><span class="content-en">Fasting</span><span class="content-ar">الصيام</span></a></li>
+                <li><a href="prayer-pillars.html" class="navbar__link"><span class="content-en">Prayer</span><span class="content-ar">الصلاة</span></a></li>
+            </ul>
+            <div class="lang-switch" id="lang-switch">
+                <button class="active" data-lang="en">English</button>
+                <button data-lang="ar">&#1575;&#1604;&#1593;&#1585;&#1576;&#1610;&#1577;</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ============== HERO SECTION ============== -->
+    <section class="page-hero">
+        <div class="hero-content">
+            <div class="bismillah">&#1576;&#1616;&#1587;&#1618;&#1605;&#1616; &#1575;&#1604;&#1604;&#1617;&#1614;&#1607;&#1616; &#1575;&#1604;&#1585;&#1617;&#1614;&#1581;&#1618;&#1605;&#1614;&#1648;&#1606;&#1616; &#1575;&#1604;&#1585;&#1617;&#1614;&#1581;&#1616;&#1610;&#1605;&#1616;</div>
+            <div class="content-en">
+                <h1>Fiqh of Tahreej</h1>
+                <p class="hero-subtitle">Islamic rulings on dealing with creatures that appear in homes - snakes, insects, and the Prophetic guidance on warning Jinn (Tahreej) before taking action.</p>
+                <div class="hero-badge">13 Sections &middot; Bilingual AR / EN</div>
+            </div>
+            <div class="content-ar">
+                <h1 style="color:#c9a84c; font-size:2.6rem;">سلسلة فقه التحريج</h1>
+                <p class="hero-subtitle" style="color:white;">الأحكام الشرعية في التعامل مع الحشرات والحيات والدواب التي تظهر في البيوت - والهدي النبوي في التحريج على الجن قبل اتخاذ أي إجراء.</p>
+                <div class="hero-badge">13 فصلاً · ثنائي اللغة</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============== BREADCRUMB ============== -->
+    <div class="breadcrumb">
+        <div class="breadcrumb-inner content-en">
+            <a href="../index.html">Home</a>
+            <span class="separator">/</span>
+            <a href="../index.html">Fiqh Topics</a>
+            <span class="separator">/</span>
+            <span class="current">Fiqh of Tahreej</span>
+        </div>
+        <div class="breadcrumb-inner content-ar" style="direction:rtl;">
+            <a href="../index.html">الرئيسية</a>
+            <span class="separator">/</span>
+            <a href="../index.html">مواضيع فقهية</a>
+            <span class="separator">/</span>
+            <span class="current">فقه التحريج</span>
+        </div>
+    </div>
+
+    <!-- ============== AUTHOR / SERIES CARD ============== -->
+    <div class="author-card">
+        <div class="author-card-inner">
+            <div class="content-en">
+                <div class="series-title-en">Fiqh of Tahreej Series</div>
+            </div>
+            <div class="content-ar">
+                <div class="series-title-ar">&#1587;&#1604;&#1587;&#1604;&#1577; &#1601;&#1602;&#1607; &#1575;&#1604;&#1578;&#1581;&#1585;&#1610;&#1580;</div>
+            </div>
+            <div class="divider"></div>
+            <div class="content-en">
+                <p class="author-line">Revised and Supervised by the Imam of As-Suleiman Mosque in Jeddah,<br><strong>Shaykh Khalid Ibn Ibrahim Al-Hibshi</strong>, May Allah protect him</p>
+                <p class="author-line">Compiled and organized by <strong>Shehab Aldeen Al Sunni</strong>, May Allah forgive him and his parents</p>
+            </div>
+            <div class="content-ar">
+                <p class="author-line-ar">&#1585;&#1575;&#1580;&#1593;&#1607;&#1575; &#1608;&#1571;&#1588;&#1585;&#1601; &#1593;&#1604;&#1610;&#1607;&#1575; &#1601;&#1590;&#1610;&#1604;&#1577; &#1575;&#1604;&#1608;&#1575;&#1604;&#1583; &#1575;&#1604;&#1588;&#1610;&#1582; <strong>&#1582;&#1575;&#1604;&#1583; &#1575;&#1576;&#1606; &#1575;&#1576;&#1585;&#1575;&#1607;&#1610;&#1605; &#1575;&#1604;&#1581;&#1576;&#1588;&#1610;</strong> &#1581;&#1601;&#1592;&#1607; &#1575;&#1604;&#1604;&#1607;</p>
+                <p class="author-line-ar">&#1573;&#1605;&#1575;&#1605; &#1608;&#1582;&#1591;&#1610;&#1576; &#1580;&#1575;&#1605;&#1593; &#1575;&#1604;&#1587;&#1604;&#1610;&#1605;&#1575;&#1606; &#1576;&#1580;&#1583;&#1577;</p>
+                <p class="author-line-ar">&#1580;&#1605;&#1593; &#1608;&#1578;&#1606;&#1587;&#1610;&#1602; <strong>&#1588;&#1607;&#1575;&#1576; &#1575;&#1604;&#1583;&#1610;&#1606; &#1575;&#1604;&#1587;&#1606;&#1610;</strong> &#1594;&#1601;&#1585; &#1575;&#1604;&#1604;&#1607; &#1604;&#1607; &#1608;&#1604;&#1608;&#1575;&#1604;&#1583;&#1610;&#1607;</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============== ACCORDION CONTENT ============== -->
+    <div class="accordion-container">
+
+        <!-- Expand / Collapse Controls -->
+        <div class="expand-controls">
+            <button onclick="expandAll()"><span class="content-en">Expand All</span><span class="content-ar">فتح الكل</span></button>
+            <button onclick="collapseAll()"><span class="content-en">Collapse All</span><span class="content-ar">إغلاق الكل</span></button>
+        </div>
+
+        <!-- ==========================================
+             SECTION 2: The Hadith about Awamir
+             ========================================== -->
+        <div class="accordion-item" id="section-2">
+            <button class="accordion-header" aria-expanded="false">
+                <span class="section-number">1</span>
+                <div class="header-text">
+                    <span class="title-en">The Hadith about Awamir (Resident Jinn)</span>
+                    <span class="title-ar">&#1581;&#1583;&#1610;&#1579; &#1575;&#1604;&#1593;&#1608;&#1575;&#1605;&#1585;</span>
+                </div>
+                <span class="accordion-chevron">&#9660;</span>
+            </button>
+            <div class="accordion-body">
+                <div class="accordion-body-inner">
+                    <div class="body-divider"></div>
+
+                    <span class="lang-label lang-label-en">English</span>
+                    <div class="content-en">
+                        <div class="hadith-block">
+                            <p>The Messenger of Allah &#65018; said: <strong>&ldquo;These houses have resident Jinn (Awamir), so when you see them provide them with three warnings (Tahreej).&rdquo;</strong></p>
+                            <span class="hadith-source">Reported by Muslim</span>
+                        </div>
+                        <ul>
+                            <li><strong>Awamir</strong> is what lives in the house from Jinn in the form of snakes and so on. The order by our Prophet &#65018; implies providing a warning to the Jinn.</li>
+                            <li><strong>Hiarrijiu 'alaiha thalathan:</strong> This means one should provide three warnings to allow some time for the Jinn to leave the house before being driven away or killed.</li>
+                        </ul>
+                    </div>
+
+                    <span class="lang-label lang-label-ar">&#1593;&#1585;&#1576;&#1610;</span>
+                    <div class="content-ar">
+                        <div class="hadith-block">
+                            <p>&#1602;&#1575;&#1604; &#1585;&#1587;&#1608;&#1604; &#1575;&#1604;&#1604;&#1607; &#65018;: <strong>&#171;&#1573;&#1606;&#1617;&#1614; &#1604;&#1616;&#1607;&#1614;&#1584;&#1616;&#1607;&#1616; &#1575;&#1604;&#1576;&#1615;&#1610;&#1615;&#1608;&#1578;&#1616; &#1593;&#1614;&#1608;&#1575;&#1605;&#1616;&#1585;&#1614;&#1548; &#1601;&#1614;&#1573;&#1616;&#1584;&#1614;&#1575; &#1585;&#1614;&#1571;&#1614;&#1610;&#1618;&#1578;&#1615;&#1605;&#1618; &#1605;&#1616;&#1606;&#1618;&#1607;&#1614;&#1575; &#1588;&#1614;&#1610;&#1618;&#1574;&#1611;&#1575; &#1601;&#1614;&#1581;&#1614;&#1585;&#1617;&#1616;&#1580;&#1615;&#1608;&#1575; &#1593;&#1614;&#1604;&#1614;&#1610;&#1618;&#1607;&#1614;&#1575; &#1579;&#1614;&#1604;&#1614;&#1575;&#1579;&#1611;&#1575;&#187;</strong></p>
+                            <span class="hadith-source hadith-source-ar">&#1585;&#1608;&#1575;&#1607; &#1605;&#1587;&#1604;&#1605;</span>
+                        </div>
+                        <ul>
+                            <li><strong>(&#1593;&#1614;&#1608;&#1575;&#1605;&#1616;&#1585;&#1614;)</strong> &#1608;&#1607;&#1610; &#1605;&#1575; &#1610;&#1614;&#1593;&#1605;&#1615;&#1585;&#1615; &#1575;&#1604;&#1576;&#1615;&#1610;&#1608;&#1578;&#1614; &#1605;&#1616;&#1606; &#1575;&#1604;&#1580;&#1616;&#1606;&#1617;&#1616;&#1548; &#1601;&#1610;&#1614;&#1578;&#1605;&#1579;&#1617;&#1614;&#1604; &#1601;&#1610; &#1589;&#1615;&#1608;&#1614;&#1585;&#1616; &#1575;&#1604;&#1581;&#1614;&#1610;&#1617;&#1614;&#1575;&#1578;&#1616; &#1608;&#1601;&#1610; &#1594;&#1610;&#1585;&#1616;&#1607;&#1575;.</li>
+                            <li><strong>(&#1601;&#1614;&#1581;&#1614;&#1585;&#1617;&#1616;&#1580;&#1615;&#1608;&#1575; &#1593;&#1614;&#1604;&#1614;&#1610;&#1618;&#1607;&#1614;&#1575;)</strong> &#1571;&#1610; &#1610;&#1615;&#1593;&#1618;&#1604;&#1616;&#1605;&#1615;&#1607; &#1608;&#1610;&#1606;&#1584;&#1585;&#1607; &#1608;&#1610;&#1614;&#1578;&#1585;&#1603; &#1604;&#1607; &#1605;&#1615;&#1583;&#1617;&#1577; &#1581;&#1578;&#1609; &#1610;&#1582;&#1585;&#1580; &#1605;&#1606; &#1575;&#1604;&#1576;&#1610;&#1578; &#1602;&#1576;&#1604; &#1602;&#1578;&#1604;&#1607;.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ==========================================
+             SECTION 3: Meaning of Tahreej
+             ========================================== -->
+        <div class="accordion-item" id="section-3">
+            <button class="accordion-header" aria-expanded="false">
+                <span class="section-number">2</span>
+                <div class="header-text">
+                    <span class="title-en">Meaning of Tahreej</span>
+                    <span class="title-ar">&#1605;&#1575; &#1575;&#1604;&#1605;&#1602;&#1589;&#1608;&#1583; &#1576;&#1575;&#1604;&#1578;&#1581;&#1585;&#1610;&#1580;&#1567;</span>
+                </div>
+                <span class="accordion-chevron">&#9660;</span>
+            </button>
+            <div class="accordion-body">
+                <div class="accordion-body-inner">
+                    <div class="body-divider"></div>
+
+                    <span class="lang-label lang-label-en">English</span>
+                    <div class="content-en">
+                        <p><strong>Tahreej</strong> means a warning to the Jinn who appears or takes a shape to become visible to humans. This warning gives the Jinn a limit of three (days or times) without inflicting any harm on them during this period to leave or become invisible to humans.</p>
+                        <div class="note-box">
+                            <div class="note-title">Key Point</div>
+                            <p>The purpose of Tahreej is to give a fair warning before any action is taken, following the Prophetic guidance of mercy and justice even towards the unseen creation.</p>
+                        </div>
+                    </div>
+
+                    <span class="lang-label lang-label-ar">&#1593;&#1585;&#1576;&#1610;</span>
+                    <div class="content-ar">
+                        <p><strong>&#1605;&#1575; &#1575;&#1604;&#1605;&#1602;&#1589;&#1608;&#1583; &#1576;&#1575;&#1604;&#1578;&#1581;&#1585;&#1610;&#1580;&#1567;</strong></p>
+                        <p>&#1610;&#1602;&#1575;&#1604; &#1581;&#1614;&#1585;&#1617;&#1614;&#1580;&#1614; &#1593;&#1604;&#1610;&#1607;: &#1571;&#1610; &#1590;&#1614;&#1610;&#1617;&#1614;&#1602; &#1593;&#1604;&#1610;&#1607;. &#1608;&#1575;&#1604;&#1605;&#1585;&#1575;&#1583; &#1576;&#1607;: &#1607;&#1608; &#1573;&#1606;&#1584;&#1575;&#1585; &#1608;&#1578;&#1581;&#1584;&#1610;&#1585; &#1605;&#1606; &#1610;&#1592;&#1607;&#1585; &#1608;&#1610;&#1578;&#1588;&#1603;&#1604; &#1605;&#1606; &#1575;&#1604;&#1580;&#1606; &#1571;&#1605;&#1575;&#1605; &#1575;&#1604;&#1573;&#1606;&#1587;&#1616; &#1576;&#1571;&#1606; &#1604;&#1575; &#1610;&#1578;&#1593;&#1585;&#1590; &#1604;&#1607; &#1576;&#1571;&#1610; &#1571;&#1584;&#1610;&#1577;&#1613; &#1602;&#1576;&#1604; &#1579;&#1604;&#1575;&#1579;&#1548; &#1608;&#1571;&#1606;&#1607;&#1605; &#1601;&#1610; &#1581;&#1616;&#1604; &#1608;&#1571;&#1605;&#1575;&#1606; &#1604;&#1604;&#1582;&#1585;&#1608;&#1580; &#1571;&#1608; &#1575;&#1604;&#1573;&#1582;&#1578;&#1601;&#1575;&#1569; &#1593;&#1606; &#1571;&#1593;&#1610;&#1606; &#1575;&#1604;&#1573;&#1606;&#1587; &#1576;&#1583;&#1608;&#1606; &#1571;&#1606; &#1610;&#1572;&#1584;&#1608;&#1606;&#1575; &#1571;&#1608; &#1606;&#1572;&#1584;&#1610;&#1607;&#1605;.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ==========================================
+             SECTION 4: Is Tahreej Only for Snakes?
+             ========================================== -->
+        <div class="accordion-item" id="section-4">
+            <button class="accordion-header" aria-expanded="false">
+                <span class="section-number">3</span>
+                <div class="header-text">
+                    <span class="title-en">Is Tahreej Only for Snakes?</span>
+                    <span class="title-ar">&#1607;&#1604; &#1575;&#1604;&#1578;&#1581;&#1585;&#1610;&#1580; &#1610;&#1603;&#1608;&#1606; &#1604;&#1604;&#1581;&#1610;&#1575;&#1578; &#1601;&#1602;&#1591;&#1567;</span>
+                </div>
+                <span class="accordion-chevron">&#9660;</span>
+            </button>
+            <div class="accordion-body">
+                <div class="accordion-body-inner">
+                    <div class="body-divider"></div>
+
+                    <span class="lang-label lang-label-en">English</span>
+                    <div class="content-en">
+                        <p>Tahreej was mentioned specifically regarding snakes in the hadith. However, there is no evidence that prohibits applying Tahreej to other harmful creatures. In fact, <strong>Imam Ahmad (may Allah have mercy on him)</strong> applied Tahreej on ants.</p>
+                        <div class="note-box">
+                            <div class="note-title">Ruling</div>
+                            <p>Based on this, there is no harm in making Tahreej on anything that causes harm, such as scorpions, dogs, rats, and others - especially if their appearance is unusual or unnatural.</p>
+                        </div>
+                    </div>
+
+                    <span class="lang-label lang-label-ar">&#1593;&#1585;&#1576;&#1610;</span>
+                    <div class="content-ar">
+                        <p><strong>&#1607;&#1604; &#1575;&#1604;&#1578;&#1581;&#1585;&#1610;&#1580; &#1610;&#1603;&#1608;&#1606; &#1604;&#1604;&#1581;&#1610;&#1575;&#1578; &#1601;&#1602;&#1591;&#1567;</strong></p>
+                        <p>&#1575;&#1604;&#1578;&#1581;&#1585;&#1610;&#1580; &#1608;&#1585;&#1583; &#1601;&#1610; &#1575;&#1604;&#1581;&#1610;&#1575;&#1578;&#1548; &#1608;&#1604;&#1610;&#1587; &#1607;&#1606;&#1575;&#1603; &#1583;&#1604;&#1610;&#1604; &#1610;&#1605;&#1606;&#1593; &#1605;&#1606; &#1575;&#1604;&#1578;&#1581;&#1585;&#1610;&#1580; &#1593;&#1604;&#1609; &#1605;&#1575; &#1610;&#1602;&#1593; &#1605;&#1606;&#1607; &#1571;&#1584;&#1609;&#1548; &#1601;&#1602;&#1583; &#1608;&#1585;&#1583; &#1578;&#1581;&#1585;&#1610;&#1580; &#1575;&#1604;&#1573;&#1605;&#1575;&#1605; &#1571;&#1581;&#1605;&#1583; &#1585;&#1581;&#1605;&#1607; &#1575;&#1604;&#1604;&#1607; &#1593;&#1604;&#1609; &#1575;&#1604;&#1606;&#1605;&#1604;. &#1608;&#1593;&#1604;&#1610;&#1607; &#1601;&#1604;&#1575;&#1576;&#1571;&#1587; &#1605;&#1606; &#1575;&#1604;&#1578;&#1581;&#1585;&#1610;&#1580; &#1593;&#1604;&#1609; &#1603;&#1604; &#1605;&#1575; &#1603;&#1575;&#1606; &#1605;&#1572;&#1584;&#1610;&#1575;&#1611;&#1548; &#1603;&#1575;&#1604;&#1593;&#1602;&#1575;&#1585;&#1576; &#1608;&#1575;&#1604;&#1603;&#1604;&#1575;&#1576; &#1608;&#1575;&#1604;&#1580;&#1585;&#1584;&#1575;&#1606; &#1608;&#1594;&#1610;&#1585;&#1607;&#1575;&#1548; &#1582;&#1575;&#1589;&#1577; &#1573;&#1584;&#1575; &#1603;&#1575;&#1606; &#1592;&#1607;&#1608;&#1585;&#1607;&#1575; &#1594;&#1610;&#1585; &#1591;&#1576;&#1610;&#1593;&#1610;.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ==========================================
+             SECTION 5: Is Tahreej Limited to House-Snakes?
+             ========================================== -->
+        <div class="accordion-item" id="section-5">
+            <button class="accordion-header" aria-expanded="false">
+                <span class="section-number">4</span>
+                <div class="header-text">
+                    <span class="title-en">Is Tahreej Limited to House-Snakes Only?</span>
+                    <span class="title-ar">&#1607;&#1604; &#1607;&#1606;&#1575;&#1603; &#1575;&#1587;&#1578;&#1579;&#1606;&#1575;&#1569; &#1605;&#1606; &#1575;&#1604;&#1578;&#1581;&#1585;&#1610;&#1580; &#1593;&#1604;&#1609; &#1581;&#1610;&#1575;&#1578; &#1575;&#1604;&#1576;&#1610;&#1608;&#1578;&#1567;</span>
+                </div>
+                <span class="accordion-chevron">&#9660;</span>
+            </button>
+            <div class="accordion-body">
+                <div class="accordion-body-inner">
+                    <div class="body-divider"></div>
+
+                    <span class="lang-label lang-label-en">English</span>
+                    <div class="content-en">
+                        <p>The valid scholar's opinion states that the Messenger of Allah &#65018; initially ordered us to kill all types of house snakes in general, but later on he prohibited the killing of snakes living in the houses, <strong>except the Dhu-at-Tufyatain and Al-Abtar</strong>.</p>
+                        <div class="hadith-block">
+                            <p>The Messenger of Allah &#65018; said: <strong>&ldquo;Kill Dhu-at-Tufyatain (a snake with two white lines on its back) and Al-Abtar (a snake with a short or mutilated tail) for they destroy the sight of one's eyes and bring about abortion.&rdquo;</strong></p>
+                        </div>
+                        <div class="alert-box">
+                            <div class="alert-title">Exception</div>
+                            <p>However, if the Jinn takes the shapes of those snakes and becomes visible in a way that shows certainly it is a Jinn, in this case, we must apply Tahreej against them.</p>
+                        </div>
+                    </div>
+
+                    <span class="lang-label lang-label-ar">&#1593;&#1585;&#1576;&#1610;</span>
+                    <div class="content-ar">
+                        <p><strong>&#1607;&#1604; &#1607;&#1606;&#1575;&#1603; &#1575;&#1587;&#1578;&#1579;&#1606;&#1575;&#1569; &#1605;&#1606; &#1575;&#1604;&#1578;&#1581;&#1585;&#1610;&#1580; &#1593;&#1604;&#1609; &#1581;&#1610;&#1575;&#1578; &#1575;&#1604;&#1576;&#1610;&#1608;&#1578;&#1567;</strong></p>
+                        <p>&#1575;&#1604;&#1589;&#1581;&#1610;&#1581; &#1605;&#1606; &#1571;&#1602;&#1608;&#1575;&#1604; &#1571;&#1607;&#1604; &#1575;&#1604;&#1593;&#1604;&#1605;&#1548; &#1571;&#1606;&#1607; &#65018; &#1571;&#1605;&#1585; &#1571;&#1608;&#1604;&#1575;&#1611; &#1576;&#1602;&#1578;&#1604; &#1575;&#1604;&#1581;&#1610;&#1575;&#1578; &#1605;&#1591;&#1604;&#1602;&#1575;&#1611;&#1548; &#1579;&#1605; &#1576;&#1593;&#1583; &#1584;&#1604;&#1603; &#1606;&#1607;&#1609; &#1593;&#1606; &#1602;&#1578;&#1604; &#1581;&#1610;&#1575;&#1578; &#1575;&#1604;&#1576;&#1610;&#1608;&#1578; &#1576;&#1575;&#1587;&#1578;&#1579;&#1606;&#1575;&#1569; <strong>&#1584;&#1610; &#1575;&#1604;&#1591;&#1601;&#1610;&#1578;&#1610;&#1606; &#1608;&#1575;&#1604;&#1571;&#1576;&#1578;&#1585;</strong>.</p>
+                        <p>&#1608;&#1584;&#1608; &#1575;&#1604;&#1591;&#1601;&#1610;&#1578;&#1610;&#1606;: &#1575;&#1604;&#1581;&#1610;&#1577; &#1575;&#1604;&#1578;&#1610; &#1601;&#1610; &#1592;&#1607;&#1585;&#1607;&#1575; &#1582;&#1591;&#1575;&#1606;. &#1608;&#1575;&#1604;&#1571;&#1576;&#1578;&#1585;: &#1602;&#1589;&#1610;&#1585; &#1575;&#1604;&#1584;&#1606;&#1576;&#1548; &#1608;&#1604;&#1603;&#1606; &#1604;&#1608; &#1578;&#1588;&#1603;&#1604; &#1575;&#1604;&#1580;&#1575;&#1606; &#1593;&#1604;&#1609; &#1589;&#1608;&#1585;&#1578;&#1607;&#1605;&#1575; &#1608;&#1592;&#1607;&#1585; &#1576;&#1605;&#1575; &#1610;&#1578;&#1581;&#1602;&#1602; &#1571;&#1606;&#1607; &#1580;&#1575;&#1606; &#1581;&#1615;&#1585;&#1617;&#1616;&#1580; &#1593;&#1604;&#1610;&#1607;.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ==========================================
+             SECTION 6: Wording and Duration of Tahreej
+             ========================================== -->
+        <div class="accordion-item" id="section-6">
+            <button class="accordion-header" aria-expanded="false">
+                <span class="section-number">5</span>
+                <div class="header-text">
+                    <span class="title-en">The Wording and Duration of Tahreej</span>
+                    <span class="title-ar">&#1605;&#1575;&#1607;&#1610; &#1575;&#1604;&#1589;&#1610;&#1594;&#1577; &#1575;&#1604;&#1579;&#1575;&#1576;&#1578;&#1577; &#1601;&#1610; &#1575;&#1604;&#1578;&#1581;&#1585;&#1610;&#1580;&#1567;</span>
+                </div>
+                <span class="accordion-chevron">&#9660;</span>
+            </button>
+            <div class="accordion-body">
+                <div class="accordion-body-inner">
+                    <div class="body-divider"></div>
+
+                    <span class="lang-label lang-label-en">English</span>
+                    <div class="content-en">
+                        <p>There is no specific fixed wording for Tahreej established in the Sunnah. Rather, any wording that achieves the purpose of Tahreej is considered valid.</p>
+                        <div class="note-box">
+                            <div class="note-title">Example Wordings</div>
+                            <p><strong>Imam Malik's wording:</strong> &ldquo;I adjure you by Allah and the Last Day that you do not appear to us and do not harm us.&rdquo;</p>
+                            <p><strong>Another example:</strong> &ldquo;Leave in peace from here, otherwise I will kill you.&rdquo;</p>
+                        </div>
+                        <p>Scholars differed about the Prophet's statement &ldquo;provide them three warnings&rdquo;: some said it means three days (as mentioned in other ahadith), while others said it means three times in one sitting - and this is the correct opinion, in sha Allah.</p>
+                    </div>
+
+                    <span class="lang-label lang-label-ar">&#1593;&#1585;&#1576;&#1610;</span>
+                    <div class="content-ar">
+                        <p><strong>&#1605;&#1575;&#1607;&#1610; &#1575;&#1604;&#1589;&#1610;&#1594;&#1577; &#1575;&#1604;&#1579;&#1575;&#1576;&#1578;&#1577; &#1601;&#1610; &#1575;&#1604;&#1578;&#1581;&#1585;&#1610;&#1580;&#1567; &#1608;&#1603;&#1605; &#1607;&#1610; &#1575;&#1604;&#1605;&#1583;&#1577;&#1567;</strong></p>
+                        <p>&#1604;&#1605; &#1610;&#1579;&#1576;&#1578; &#1601;&#1610; &#1575;&#1604;&#1587;&#1606;&#1577; &#1589;&#1610;&#1594;&#1577; &#1605;&#1581;&#1583;&#1583;&#1577; &#1604;&#1604;&#1578;&#1581;&#1585;&#1610;&#1580; &#1575;&#1604;&#1605;&#1571;&#1605;&#1608;&#1585; &#1576;&#1607;&#1548; &#1576;&#1604; &#1603;&#1604; &#1589;&#1610;&#1594;&#1577; &#1610;&#1581;&#1589;&#1604; &#1576;&#1607;&#1575; &#1605;&#1602;&#1589;&#1608;&#1583; &#1575;&#1604;&#1578;&#1581;&#1585;&#1610;&#1580; &#1601;&#1589;&#1581;&#1610;&#1581;&#1577;.</p>
+                        <div class="hadith-block">
+                            <p>&#1605;&#1579;&#1604; &#1602;&#1608;&#1604; &#1575;&#1604;&#1573;&#1605;&#1575;&#1605; &#1605;&#1575;&#1604;&#1603; &#1601;&#1610; &#1589;&#1610;&#1594;&#1577; &#1575;&#1604;&#1578;&#1581;&#1585;&#1610;&#1580;: <strong>&laquo;&#1571;&#1615;&#1581;&#1614;&#1585;&#1617;&#1616;&#1580; &#1593;&#1604;&#1610;&#1603; &#1576;&#1575;&#1604;&#1604;&#1607; &#1608;&#1575;&#1604;&#1610;&#1608;&#1605; &#1575;&#1604;&#1570;&#1582;&#1585; &#1571;&#1604;&#1575; &#1578;&#1614;&#1576;&#1583;&#1608; &#1604;&#1606;&#1575; &#1608;&#1604;&#1575; &#1578;&#1572;&#1584;&#1608;&#1606;&#1575;&raquo;</strong></p>
+                            <p>&#1608;&#1605;&#1579;&#1604; &#1602;&#1608;&#1604;: <strong>&laquo;&#1575;&#1582;&#1585;&#1580; &#1576;&#1587;&#1604;&#1575;&#1605; &#1605;&#1606; &#1607;&#1606;&#1575; &#1608;&#1573;&#1604;&#1575; &#1602;&#1578;&#1604;&#1578;&#1603;&raquo;</strong></p>
+                        </div>
+                        <p>&#1575;&#1582;&#1578;&#1604;&#1601; &#1575;&#1604;&#1593;&#1604;&#1605;&#1575;&#1569; &#1601;&#1610; &#1602;&#1608;&#1604; &#1575;&#1604;&#1606;&#1576;&#1610; &#65018; <strong>(&#1601;&#1614;&#1581;&#1614;&#1585;&#1617;&#1616;&#1580;&#1615;&#1608;&#1575; &#1593;&#1614;&#1604;&#1614;&#1610;&#1618;&#1607;&#1614;&#1575; &#1579;&#1614;&#1604;&#1614;&#1575;&#1579;&#1611;&#1575;)</strong> &#1601;&#1602;&#1610;&#1604; &#1579;&#1604;&#1575;&#1579;&#1577;&#1614; &#1571;&#1610;&#1575;&#1605; &#1603;&#1605;&#1575; &#1608;&#1585;&#1583; &#1584;&#1604;&#1603; &#1601;&#1610; &#1571;&#1581;&#1575;&#1583;&#1610;&#1579; &#1571;&#1582;&#1585;&#1609;&#1548; &#1608;&#1602;&#1610;&#1604; &#1579;&#1604;&#1575;&#1579; &#1605;&#1585;&#1575;&#1578; &#1601;&#1610; &#1581;&#1575;&#1604;&#1577; &#1608;&#1575;&#1581;&#1583;&#1577; &#1608;&#1607;&#1608; &#1575;&#1604;&#1589;&#1581;&#1610;&#1581; &#1573;&#1606; &#1588;&#1575;&#1569; &#1575;&#1604;&#1604;&#1607;.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ==========================================
+             SECTION 7: What to Do If You See a Snake
+             ========================================== -->
+        <div class="accordion-item" id="section-7">
+            <button class="accordion-header" aria-expanded="false">
+                <span class="section-number">6</span>
+                <div class="header-text">
+                    <span class="title-en">What to Do If You See a Snake</span>
+                    <span class="title-ar">&#1605;&#1575;&#1584;&#1575; &#1571;&#1601;&#1593;&#1604; &#1573;&#1584;&#1575; &#1592;&#1607;&#1585; &#1604;&#1610; &#1579;&#1593;&#1576;&#1575;&#1606; &#1601;&#1610; &#1575;&#1604;&#1576;&#1610;&#1578;&#1567;</span>
+                </div>
+                <span class="accordion-chevron">&#9660;</span>
+            </button>
+            <div class="accordion-body">
+                <div class="accordion-body-inner">
+                    <div class="body-divider"></div>
+
+                    <span class="lang-label lang-label-en">English</span>
+                    <div class="content-en">
+                        <p><strong>What should I do if I see a snake in the house?</strong> This has two cases:</p>
+                        <div class="alert-box">
+                            <div class="alert-title">First Case: If It Attacks</div>
+                            <p>If the snake attacks, it should be killed after mentioning Allah's name (Bism Allah). Noting that, the two kinds of snakes mentioned in the hadith - the two-striped (Dhu-at-Tufyatain) and the short-tailed (Al-Abtar) - should be killed straight away no matter whether they have attacked or not. If one is sure it is a Jinn, Tahreej should be applied.</p>
+                        </div>
+                        <div class="note-box">
+                            <div class="note-title">Second Case: If It Does Not Attack</div>
+                            <p>If it is visible and not attacking, Tahreej should be applied before killing it.</p>
+                        </div>
+                    </div>
+
+                    <span class="lang-label lang-label-ar">&#1593;&#1585;&#1576;&#1610;</span>
+                    <div class="content-ar">
+                        <p><strong>&#1605;&#1575;&#1584;&#1575; &#1571;&#1601;&#1593;&#1604; &#1573;&#1584;&#1575; &#1592;&#1607;&#1585; &#1604;&#1610; &#1579;&#1593;&#1576;&#1575;&#1606; &#1601;&#1610; &#1575;&#1604;&#1576;&#1610;&#1578;&#1567;</strong></p>
+                        <p>&#1607;&#1584;&#1575; &#1575;&#1604;&#1571;&#1605;&#1585; &#1601;&#1610;&#1607; &#1581;&#1575;&#1604;&#1578;&#1575;&#1606;:</p>
+                        <div class="alert-box">
+                            <div class="alert-title">&#1575;&#1604;&#1581;&#1575;&#1604;&#1577; &#1575;&#1604;&#1571;&#1608;&#1604;&#1609;: &#1573;&#1584;&#1575; &#1607;&#1575;&#1580;&#1605;</div>
+                            <p>&#1573;&#1584;&#1575; &#1607;&#1575;&#1580;&#1605; &#1601;&#1573;&#1606;&#1607; &#1610;&#1615;&#1602;&#1578;&#1604; &#1576;&#1593;&#1583; &#1575;&#1604;&#1578;&#1587;&#1605;&#1610;&#1577; &#1604;&#1571;&#1606;&#1607; &#1605;&#1615;&#1593;&#1578;&#1583;&#1610; &#1608;&#1610;&#1587;&#1578;&#1579;&#1606;&#1609; &#1605;&#1606; &#1584;&#1604;&#1603; &#1575;&#1604;&#1571;&#1576;&#1578;&#1585; &#1608;&#1584;&#1608; &#1575;&#1604;&#1591;&#1601;&#1610;&#1578;&#1610;&#1606; &#1601;&#1573;&#1606;&#1607; &#1610;&#1615;&#1602;&#1578;&#1604; &#1605;&#1576;&#1575;&#1588;&#1585;&#1577;&#1548; &#1605;&#1575;&#1604;&#1605; &#1610;&#1578;&#1581;&#1602;&#1602; &#1571;&#1606;&#1607; &#1580;&#1575;&#1606; &#1601;&#1573;&#1606;&#1607; &#1610;&#1615;&#1581;&#1614;&#1585;&#1617;&#1614;&#1580; &#1593;&#1604;&#1610;&#1607;.</p>
+                        </div>
+                        <div class="note-box">
+                            <div class="note-title">&#1575;&#1604;&#1581;&#1575;&#1604;&#1577; &#1575;&#1604;&#1579;&#1575;&#1606;&#1610;&#1577;: &#1573;&#1584;&#1575; &#1592;&#1607;&#1585; &#1608;&#1604;&#1605; &#1610;&#1607;&#1580;&#1605;</div>
+                            <p>&#1573;&#1584;&#1575; &#1592;&#1607;&#1585; &#1608;&#1604;&#1605; &#1610;&#1607;&#1580;&#1605; &#1601;&#1573;&#1606;&#1607; &#1610;&#1615;&#1581;&#1614;&#1585;&#1617;&#1614;&#1580; &#1593;&#1604;&#1610;&#1607; &#1579;&#1604;&#1575;&#1579;&#1575;&#1611; &#1602;&#1576;&#1604; &#1602;&#1578;&#1604;&#1607;.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ==========================================
+             SECTION 8: How to Deal with Insects at Home
+             ========================================== -->
+        <div class="accordion-item" id="section-8">
+            <button class="accordion-header" aria-expanded="false">
+                <span class="section-number">7</span>
+                <div class="header-text">
+                    <span class="title-en">How to Deal with Insects at Home</span>
+                    <span class="title-ar">&#1605;&#1575; &#1575;&#1604;&#1590;&#1575;&#1576;&#1591; &#1601;&#1610;&#1605;&#1575; &#1610;&#1592;&#1607;&#1585; &#1601;&#1610; &#1575;&#1604;&#1576;&#1610;&#1608;&#1578;&#1567;</span>
+                </div>
+                <span class="accordion-chevron">&#9660;</span>
+            </button>
+            <div class="accordion-body">
+                <div class="accordion-body-inner">
+                    <div class="body-divider"></div>
+
+                    <span class="lang-label lang-label-en">English</span>
+                    <div class="content-en">
+                        <p>Reptiles, insects, or animals might be seen at home, like cockroaches, centipedes, geckos, bats, wasps, scorpions, ants, cats, dogs, etc.</p>
+                        <div class="note-box">
+                            <div class="note-title">The Rule</div>
+                            <p>If their appearance is <strong>unusual or unexpected</strong>, or when reading the Ruqya at home, the right reaction is to start Tahreej first - even before sprinkling the Ruqya water, as Imam Ahmad did with ants.</p>
+                        </div>
+                    </div>
+
+                    <span class="lang-label lang-label-ar">&#1593;&#1585;&#1576;&#1610;</span>
+                    <div class="content-ar">
+                        <p><strong>&#1605;&#1575; &#1575;&#1604;&#1590;&#1575;&#1576;&#1591; &#1601;&#1610;&#1605;&#1575; &#1610;&#1592;&#1607;&#1585; &#1601;&#1610; &#1575;&#1604;&#1576;&#1610;&#1608;&#1578; &#1605;&#1606; &#1594;&#1610;&#1585; &#1575;&#1604;&#1581;&#1610;&#1575;&#1578;&#1567;</strong></p>
+                        <p>&#1602;&#1583; &#1610;&#1592;&#1607;&#1585; &#1601;&#1610; &#1575;&#1604;&#1576;&#1610;&#1608;&#1578; &#1608;&#1594;&#1610;&#1585;&#1607;&#1575; &#1581;&#1610;&#1608;&#1575;&#1606;&#1575;&#1578; &#1571;&#1608; &#1581;&#1588;&#1585;&#1575;&#1578; &#1605;&#1579;&#1604; &#1575;&#1604;&#1589;&#1585;&#1575;&#1589;&#1610;&#1585; &#1608;&#1571;&#1605; &#1571;&#1585;&#1576;&#1593; &#1608;&#1571;&#1585;&#1576;&#1593;&#1610;&#1606; &#1608;&#1575;&#1604;&#1576;&#1585;&#1589; (&#1575;&#1604;&#1608;&#1586;&#1594;) &#1608;&#1575;&#1604;&#1582;&#1601;&#1575;&#1601;&#1610;&#1588; (&#1575;&#1604;&#1608;&#1591;&#1608;&#1575;&#1591;) &#1608;&#1575;&#1604;&#1583;&#1576;&#1575;&#1576;&#1610;&#1585; &#1608;&#1575;&#1604;&#1593;&#1602;&#1575;&#1585;&#1576; &#1608;&#1575;&#1604;&#1606;&#1605;&#1604; &#1608;&#1594;&#1610;&#1585;&#1607;&#1575;.</p>
+                        <div class="note-box">
+                            <div class="note-title">&#1575;&#1604;&#1602;&#1575;&#1593;&#1583;&#1577;</div>
+                            <p>&#1575;&#1604;&#1602;&#1575;&#1593;&#1583;&#1577; &#1601;&#1610; &#1607;&#1584;&#1575; &#1571;&#1606; &#1610;&#1603;&#1608;&#1606; &#1607;&#1584;&#1575; &#1575;&#1604;&#1592;&#1607;&#1608;&#1585; <strong>&#1594;&#1610;&#1585; &#1591;&#1576;&#1610;&#1593;&#1610;</strong> &#1571;&#1608; &#1593;&#1606;&#1583; &#1578;&#1588;&#1594;&#1610;&#1604; &#1575;&#1604;&#1585;&#1602;&#1610;&#1577; &#1575;&#1604;&#1588;&#1585;&#1593;&#1610;&#1577;&#1548; &#1601;&#1575;&#1604;&#1571;&#1608;&#1604;&#1609; &#1571;&#1606; &#1610;&#1615;&#1581;&#1585;&#1617;&#1616;&#1580; &#1602;&#1576;&#1604; &#1575;&#1604;&#1576;&#1583;&#1569; &#1576;&#1585;&#1588; &#1575;&#1604;&#1605;&#1575;&#1569; &#1575;&#1604;&#1605;&#1585;&#1602;&#1610;&#1548; &#1603;&#1605;&#1575; &#1601;&#1593;&#1604; &#1575;&#1604;&#1573;&#1605;&#1575;&#1605; &#1571;&#1581;&#1605;&#1583; &#1585;&#1581;&#1605;&#1607; &#1575;&#1604;&#1604;&#1607; &#1605;&#1593; &#1575;&#1604;&#1606;&#1605;&#1604;.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ==========================================
+             SECTION 9: Normal vs Abnormal Appearance
+             ========================================== -->
+        <div class="accordion-item" id="section-9">
+            <button class="accordion-header" aria-expanded="false">
+                <span class="section-number">8</span>
+                <div class="header-text">
+                    <span class="title-en">Normal vs Abnormal Appearance of Insects</span>
+                    <span class="title-ar">&#1575;&#1604;&#1592;&#1607;&#1608;&#1585; &#1575;&#1604;&#1591;&#1576;&#1610;&#1593;&#1610; &#1608;&#1594;&#1610;&#1585; &#1575;&#1604;&#1591;&#1576;&#1610;&#1593;&#1610;</span>
+                </div>
+                <span class="accordion-chevron">&#9660;</span>
+            </button>
+            <div class="accordion-body">
+                <div class="accordion-body-inner">
+                    <div class="body-divider"></div>
+
+                    <span class="lang-label lang-label-en">English</span>
+                    <div class="content-en">
+                        <p>If it appears <strong>normal or expected</strong>, due to rain or hot weather and hot ground in summer, one should say the name of Allah (Bism Allah) and then sprinkle the Ruqya water or an insecticide.</p>
+                        <p>Some of these reptiles, insects, or animals may just <strong>disappear or die straight away</strong> as soon as the Ruqya is read. In this case, the appearance of insects and pests is due to a different reason.</p>
+                        <div class="alert-box">
+                            <div class="alert-title">Important Observation</div>
+                            <p>For example, insects may disappear or die when the Qur'an verses of magic are recited. This is a sign that there is a relation between the insects and magic. They may be a sign of the evil eye, envy, or harm inflicted by Jinn, Allah knows best.</p>
+                        </div>
+                    </div>
+
+                    <span class="lang-label lang-label-ar">&#1593;&#1585;&#1576;&#1610;</span>
+                    <div class="content-ar">
+                        <p>&#1608;&#1573;&#1606; &#1603;&#1575;&#1606; &#1592;&#1607;&#1608;&#1585;&#1607;&#1575; <strong>&#1591;&#1576;&#1610;&#1593;&#1610;&#1575;&#1611;</strong> &#1603;&#1571;&#1606; &#1610;&#1603;&#1608;&#1606; &#1576;&#1587;&#1576;&#1576; &#1605;&#1591;&#1585; &#1571;&#1608; &#1575;&#1585;&#1578;&#1601;&#1575;&#1593; &#1583;&#1585;&#1580;&#1577; &#1581;&#1585;&#1575;&#1585;&#1577; &#1575;&#1604;&#1571;&#1585;&#1590; &#1601;&#1610; &#1575;&#1604;&#1589;&#1610;&#1601;&#1548; &#1601;&#1604;&#1603; &#1571;&#1606; &#1578;&#1587;&#1605;&#1616; &#1575;&#1604;&#1604;&#1607; &#1608;&#1578;&#1585;&#1588; &#1593;&#1604;&#1610;&#1607;&#1575; &#1575;&#1604;&#1605;&#1575;&#1569; &#1575;&#1604;&#1605;&#1585;&#1602;&#1610; &#1571;&#1608; &#1605;&#1576;&#1610;&#1583; &#1575;&#1604;&#1581;&#1588;&#1585;&#1575;&#1578;.</p>
+                        <p>&#1608;&#1576;&#1593;&#1590; &#1607;&#1584;&#1607; &#1575;&#1604;&#1607;&#1608;&#1575;&#1605; &#1608;&#1575;&#1604;&#1581;&#1588;&#1585;&#1575;&#1578; &#1602;&#1583; <strong>&#1578;&#1582;&#1578;&#1601;&#1610; &#1571;&#1608; &#1578;&#1605;&#1608;&#1578;</strong> &#1576;&#1605;&#1580;&#1585;&#1583; &#1578;&#1588;&#1594;&#1610;&#1604; &#1575;&#1604;&#1585;&#1602;&#1610;&#1577;&#1548; &#1601;&#1592;&#1607;&#1608;&#1585; &#1575;&#1604;&#1581;&#1588;&#1585;&#1575;&#1578; &#1608;&#1575;&#1604;&#1607;&#1608;&#1575;&#1605; &#1601;&#1610; &#1607;&#1584;&#1607; &#1575;&#1604;&#1581;&#1575;&#1604;&#1577; &#1605;&#1585;&#1578;&#1576;&#1591; &#1576;&#1587;&#1576;&#1576; &#1605;&#1575;.</p>
+                        <div class="alert-box">
+                            <div class="alert-title">&#1605;&#1604;&#1575;&#1581;&#1592;&#1577; &#1605;&#1607;&#1605;&#1577;</div>
+                            <p>&#1601;&#1593;&#1604;&#1609; &#1587;&#1576;&#1610;&#1604; &#1575;&#1604;&#1605;&#1579;&#1575;&#1604; &#1602;&#1583; &#1578;&#1605;&#1608;&#1578; &#1571;&#1608; &#1578;&#1582;&#1578;&#1601;&#1610; &#1575;&#1604;&#1581;&#1588;&#1585;&#1575;&#1578; &#1593;&#1606;&#1583; &#1578;&#1588;&#1594;&#1610;&#1604; &#1570;&#1610;&#1575;&#1578; &#1575;&#1604;&#1587;&#1581;&#1585;&#1548; &#1608;&#1601;&#1610;&#1607; &#1583;&#1604;&#1575;&#1604;&#1577; &#1593;&#1604;&#1609; &#1571;&#1606; &#1575;&#1604;&#1581;&#1588;&#1585;&#1575;&#1578; &#1578;&#1575;&#1576;&#1593;&#1577; &#1604;&#1587;&#1581;&#1585; &#1571;&#1608; &#1593;&#1605;&#1604; &#1605;&#1575;&#1548; &#1608;&#1602;&#1583; &#1610;&#1603;&#1608;&#1606; &#1576;&#1587;&#1576;&#1576; &#1593;&#1610;&#1606; &#1571;&#1608; &#1581;&#1587;&#1583; &#1571;&#1608; &#1571;&#1584;&#1609; &#1605;&#1606; &#1575;&#1604;&#1580;&#1606; &#1608;&#1575;&#1604;&#1604;&#1607; &#1575;&#1593;&#1604;&#1605;.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ==========================================
+             SECTION 10: Every Insect a Sign?
+             ========================================== -->
+        <div class="accordion-item" id="section-10">
+            <button class="accordion-header" aria-expanded="false">
+                <span class="section-number">9</span>
+                <div class="header-text">
+                    <span class="title-en">Is Every Insect a Sign of Spiritual Disease?</span>
+                    <span class="title-ar">&#1607;&#1604; &#1604;&#1603;&#1604; &#1605;&#1585;&#1590; &#1585;&#1608;&#1581;&#1610; &#1606;&#1608;&#1593; &#1605;&#1593;&#1610;&#1606; &#1605;&#1606; &#1575;&#1604;&#1581;&#1588;&#1585;&#1575;&#1578;&#1567;</span>
+                </div>
+                <span class="accordion-chevron">&#9660;</span>
+            </button>
+            <div class="accordion-body">
+                <div class="accordion-body-inner">
+                    <div class="body-divider"></div>
+
+                    <span class="lang-label lang-label-en">English</span>
+                    <div class="content-en">
+                        <p><strong>Is it true that every type of insect is a sign of a certain spiritual disease?</strong></p>
+                        <p><strong>This is not true.</strong> The appearance of Jinn, insects, or animals is caused by four main reasons:</p>
+                        <ol>
+                            <li><strong>Normal and expected appearance</strong> - natural factors like mating, reproduction, food remnants, weather changes.</li>
+                            <li><strong>Harm inflicted by Jinn.</strong></li>
+                            <li><strong>Magic.</strong></li>
+                            <li><strong>Evil eye or envy.</strong></li>
+                        </ol>
+                    </div>
+
+                    <span class="lang-label lang-label-ar">&#1593;&#1585;&#1576;&#1610;</span>
+                    <div class="content-ar">
+                        <p><strong>&#1607;&#1604; &#1589;&#1581;&#1610;&#1581; &#1571;&#1606; &#1604;&#1603;&#1604; &#1605;&#1585;&#1590; &#1585;&#1608;&#1581;&#1610; &#1606;&#1608;&#1593; &#1605;&#1593;&#1610;&#1606; &#1605;&#1606; &#1575;&#1604;&#1581;&#1588;&#1585;&#1575;&#1578; &#1573;&#1584;&#1575; &#1592;&#1607;&#1585; &#1583;&#1604; &#1593;&#1604;&#1610;&#1607;&#1567;</strong></p>
+                        <p><strong>&#1594;&#1610;&#1585; &#1589;&#1581;&#1610;&#1581;</strong>&#1548; &#1576;&#1604; &#1573;&#1606; &#1592;&#1607;&#1608;&#1585; &#1575;&#1604;&#1580;&#1606; &#1608;&#1575;&#1604;&#1581;&#1588;&#1585;&#1575;&#1578; &#1608;&#1575;&#1604;&#1581;&#1610;&#1608;&#1575;&#1606;&#1575;&#1578; &#1610;&#1578;&#1585;&#1603;&#1586; &#1601;&#1610; &#1571;&#1585;&#1576;&#1593;&#1577; &#1571;&#1587;&#1576;&#1575;&#1576;:</p>
+                        <ol>
+                            <li>&#1592;&#1607;&#1608;&#1585; &#1591;&#1576;&#1610;&#1593;&#1610;</li>
+                            <li>&#1592;&#1607;&#1608;&#1585; &#1576;&#1587;&#1576;&#1576; &#1578;&#1587;&#1604;&#1591; &#1605;&#1606; &#1575;&#1604;&#1580;&#1606;</li>
+                            <li>&#1592;&#1607;&#1608;&#1585; &#1576;&#1587;&#1576;&#1576; &#1587;&#1581;&#1585;</li>
+                            <li>&#1592;&#1607;&#1608;&#1585; &#1576;&#1587;&#1576;&#1576; &#1593;&#1610;&#1606; &#1608;&#1581;&#1587;&#1583;</li>
+                        </ol>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ==========================================
+             SECTION 11: Can Jinn Harm After Tahreej?
+             ========================================== -->
+        <div class="accordion-item" id="section-11">
+            <button class="accordion-header" aria-expanded="false">
+                <span class="section-number">10</span>
+                <div class="header-text">
+                    <span class="title-en">Can Jinn Harm a Human After Tahreej?</span>
+                    <span class="title-ar">&#1607;&#1604; &#1610;&#1605;&#1603;&#1606; &#1571;&#1606; &#1610;&#1578;&#1587;&#1604;&#1591; &#1575;&#1604;&#1580;&#1575;&#1606; &#1576;&#1593;&#1583; &#1575;&#1604;&#1578;&#1581;&#1585;&#1610;&#1580;&#1567;</span>
+                </div>
+                <span class="accordion-chevron">&#9660;</span>
+            </button>
+            <div class="accordion-body">
+                <div class="accordion-body-inner">
+                    <div class="body-divider"></div>
+
+                    <span class="lang-label lang-label-en">English</span>
+                    <div class="content-en">
+                        <p>If Tahreej is made and you said the name of Allah (Bism Allah) and killed, there is nothing wrong with you.</p>
+                        <p><strong>Can this cause any harm to you later?</strong> The main opinion states that no harm would result, and if it happens in this case it is a test from Allah and an inevitable destiny.</p>
+                        <div class="note-box">
+                            <div class="note-title">Important</div>
+                            <p>So if Tahreej is made and the thing leaves or runs away, <strong>do not run after it to kill it</strong>. And Allah suffices the believers from fighting.</p>
+                        </div>
+                    </div>
+
+                    <span class="lang-label lang-label-ar">&#1593;&#1585;&#1576;&#1610;</span>
+                    <div class="content-ar">
+                        <p><strong>&#1607;&#1604; &#1610;&#1605;&#1603;&#1606; &#1571;&#1606; &#1610;&#1578;&#1587;&#1604;&#1591; &#1575;&#1604;&#1580;&#1575;&#1606; &#1593;&#1604;&#1609; &#1575;&#1604;&#1573;&#1606;&#1587;&#1575;&#1606; &#1576;&#1593;&#1583; &#1575;&#1604;&#1578;&#1581;&#1585;&#1610;&#1580;&#1567;</strong></p>
+                        <p>&#1573;&#1584;&#1575; &#1578;&#1605; &#1575;&#1604;&#1578;&#1581;&#1585;&#1610;&#1580; &#1579;&#1605; &#1576;&#1593;&#1583; &#1584;&#1604;&#1603; &#1587;&#1605;&#1610;&#1578; &#1575;&#1604;&#1604;&#1607; &#1608;&#1602;&#1578;&#1604;&#1578; &#1601;&#1604;&#1610;&#1587; &#1593;&#1604;&#1610;&#1603; &#1588;&#1610;&#1569;&#1548; &#1608;&#1607;&#1604; &#1587;&#1610;&#1581;&#1583;&#1579; &#1571;&#1584;&#1609; &#1576;&#1593;&#1583; &#1584;&#1604;&#1603;&#1548; &#1575;&#1604;&#1571;&#1589;&#1604; &#1604;&#1575; &#1610;&#1581;&#1583;&#1579; &#1588;&#1610;&#1569;&#1548; &#1608;&#1573;&#1584;&#1575; &#1581;&#1583;&#1579; &#1610;&#1603;&#1608;&#1606; &#1575;&#1576;&#1578;&#1604;&#1575;&#1569; &#1608;&#1575;&#1605;&#1578;&#1581;&#1575;&#1606; &#1605;&#1606; &#1575;&#1604;&#1604;&#1607; &#1608;&#1602;&#1590;&#1575;&#1569; &#1608;&#1602;&#1583;&#1585;.</p>
+                        <div class="note-box">
+                            <div class="note-title">&#1578;&#1606;&#1576;&#1610;&#1607;</div>
+                            <p>&#1604;&#1584;&#1604;&#1603; &#1573;&#1584;&#1575; &#1581;&#1614;&#1585;&#1617;&#1614;&#1580;&#1578; &#1608;&#1584;&#1607;&#1576; &#1571;&#1608; &#1582;&#1585;&#1580; <strong>&#1604;&#1575; &#1578;&#1604;&#1581;&#1602;&#1607; &#1604;&#1578;&#1602;&#1578;&#1604;&#1607;</strong>&#1548; &#1608;&#1603;&#1601;&#1609; &#1575;&#1604;&#1604;&#1607; &#1575;&#1604;&#1605;&#1572;&#1605;&#1606;&#1610;&#1606; &#1575;&#1604;&#1602;&#1578;&#1575;&#1604;.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ==========================================
+             SECTION 12: Geckos Ruling
+             ========================================== -->
+        <div class="accordion-item" id="section-12">
+            <button class="accordion-header" aria-expanded="false">
+                <span class="section-number">11</span>
+                <div class="header-text">
+                    <span class="title-en">Geckos Ruling</span>
+                    <span class="title-ar">&#1581;&#1603;&#1605; &#1575;&#1604;&#1608;&#1586;&#1594; (&#1575;&#1604;&#1576;&#1585;&#1589;)</span>
+                </div>
+                <span class="accordion-chevron">&#9660;</span>
+            </button>
+            <div class="accordion-body">
+                <div class="accordion-body-inner">
+                    <div class="body-divider"></div>
+
+                    <span class="lang-label lang-label-en">English</span>
+                    <div class="content-en">
+                        <p><strong>Geckos:</strong> The Messenger of Allah &#65018; ordered to kill it on the first strike. The Hadith mentioned that killing the gecko from the first strike entails a hundred good deeds and from the second and third strike yields other counts of good deeds.</p>
+                        <div class="note-box">
+                            <div class="note-title">The Rule</div>
+                            <p>The gecko should be killed straight away unless its appearance is unusual or unexpected, then in this case say the name of Allah &ldquo;Bism Allah&rdquo; and sprinkle the Ruqya water over it.</p>
+                        </div>
+                        <div class="alert-box">
+                            <div class="alert-title">Additional Guidance</div>
+                            <p>Tahreej can be made on the <strong>phantoms or shadows</strong> that may appear to humans, then say the name of Allah &ldquo;Bism Allah&rdquo; afterward, sprinkle the Ruqya water or say the Azaan or Qur'an in loud voice, whether recorded or indirect recitation in the place.</p>
+                            <p>Hearing <strong>strange sounds</strong> also falls under this category, or any strange things that are made by Jinn inflicting humans, and the haunted houses, and Allah knows best.</p>
+                        </div>
+                    </div>
+
+                    <span class="lang-label lang-label-ar">&#1593;&#1585;&#1576;&#1610;</span>
+                    <div class="content-ar">
+                        <p><strong>&#1575;&#1604;&#1608;&#1586;&#1594; (&#1575;&#1604;&#1576;&#1585;&#1589;)</strong> &#1601;&#1602;&#1583; &#1581;&#1579; &#1575;&#1604;&#1588;&#1585;&#1593; &#1575;&#1604;&#1581;&#1606;&#1610;&#1601; &#1593;&#1604;&#1609; &#1602;&#1578;&#1604;&#1607; &#1605;&#1606; &#1571;&#1608;&#1604; &#1590;&#1585;&#1576;&#1577;.</p>
+                        <div class="note-box">
+                            <div class="note-title">&#1575;&#1604;&#1602;&#1575;&#1593;&#1583;&#1577;</div>
+                            <p>&#1575;&#1604;&#1602;&#1575;&#1593;&#1583;&#1577; &#1601;&#1610; &#1584;&#1604;&#1603; &#1571;&#1606;&#1607; &#1610;&#1602;&#1578;&#1604; &#1605;&#1576;&#1575;&#1588;&#1585;&#1577; &#1573;&#1604;&#1575; &#1571;&#1606; &#1610;&#1603;&#1608;&#1606; &#1592;&#1607;&#1608;&#1585;&#1607; &#1594;&#1610;&#1585; &#1591;&#1576;&#1610;&#1593;&#1610;.</p>
+                        </div>
+                        <div class="alert-box">
+                            <div class="alert-title">&#1573;&#1585;&#1588;&#1575;&#1583;&#1575;&#1578; &#1573;&#1590;&#1575;&#1601;&#1610;&#1577;</div>
+                            <p>&#1575;&#1604;&#1578;&#1581;&#1585;&#1610;&#1580; &#1604;&#1575; &#1576;&#1571;&#1587; &#1576;&#1607; &#1593;&#1604;&#1609; <strong>&#1575;&#1604;&#1582;&#1610;&#1575;&#1604;&#1575;&#1578; &#1608;&#1575;&#1604;&#1592;&#1604;&#1575;&#1604;</strong> &#1575;&#1604;&#1578;&#1610; &#1578;&#1592;&#1607;&#1585; &#1604;&#1604;&#1573;&#1606;&#1587;&#1575;&#1606;&#1548; &#1579;&#1605; &#1610;&#1587;&#1605;&#1610; &#1575;&#1604;&#1604;&#1607; &#1608;&#1610;&#1585;&#1588; &#1575;&#1604;&#1605;&#1575;&#1569; &#1575;&#1604;&#1605;&#1585;&#1602;&#1610; &#1571;&#1608; &#1610;&#1588;&#1594;&#1604; &#1575;&#1604;&#1571;&#1584;&#1575;&#1606; &#1571;&#1608; &#1575;&#1604;&#1602;&#1585;&#1570;&#1606; &#1576;&#1589;&#1608;&#1578; &#1605;&#1585;&#1578;&#1601;&#1593;&#1548; &#1587;&#1608;&#1575;&#1569; &#1605;&#1587;&#1580;&#1604;&#1575;&#1611; &#1571;&#1608; &#1578;&#1604;&#1575;&#1608;&#1577; &#1605;&#1576;&#1575;&#1588;&#1585;&#1577; &#1601;&#1610; &#1575;&#1604;&#1605;&#1603;&#1575;&#1606;.</p>
+                            <p>&#1608;&#1603;&#1584;&#1604;&#1603; &#1587;&#1605;&#1575;&#1593; <strong>&#1575;&#1604;&#1571;&#1589;&#1608;&#1575;&#1578; &#1575;&#1604;&#1594;&#1585;&#1610;&#1576;&#1577;</strong> &#1610;&#1583;&#1582;&#1604; &#1601;&#1610; &#1607;&#1584;&#1575; &#1575;&#1604;&#1576;&#1575;&#1576;&#1548; &#1571;&#1608; &#1571;&#1610; &#1571;&#1605;&#1608;&#1585; &#1594;&#1585;&#1610;&#1576;&#1577; &#1610;&#1601;&#1593;&#1604;&#1607;&#1575; &#1575;&#1604;&#1580;&#1606; &#1604;&#1573;&#1610;&#1584;&#1575;&#1569; &#1575;&#1604;&#1573;&#1606;&#1587;&#1548; &#1608;&#1575;&#1604;&#1576;&#1610;&#1608;&#1578; &#1575;&#1604;&#1605;&#1587;&#1603;&#1608;&#1606;&#1577;&#1548; &#1608;&#1575;&#1604;&#1604;&#1607; &#1571;&#1593;&#1604;&#1605;.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ==========================================
+             SECTION 13: Conclusion
+             ========================================== -->
+        <div class="accordion-item" id="section-13">
+            <button class="accordion-header" aria-expanded="false">
+                <span class="section-number">12</span>
+                <div class="header-text">
+                    <span class="title-en">Conclusion of Tahreej Series</span>
+                    <span class="title-ar">&#1575;&#1604;&#1582;&#1604;&#1575;&#1589;&#1577; &#1601;&#1610; &#1587;&#1604;&#1587;&#1604;&#1577; &#1575;&#1604;&#1578;&#1581;&#1585;&#1610;&#1580;</span>
+                </div>
+                <span class="accordion-chevron">&#9660;</span>
+            </button>
+            <div class="accordion-body">
+                <div class="accordion-body-inner">
+                    <div class="body-divider"></div>
+
+                    <span class="lang-label lang-label-en">English</span>
+                    <div class="content-en">
+                        <div class="note-box">
+                            <div class="note-title">Summary</div>
+                            <p><strong>Snakes:</strong> Has been precisely mentioned in the Prophetic Hadith, so based on this, there is no harm in making Tahreej to other harmful creatures especially when their appearance is unusual or unexpected.</p>
+                            <p><strong>Harmful Insects:</strong> Say the name of Allah (Bism Allah) and kill them, by an insecticide or any other means, unless you feel that their appearance is abnormal or unnatural.</p>
+                        </div>
+                    </div>
+
+                    <span class="lang-label lang-label-ar">&#1593;&#1585;&#1576;&#1610;</span>
+                    <div class="content-ar">
+                        <div class="note-box">
+                            <div class="note-title">&#1575;&#1604;&#1582;&#1604;&#1575;&#1589;&#1577;</div>
+                            <p><strong>&#1575;&#1604;&#1581;&#1610;&#1575;&#1578;:</strong> &#1608;&#1585;&#1583; &#1601;&#1610;&#1607;&#1575; &#1575;&#1604;&#1606;&#1589; &#1575;&#1604;&#1606;&#1576;&#1608;&#1610;&#1548; &#1608;&#1593;&#1604;&#1610;&#1607; &#1601;&#1604;&#1575;&#1576;&#1571;&#1587; &#1605;&#1606; &#1575;&#1604;&#1578;&#1581;&#1585;&#1610;&#1580; &#1593;&#1604;&#1609; &#1603;&#1604; &#1605;&#1575; &#1603;&#1575;&#1606; &#1605;&#1572;&#1584;&#1610;&#1575;&#1611; &#1582;&#1575;&#1589;&#1577; &#1573;&#1584;&#1575; &#1603;&#1575;&#1606; &#1592;&#1607;&#1608;&#1585;&#1607; &#1594;&#1610;&#1585; &#1591;&#1576;&#1610;&#1593;&#1610;.</p>
+                            <p><strong>&#1575;&#1604;&#1581;&#1588;&#1585;&#1575;&#1578; &#1575;&#1604;&#1590;&#1575;&#1585;&#1577;:</strong> &#1602;&#1604; &#1576;&#1587;&#1605;&#1616; &#1575;&#1604;&#1604;&#1607; &#1608;&#1575;&#1602;&#1578;&#1604;&#1607;&#1575;&#1548; &#1576;&#1575;&#1604;&#1605;&#1576;&#1610;&#1583; &#1575;&#1604;&#1581;&#1588;&#1585;&#1610; &#1571;&#1608; &#1576;&#1594;&#1610;&#1585;&#1607;&#1548; &#1573;&#1604;&#1575; &#1573;&#1584;&#1575; &#1588;&#1593;&#1585;&#1578; &#1576;&#1571;&#1606; &#1592;&#1607;&#1608;&#1585;&#1607;&#1575; &#1594;&#1610;&#1585; &#1591;&#1576;&#1610;&#1593;&#1610;.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div><!-- end accordion-container -->
+
+    <!-- ============== BACK TO TOP ============== -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">&#8593;</button>
+
+    <!-- ============== FOOTER ============== -->
+    <footer class="page-footer">
+        <div class="content-en">
+            <div class="footer-brand">Fiqh of Tahreej | سلسلة فقه التحريج</div>
+            <p>Compiled from the works of trusted scholars for educational purposes.</p>
+            <div class="sources">
+                <p>Revised and supervised by Shaykh Khalid Ibn Ibrahim Al-Hibshi, Imam of As-Suleiman Mosque, Jeddah.<br>
+                Compiled by Shehab Aldeen Al Sunni.</p>
+            </div>
+        </div>
+        <div class="content-ar">
+            <div class="footer-brand">سلسلة فقه التحريج</div>
+            <p>جُمعت من أعمال العلماء الموثوقين لأغراض تعليمية.</p>
+            <div class="sources">
+                <p>راجعها وأشرف عليها الشيخ خالد بن إبراهيم الحبشي، إمام جامع السليمان بجدة.<br>
+                جمع وتنسيق شهاب الدين السني.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ============== SCRIPTS ============== -->
+    <script src="../js/main.js"></script>
+    <script>
+        // --- Accordion Functionality ---
+        document.querySelectorAll('.accordion-header').forEach(function(header) {
+            header.addEventListener('click', function() {
+                var item = this.closest('.accordion-item');
+                var isActive = item.classList.contains('active');
+                var expanded = !isActive;
+                this.setAttribute('aria-expanded', expanded);
+                item.classList.toggle('active');
+            });
+        });
+
+        // --- Expand All / Collapse All ---
+        function expandAll() {
+            document.querySelectorAll('.accordion-item').forEach(function(item) {
+                item.classList.add('active');
+                item.querySelector('.accordion-header').setAttribute('aria-expanded', 'true');
+            });
+        }
+        function collapseAll() {
+            document.querySelectorAll('.accordion-item').forEach(function(item) {
+                item.classList.remove('active');
+                item.querySelector('.accordion-header').setAttribute('aria-expanded', 'false');
+            });
+        }
+
+        // --- Language Toggle (2-state: EN / AR) ---
+        (function() {
+            var LANG_KEY = 'fiqh-preferred-lang';
+            var body = document.body;
+            var buttons = document.querySelectorAll('#lang-switch button');
+            var saved = localStorage.getItem(LANG_KEY) || 'en';
+
+            function setLang(lang) {
+                document.querySelectorAll('.content-ar, .content-en').forEach(function(el) {
+                    el.style.display = '';
+                });
+                body.classList.remove('lang-en', 'lang-ar', 'hide-en', 'hide-ar');
+                body.classList.add('lang-' + lang);
+                document.documentElement.lang = lang;
+                document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+                buttons.forEach(function(btn) {
+                    btn.classList.toggle('active', btn.getAttribute('data-lang') === lang);
+                });
+                localStorage.setItem(LANG_KEY, lang);
+            }
+
+            setLang(saved);
+
+            buttons.forEach(function(btn) {
+                btn.addEventListener('click', function() {
+                    setLang(btn.getAttribute('data-lang'));
+                });
+            });
+        })();
+
+        // --- Back to Top Button ---
+        var backToTopBtn = document.getElementById('backToTop');
+        window.addEventListener('scroll', function() {
+            if (window.scrollY > 400) {
+                backToTopBtn.classList.add('visible');
+            } else {
+                backToTopBtn.classList.remove('visible');
+            }
+        });
+        backToTopBtn.addEventListener('click', function() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,1305 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salat Al-Istikhara | فقه صلاة الاستخارة</title>
+    <meta name="description" content="فقه صلاة الاستخارة - أسئلة وأجوبة حول صلاة الاستخارة وأحكامها">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Inter:wght@300;400;500;600;700&family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        /* ── Page-specific: Purple accent for Istikhara ── */
+        :root {
+            --istikhara-purple: #6c3483;
+            --istikhara-purple-light: #a569bd;
+            --istikhara-purple-lighter: #f4ecf7;
+            --istikhara-purple-dark: #512e5f;
+            --istikhara-purple-bg: #faf5ff;
+            --istikhara-gold: #c9a84c;
+            --istikhara-gold-light: #f5e6b8;
+            --istikhara-gold-border: #d4a843;
+        }
+
+        /* ── Body RTL defaults ── */
+        body {
+            font-family: 'Noto Naskh Arabic', 'Amiri', serif;
+            direction: rtl;
+            text-align: right;
+            line-height: 1.9;
+        }
+
+        /* ── Navigation (uses index.html simple pattern) ── */
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 var(--space-4, 1rem);
+            height: 64px;
+        }
+
+        .nav-brand {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            text-decoration: none;
+            color: var(--color-teal-dark, #133e45);
+            font-weight: 700;
+            font-size: 1.125rem;
+            font-family: 'Inter', sans-serif;
+        }
+
+        .nav-brand .brand-icon {
+            font-size: 1.3rem;
+        }
+
+        .navbar__inner {
+            direction: ltr;
+        }
+        .navbar__menu {
+            flex: 1;
+            justify-content: center;
+        }
+        .nav-links {
+            display: flex;
+            align-items: center;
+            list-style: none;
+            gap: 0.25rem;
+            margin: 0;
+            padding: 0;
+        }
+
+        .nav-links a {
+            display: inline-flex;
+            align-items: center;
+            padding: 0.5rem 1rem;
+            color: var(--color-dark-soft, #4a4a4a);
+            font-size: 0.875rem;
+            font-weight: 500;
+            text-decoration: none;
+            border-radius: 8px;
+            transition: all 0.15s ease;
+            font-family: 'Inter', sans-serif;
+            white-space: nowrap;
+        }
+
+        .nav-links a:hover {
+            color: var(--color-teal, #1a535c);
+            background-color: var(--color-teal-lighter, #e6f3f5);
+            text-decoration: none;
+        }
+
+        .nav-links a.active {
+            color: var(--istikhara-purple);
+            background-color: var(--istikhara-purple-lighter);
+            font-weight: 600;
+        }
+
+        .menu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            cursor: pointer;
+            padding: 0.5rem;
+            flex-direction: column;
+            gap: 5px;
+        }
+
+        .menu-toggle span {
+            display: block;
+            width: 22px;
+            height: 2px;
+            background-color: var(--color-dark, #2d2d2d);
+            border-radius: 2px;
+            transition: all 0.25s ease;
+        }
+
+        /* ── Hero with purple gradient ── */
+        .hero-istikhara {
+            position: relative;
+            background: linear-gradient(135deg, var(--istikhara-purple-dark) 0%, var(--istikhara-purple) 50%, var(--istikhara-purple-light) 100%);
+            color: #fff;
+            padding: 5rem 1.25rem 4rem;
+            text-align: center;
+            overflow: hidden;
+        }
+
+        .hero-istikhara::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background-image:
+                radial-gradient(circle at 20% 50%, rgba(201, 168, 76, 0.15) 0%, transparent 50%),
+                radial-gradient(circle at 80% 20%, rgba(201, 168, 76, 0.1) 0%, transparent 40%);
+            pointer-events: none;
+        }
+
+        .hero-istikhara::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            opacity: 0.04;
+            background-image:
+                repeating-linear-gradient(45deg, transparent, transparent 20px, rgba(255,255,255,0.5) 20px, rgba(255,255,255,0.5) 21px),
+                repeating-linear-gradient(-45deg, transparent, transparent 20px, rgba(255,255,255,0.5) 20px, rgba(255,255,255,0.5) 21px);
+            pointer-events: none;
+        }
+
+        .hero-istikhara .hero-content {
+            position: relative;
+            z-index: 1;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .hero-istikhara .bismillah {
+            font-family: 'Amiri', serif;
+            font-size: 2rem;
+            color: var(--istikhara-gold);
+            margin-bottom: 1.5rem;
+        }
+
+        .hero-istikhara h1 {
+            font-family: 'Noto Naskh Arabic', 'Amiri', serif;
+            font-size: 2.8rem;
+            color: #fff;
+            margin-bottom: 0.5rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+            border: none;
+            padding: 0;
+        }
+
+        .hero-istikhara .hero-desc {
+            font-family: 'Noto Naskh Arabic', 'Amiri', serif;
+            font-size: 1.15rem;
+            opacity: 0.9;
+            max-width: 600px;
+            margin: 0 auto;
+            line-height: 2;
+        }
+
+        .hero-istikhara .hero-badge {
+            display: inline-block;
+            margin-top: 1.5rem;
+            padding: 0.4rem 1.5rem;
+            background: rgba(255,255,255,0.15);
+            border: 1px solid rgba(255,255,255,0.3);
+            border-radius: 9999px;
+            font-size: 1rem;
+            color: var(--istikhara-gold-light);
+            font-family: 'Noto Naskh Arabic', 'Amiri', serif;
+            backdrop-filter: blur(4px);
+        }
+
+        /* ── Breadcrumbs ── */
+        .breadcrumb-bar {
+            background: var(--color-white, #fff);
+            border-bottom: 1px solid var(--color-border, #e0ddd5);
+            padding: 0 1.25rem;
+        }
+
+        .breadcrumb-bar .container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .breadcrumb-bar .breadcrumb {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 0.25rem;
+            padding: 1rem 0;
+            font-size: 0.875rem;
+            color: var(--color-dark-soft, #4a4a4a);
+            list-style: none;
+            margin: 0;
+            font-family: 'Inter', sans-serif;
+        }
+
+        .breadcrumb__link {
+            color: var(--istikhara-purple);
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.15s ease;
+        }
+
+        .breadcrumb__link:hover {
+            color: var(--istikhara-purple-dark);
+            text-decoration: underline;
+        }
+
+        .breadcrumb__separator {
+            color: var(--color-border, #e0ddd5);
+            font-size: 0.75rem;
+            margin: 0 0.25rem;
+            user-select: none;
+            transform: scaleX(-1);
+        }
+
+        .breadcrumb__current {
+            color: var(--color-dark, #2d2d2d);
+            font-weight: 600;
+        }
+
+        /* ── Main content area ── */
+        .page-content {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 2.5rem 1.25rem 4rem;
+        }
+
+        /* ── Section intro ── */
+        .section-intro {
+            text-align: center;
+            margin-bottom: 2.5rem;
+            padding-bottom: 2rem;
+            border-bottom: 2px solid var(--istikhara-purple-lighter);
+        }
+
+        .section-intro h2 {
+            font-family: 'Noto Naskh Arabic', 'Amiri', serif;
+            color: var(--istikhara-purple);
+            font-size: 1.8rem;
+            margin-bottom: 0.5rem;
+            border: none;
+            padding: 0;
+        }
+
+        .section-intro p {
+            font-size: 1.05rem;
+            color: var(--color-dark-soft, #4a4a4a);
+            max-width: 100%;
+        }
+
+        /* ── The Hadith section (non-accordion intro) ── */
+        .hadith-intro {
+            background: var(--color-white, #fff);
+            border-radius: 12px;
+            padding: 2rem;
+            margin-bottom: 2.5rem;
+            border: 1px solid var(--color-border-light, #ede9e0);
+            box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+        }
+
+        .hadith-intro h3 {
+            font-family: 'Noto Naskh Arabic', 'Amiri', serif;
+            color: var(--istikhara-purple);
+            font-size: 1.4rem;
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        .hadith-intro h3 .icon-hadith {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 36px;
+            height: 36px;
+            background: var(--istikhara-purple-lighter);
+            color: var(--istikhara-purple);
+            border-radius: 50%;
+            font-size: 1rem;
+            flex-shrink: 0;
+        }
+
+        .hadith-intro-text {
+            font-size: 1.1rem;
+            line-height: 2;
+            color: var(--color-dark, #2d2d2d);
+            margin-bottom: 1.5rem;
+        }
+
+        /* ── Dua special styled box (golden border, light bg) ── */
+        .dua-box {
+            position: relative;
+            background: linear-gradient(135deg, #fffdf5 0%, #fef9e7 50%, #fdf6e3 100%);
+            border: 3px solid var(--istikhara-gold-border);
+            border-radius: 16px;
+            padding: 2.5rem 2rem;
+            margin: 2rem 0;
+            box-shadow:
+                0 4px 20px rgba(201, 168, 76, 0.15),
+                inset 0 0 40px rgba(201, 168, 76, 0.05);
+            overflow: hidden;
+        }
+
+        .dua-box::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            left: 0;
+            height: 4px;
+            background: linear-gradient(90deg, var(--istikhara-gold), var(--istikhara-purple-light), var(--istikhara-gold));
+        }
+
+        .dua-box::after {
+            content: '\201D';
+            position: absolute;
+            top: 10px;
+            right: 20px;
+            font-size: 5rem;
+            font-family: Georgia, serif;
+            color: var(--istikhara-gold);
+            opacity: 0.15;
+            line-height: 1;
+            pointer-events: none;
+        }
+
+        .dua-box .dua-label {
+            display: inline-block;
+            background: var(--istikhara-purple);
+            color: #fff;
+            padding: 0.3rem 1.2rem;
+            border-radius: 9999px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            margin-bottom: 1.5rem;
+            font-family: 'Noto Naskh Arabic', 'Amiri', serif;
+        }
+
+        .dua-box .dua-text {
+            font-family: 'Noto Naskh Arabic', 'Amiri', serif;
+            font-size: 1.35rem;
+            line-height: 2.2;
+            color: var(--color-teal-dark, #133e45);
+            text-align: right;
+            position: relative;
+            z-index: 1;
+        }
+
+        .dua-box .dua-source {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            margin-top: 1.5rem;
+            padding-top: 1rem;
+            border-top: 1px solid var(--istikhara-gold-light);
+            font-size: 0.85rem;
+            color: var(--istikhara-gold-border);
+            font-weight: 600;
+        }
+
+        .dua-box .dua-source::before {
+            content: '\2014';
+            color: var(--istikhara-gold);
+        }
+
+        /* ── Ornamental divider ── */
+        .ornament-divider {
+            text-align: center;
+            margin: 2.5rem 0;
+            color: var(--istikhara-purple-light);
+            font-size: 1.2rem;
+            letter-spacing: 0.5em;
+        }
+
+        /* ── Accordion overrides for purple theme ── */
+        .accordion-istikhara .accordion__item {
+            background: var(--color-white, #fff);
+            border: 1px solid var(--color-border-light, #ede9e0);
+            border-radius: 10px;
+            margin-bottom: 0.75rem;
+            overflow: hidden;
+            transition: border-color 0.15s ease, box-shadow 0.15s ease;
+        }
+
+        .accordion-istikhara .accordion__item:hover {
+            border-color: var(--istikhara-purple-light);
+        }
+
+        .accordion-istikhara .accordion__item.active {
+            border-color: var(--istikhara-purple);
+            box-shadow: 0 1px 3px rgba(108, 52, 131, 0.12);
+        }
+
+        .accordion-istikhara .accordion__trigger {
+            display: flex;
+            align-items: center;
+            width: 100%;
+            padding: 1.25rem 1.5rem;
+            background: none;
+            border: none;
+            cursor: pointer;
+            font-family: 'Noto Naskh Arabic', 'Amiri', serif;
+            font-size: 1.05rem;
+            font-weight: 600;
+            color: var(--color-teal-dark, #133e45);
+            text-align: right;
+            gap: 0.75rem;
+            transition: background-color 0.15s ease;
+            line-height: 1.6;
+        }
+
+        .accordion-istikhara .accordion__trigger:hover {
+            background-color: var(--istikhara-purple-bg);
+        }
+
+        .accordion-istikhara .accordion__item.active .accordion__trigger {
+            background-color: var(--istikhara-purple-lighter);
+        }
+
+        .accordion-istikhara .accordion__question-badge {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            min-width: 32px;
+            height: 32px;
+            background: var(--istikhara-purple);
+            color: #fff;
+            border-radius: 50%;
+            font-size: 0.8rem;
+            font-weight: 700;
+            flex-shrink: 0;
+            font-family: 'Inter', sans-serif;
+        }
+
+        .accordion-istikhara .accordion__icon {
+            margin-left: 0;
+            margin-right: auto;
+            flex-shrink: 0;
+            width: 20px;
+            height: 20px;
+            position: relative;
+            transition: transform 0.25s ease;
+        }
+
+        .accordion-istikhara .accordion__icon::before,
+        .accordion-istikhara .accordion__icon::after {
+            content: '';
+            position: absolute;
+            background-color: var(--istikhara-purple);
+            border-radius: 2px;
+            transition: transform 0.25s ease;
+        }
+
+        .accordion-istikhara .accordion__icon::before {
+            top: 50%;
+            left: 2px;
+            right: 2px;
+            height: 2px;
+            transform: translateY(-50%);
+        }
+
+        .accordion-istikhara .accordion__icon::after {
+            left: 50%;
+            top: 2px;
+            bottom: 2px;
+            width: 2px;
+            transform: translateX(-50%);
+        }
+
+        .accordion-istikhara .accordion__item.active .accordion__icon::after {
+            transform: translateX(-50%) rotate(90deg);
+            opacity: 0;
+        }
+
+        .accordion-istikhara .accordion__body {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.4s ease;
+        }
+
+        .accordion-istikhara .accordion__item.active .accordion__body {
+            max-height: 4000px;
+        }
+
+        .accordion-istikhara .accordion__content {
+            padding: 0 1.5rem 1.5rem;
+            color: var(--color-dark-soft, #4a4a4a);
+            line-height: 2;
+            font-size: 1.05rem;
+        }
+
+        .accordion-istikhara .accordion__content p {
+            max-width: 100%;
+            margin-bottom: 1rem;
+        }
+
+        .accordion-istikhara .accordion__content p:last-child {
+            margin-bottom: 0;
+        }
+
+        /* ── Rule items inside accordion ── */
+        .rule-item {
+            background: var(--istikhara-purple-bg);
+            border-right: 3px solid var(--istikhara-purple-light);
+            border-radius: 0 8px 8px 0;
+            padding: 1rem 1.25rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .rule-item strong {
+            color: var(--istikhara-purple);
+            display: block;
+            margin-bottom: 0.25rem;
+        }
+
+        /* ── Numbered answer items ── */
+        .answer-item {
+            background: var(--istikhara-purple-bg);
+            border-right: 3px solid var(--istikhara-purple-light);
+            border-radius: 0 8px 8px 0;
+            padding: 0.75rem 1.25rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .answer-item strong {
+            color: var(--istikhara-purple);
+        }
+
+        /* ── In-accordion hadith blocks ── */
+        .accordion-istikhara .hadith-block {
+            border-right: 4px solid var(--istikhara-gold);
+            border-left: none;
+            background: #fef9e7;
+            border-radius: 8px 0 0 8px;
+            padding: 1.25rem 1.5rem;
+            margin: 1rem 0;
+        }
+
+        .accordion-istikhara .hadith-block .hadith-block__text {
+            font-family: 'Noto Naskh Arabic', 'Amiri', serif;
+            font-size: 1.15rem;
+            line-height: 2.2;
+            color: var(--color-teal-dark, #133e45);
+        }
+
+        /* ── Attribution footer ── */
+        .page-attribution {
+            text-align: center;
+            padding: 2.5rem 1.25rem;
+            margin-top: 2rem;
+            border-top: 2px solid var(--istikhara-purple-lighter);
+        }
+
+        .page-attribution p {
+            font-size: 1.05rem;
+            color: var(--istikhara-purple);
+            font-weight: 600;
+            max-width: 100%;
+        }
+
+        .page-attribution .sheikh-name {
+            font-family: 'Noto Naskh Arabic', 'Amiri', serif;
+            font-size: 1.2rem;
+            color: var(--istikhara-purple-dark);
+        }
+
+        /* ── Footer ── */
+        .footer-simple {
+            background: var(--color-teal-dark, #133e45);
+            color: rgba(255,255,255,0.8);
+            text-align: center;
+            padding: 2.5rem 1.25rem;
+        }
+
+        .footer-simple .footer-brand {
+            font-family: 'Amiri', serif;
+            font-size: 1.5rem;
+            color: var(--istikhara-gold);
+            margin-bottom: 0.625rem;
+        }
+
+        .footer-simple p {
+            font-size: 0.9rem;
+            margin-bottom: 0.3rem;
+            max-width: 100%;
+        }
+
+        .footer-simple .sources {
+            margin-top: 1.25rem;
+            font-size: 0.8rem;
+            opacity: 0.6;
+        }
+
+        /* ── Back-to-top override for purple ── */
+        .back-to-top-btn {
+            position: fixed;
+            bottom: 1.5rem;
+            left: 1.5rem;
+            right: auto;
+            z-index: 200;
+            width: 48px;
+            height: 48px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: var(--istikhara-purple);
+            color: #fff;
+            border: none;
+            border-radius: 50%;
+            cursor: pointer;
+            box-shadow: 0 4px 14px rgba(108, 52, 131, 0.35);
+            opacity: 0;
+            visibility: hidden;
+            transform: translateY(16px);
+            transition: opacity 0.25s ease, visibility 0.25s ease, transform 0.25s ease, background-color 0.15s ease;
+            font-size: 1.25rem;
+        }
+
+        .back-to-top-btn.visible {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+        }
+
+        .back-to-top-btn:hover {
+            background: var(--istikhara-purple-dark);
+            transform: translateY(-2px);
+        }
+
+        .back-to-top-btn::before {
+            content: '';
+            display: block;
+            width: 12px;
+            height: 12px;
+            border-right: 2.5px solid currentColor;
+            border-top: 2.5px solid currentColor;
+            transform: rotate(-45deg) translate(-1px, 1px);
+        }
+
+        /* Force Arabic layout regardless of language toggle */
+        body { direction: rtl !important; text-align: right !important; }
+
+        /* ── Mobile responsive ── */
+        @media (max-width: 767px) {
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 64px;
+                left: 0;
+                right: 0;
+                background: var(--color-white, #fff);
+                border-bottom: 1px solid var(--color-border, #e0ddd5);
+                box-shadow: 0 10px 15px -3px rgba(0,0,0,0.08);
+                flex-direction: column;
+                padding: 1rem;
+                gap: 0.25rem;
+                z-index: 100;
+            }
+
+            .nav-links.open {
+                display: flex;
+            }
+
+            .menu-toggle {
+                display: flex;
+            }
+
+            .nav-links a {
+                width: 100%;
+                padding: 0.75rem 1rem;
+            }
+
+            .hero-istikhara {
+                padding: 3.5rem 1rem 3rem;
+            }
+
+            .hero-istikhara h1 {
+                font-size: 2rem;
+            }
+
+            .hero-istikhara .bismillah {
+                font-size: 1.5rem;
+            }
+
+            .dua-box {
+                padding: 1.5rem 1.25rem;
+            }
+
+            .dua-box .dua-text {
+                font-size: 1.15rem;
+                line-height: 2;
+            }
+
+            .accordion-istikhara .accordion__trigger {
+                padding: 1rem 1.25rem;
+                font-size: 0.95rem;
+            }
+
+            .accordion-istikhara .accordion__content {
+                padding: 0 1.25rem 1.25rem;
+                font-size: 0.95rem;
+            }
+
+            .hadith-intro {
+                padding: 1.5rem;
+            }
+        }
+
+        @media (max-width: 479px) {
+            .hero-istikhara h1 {
+                font-size: 1.75rem;
+            }
+
+            .dua-box .dua-text {
+                font-size: 1.05rem;
+            }
+
+            .accordion-istikhara .accordion__trigger {
+                font-size: 0.9rem;
+                padding: 0.85rem 1rem;
+            }
+
+            .accordion-istikhara .accordion__content {
+                padding: 0 1rem 1rem;
+                font-size: 0.9rem;
+            }
+        }
+    </style>
+</head>
+<body class="lang-ar">
+
+    <!-- ========== Navigation ========== -->
+    <nav class="navbar">
+        <div class="navbar__inner">
+            <a href="../index.html" class="navbar__logo">
+                <span class="navbar__logo-icon">ف</span>
+                <span class="navbar__logo-text">Fiqh <span>Topics</span></span>
+            </a>
+            <button id="menu-toggle" class="navbar__toggle" aria-label="Toggle menu">
+                <span class="navbar__toggle-bar"></span>
+                <span class="navbar__toggle-bar"></span>
+                <span class="navbar__toggle-bar"></span>
+            </button>
+            <ul id="nav-links" class="navbar__menu">
+                <li><a href="../index.html" class="navbar__link">الرئيسية</a></li>
+                <li><a href="tahreej.html" class="navbar__link">التحريج</a></li>
+                <li><a href="traveller-prayer.html" class="navbar__link">صلاة المسافر</a></li>
+                <li><a href="istikhara.html" class="navbar__link active">الاستخارة</a></li>
+                <li><a href="fasting.html" class="navbar__link">الصيام</a></li>
+                <li><a href="prayer-pillars.html" class="navbar__link">الصلاة</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- ========== Hero Header ========== -->
+    <section class="hero-istikhara">
+        <div class="hero-content">
+            <div class="bismillah">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div>
+            <h1>فقه صلاة الاستخارة</h1>
+            <p class="hero-desc">أسئلة وأجوبة حول صلاة الاستخارة وأحكامها وآدابها</p>
+            <span class="hero-badge">٢٢ سؤالاً وجواباً</span>
+        </div>
+    </section>
+
+    <!-- ========== Breadcrumbs ========== -->
+    <div class="breadcrumb-bar">
+        <div class="container">
+            <ol class="breadcrumb">
+                <li class="breadcrumb__item">
+                    <a href="../index.html" class="breadcrumb__link">الرئيسية</a>
+                </li>
+                <li class="breadcrumb__item">
+                    <span class="breadcrumb__separator">&#9656;</span>
+                </li>
+                <li class="breadcrumb__item">
+                    <span class="breadcrumb__current">فقه صلاة الاستخارة</span>
+                </li>
+            </ol>
+        </div>
+    </div>
+
+    <!-- ========== Main Content ========== -->
+    <main class="page-content">
+
+        <!-- Section intro -->
+        <div class="section-intro">
+            <h2>الحديث والدعاء</h2>
+            <p>حديث النبي ﷺ في تعليم أصحابه الاستخارة ونص الدعاء الكامل</p>
+        </div>
+
+        <!-- The Hadith Introduction -->
+        <div class="hadith-intro">
+            <h3>
+                <span class="icon-hadith">&#128220;</span>
+                حديث صلاة الاستخارة
+            </h3>
+            <p class="hadith-intro-text">
+                كان النبي ﷺ يعلّم أصحابه الاستخارة في الأمور كلها كما يعلّمهم السورة من القرآن، يقول: <strong>«إذا هَمَّ أحدُكم بالأمر فليركع ركعتين من غير الفريضة ثم ليقل:»</strong>
+            </p>
+
+            <!-- The Dua - Special styled box -->
+            <div class="dua-box">
+                <span class="dua-label">دعاء الاستخارة</span>
+                <p class="dua-text">
+                    اللهم إني أستخيرك بعلمك، وأستقدرك بقدرتك، وأسألك من فضلك العظيم، فإنك تقدر ولا أقدر، وتعلم ولا أعلم، وأنت علام الغيوب، اللهم إن كنت تعلم أن هذا الأمر خير لي في ديني ومعاشي وعاقبة أمري أو قال: عاجل أمري وآجله فاقدره لي ويسره لي ثم بارك لي فيه، وإن كنت تعلم أن هذا الأمر شر لي في ديني ومعاشي وعاقبة أمري أو قال: في عاجل أمري وآجله فاصرفني عنه واصرفه عني، واقدر لي الخير حيث كان ثم أرضني قال، (ويسمي حاجته)
+                </p>
+                <div class="dua-source">رواه البخاري</div>
+            </div>
+        </div>
+
+        <!-- Ornamental divider -->
+        <div class="ornament-divider" aria-hidden="true">&#10022; &#10022; &#10022;</div>
+
+        <!-- Section intro for Q&A -->
+        <div class="section-intro">
+            <h2>أسئلة وأجوبة</h2>
+            <p>اثنان وعشرون مسألة في فقه صلاة الاستخارة</p>
+        </div>
+
+        <!-- ========== Accordion Q&A ========== -->
+        <div class="accordion accordion-istikhara">
+
+            <!-- Q1 -->
+            <div class="accordion__item" id="q1">
+                <button class="accordion__trigger" aria-expanded="false">
+                    <span class="accordion__question-badge">1</span>
+                    <span>ما تعريف صلاة الاستخارة؟</span>
+                    <span class="accordion__icon" aria-hidden="true"></span>
+                </button>
+                <div class="accordion__body">
+                    <div class="accordion__content">
+                        <p>هي التعبد لله عز وجل بطلب خير الأمرين للعبد عنده بفعل مخصوص، وهو أداء ركعتين.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Q2 -->
+            <div class="accordion__item" id="q2">
+                <button class="accordion__trigger" aria-expanded="false">
+                    <span class="accordion__question-badge">2</span>
+                    <span>ما حكم صلاة الاستخارة؟</span>
+                    <span class="accordion__icon" aria-hidden="true"></span>
+                </button>
+                <div class="accordion__body">
+                    <div class="accordion__content">
+                        <p>أجمع أهل العلم رحمهم الله تعالى على أن صلاة الاستخارة مندوبة، ندب وحث عليها النبي ﷺ، كما ورد ذلك في السنة الصحيحة وإجماع الأمة.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Q3 -->
+            <div class="accordion__item" id="q3">
+                <button class="accordion__trigger" aria-expanded="false">
+                    <span class="accordion__question-badge">3</span>
+                    <span>متى يُحتاج إلى صلاة الاستخارة؟</span>
+                    <span class="accordion__icon" aria-hidden="true"></span>
+                </button>
+                <div class="accordion__body">
+                    <div class="accordion__content">
+                        <p>يُحتاج إلى صلاة الاستخارة عند الأمر الذي تتردد فيه وتجهل عاقبته، سواء من أمور الدنيا (كالسفر والزواج) أو من أمور الدين (كالمسائل الشرعية التي لا يدري وجه الصواب فيها).</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Q4 -->
+            <div class="accordion__item" id="q4">
+                <button class="accordion__trigger" aria-expanded="false">
+                    <span class="accordion__question-badge">4</span>
+                    <span>هل تصح الاستخارة فيما أمر الله به أو نهى عنه؟</span>
+                    <span class="accordion__icon" aria-hidden="true"></span>
+                </button>
+                <div class="accordion__body">
+                    <div class="accordion__content">
+                        <p>اعلم رحمك الله أن عندك أربع قواعد مهمة:</p>
+                        <div class="rule-item">
+                            <strong>القاعدة الأولى:</strong>
+                            ما كان مأموراً به بعينه أمر مقاصد فلا استخارة فيه (مثل الصلاة والزكاة والحج)
+                        </div>
+                        <div class="rule-item">
+                            <strong>القاعدة الثانية:</strong>
+                            ما كان مأموراً به بعينه من الوسائل التي توصل إلى المقاصد، فلا استخارة فيه إذا كان الله أمرك بها بعينها (مثل المشي إلى صلاة الجماعة)
+                        </div>
+                        <div class="rule-item">
+                            <strong>القاعدة الثالثة:</strong>
+                            ما كان منهياً عنه نهي مقاصد فلا استخارة فيه (مثل الزنا)
+                        </div>
+                        <div class="rule-item">
+                            <strong>القاعدة الرابعة:</strong>
+                            ما كان منهياً عنه بعينه من الوسائل فلا استخارة فيه
+                        </div>
+                        <p style="margin-top:1rem;">الاستخارة تكون في الوسائل التي لم يؤمر بها بعينها وتجهل عاقبتها (مثل شخص أراد الحج فلا استخارة فيه، لأن الحج من المقاصد، وسوف يستقل وسيلة للوصول... يمكن أن تكون طائرة أو سيارة... فهنا تصح الاستخارة)</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Q5 -->
+            <div class="accordion__item" id="q5">
+                <button class="accordion__trigger" aria-expanded="false">
+                    <span class="accordion__question-badge">5</span>
+                    <span>هل هناك سور معينة تُقرأ في صلاة الاستخارة؟</span>
+                    <span class="accordion__icon" aria-hidden="true"></span>
+                </button>
+                <div class="accordion__body">
+                    <div class="accordion__content">
+                        <p>لا أعلم في السنة الصحيحة دليل ورد عن النبي ﷺ ولا عن أحد من أصحابه الكرام في تخصيص صلاة الاستخارة بسورة معينة، وهذا هو القول الصحيح عندي أن تقرأ بما تشاء من القرآن.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Q6 -->
+            <div class="accordion__item" id="q6">
+                <button class="accordion__trigger" aria-expanded="false">
+                    <span class="accordion__question-badge">6</span>
+                    <span>ما صفة دعاء الاستخارة؟</span>
+                    <span class="accordion__icon" aria-hidden="true"></span>
+                </button>
+                <div class="accordion__body">
+                    <div class="accordion__content">
+                        <p>صفة الدعاء فيها يكون متفقاً ومطابقاً لما كان النبي ﷺ يُعلِّمه أصحابه وهو قول:</p>
+                        <div class="hadith-block">
+                            <p class="hadith-block__text">
+                                «اللهم إني أستخيرك بعلمك، وأستقدرك بقدرتك، وأسألك من فضلك، فإنك تقدر ولا أقدر وتعلم ولا أعلم، وأنت علام الغيوب، اللهم فإن كنت تعلم هذا الأمر (ثم تسميه بعينه) خيراً لي في عاجل أمري وآجله أو قال: في ديني ومعاشي وعاقبة أمري فاقدره لي ويسره لي ثم بارك لي فيه، اللهم وإن كنت تعلم أنه شر لي في ديني ومعاشي وعاقبة أمري أو قال: في عاجل أمري وآجله فاصرفني عنه واقدر لي الخير حيث كان ثم أرضني قال، (ويسمي حاجته)»
+                            </p>
+                        </div>
+                        <p>فلا ينبغي أن يزاد على هذا الدعاء أو يُنتقص منه ولا أن يُبدل بغيره من أنواع الأدعية.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Q7 -->
+            <div class="accordion__item" id="q7">
+                <button class="accordion__trigger" aria-expanded="false">
+                    <span class="accordion__question-badge">7</span>
+                    <span>متى يكون الدعاء في الصلاة أم بعدها؟</span>
+                    <span class="accordion__icon" aria-hidden="true"></span>
+                </button>
+                <div class="accordion__body">
+                    <div class="accordion__content">
+                        <p>في هذا خلاف بين أهل العلم رحمهم الله تعالى، والقول الصحيح أن الدعاء يكون بعد الفراغ منها بالسلام (لوجود الدلالة اللغوية في الحديث: ثم - التي تفيد الترتيب بمهلة زمان، والدلالة الشرعية لأن الشخص لا يوصف بأنه قد صلى ركعتين إلا إذا سلم).</p>
+                        <p>وهذا قول جمهور أهل العلم، ورجح شيخ الإسلام ابن تيمية رحمه الله أن دعاء الاستخارة يكون في الصلاة قبل السلام.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Q8 -->
+            <div class="accordion__item" id="q8">
+                <button class="accordion__trigger" aria-expanded="false">
+                    <span class="accordion__question-badge">8</span>
+                    <span>متى يسمّي المستخير حاجته في الدعاء؟</span>
+                    <span class="accordion__icon" aria-hidden="true"></span>
+                </button>
+                <div class="accordion__body">
+                    <div class="accordion__content">
+                        <p>في هذا خلاف بين أهل العلم، والقول الصحيح أنه يسمي حاجته مرتين:</p>
+                        <div class="answer-item">
+                            <strong>المرة الأولى:</strong> عند قوله: (اللهم فإن كنت تعلم هذا الأمر ثم تسميه بعينه)
+                        </div>
+                        <div class="answer-item">
+                            <strong>المرة الثانية:</strong> عند نهاية الدعاء في قوله: (واقدر لي الخير حيث كان، ثم أرضني قال، ويسمي حاجته)
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Q9 -->
+            <div class="accordion__item" id="q9">
+                <button class="accordion__trigger" aria-expanded="false">
+                    <span class="accordion__question-badge">9</span>
+                    <span>هل يجوز تكرار صلاة الاستخارة؟</span>
+                    <span class="accordion__icon" aria-hidden="true"></span>
+                </button>
+                <div class="accordion__body">
+                    <div class="accordion__content">
+                        <p>في هذا خلاف بين أهل العلم رحمهم الله، والقول الصحيح أنه يشرع تكرارها ولا حرج.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Q10 -->
+            <div class="accordion__item" id="q10">
+                <button class="accordion__trigger" aria-expanded="false">
+                    <span class="accordion__question-badge">10</span>
+                    <span>هل يجوز الجمع بين صلاة الاستخارة ونوافل أخرى؟</span>
+                    <span class="accordion__icon" aria-hidden="true"></span>
+                </button>
+                <div class="accordion__body">
+                    <div class="accordion__content">
+                        <p>لا بأس به وفصلهما أفضل.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Q11 -->
+            <div class="accordion__item" id="q11">
+                <button class="accordion__trigger" aria-expanded="false">
+                    <span class="accordion__question-badge">11</span>
+                    <span>هل يجوز قراءة الدعاء من كتاب؟</span>
+                    <span class="accordion__icon" aria-hidden="true"></span>
+                </button>
+                <div class="accordion__body">
+                    <div class="accordion__content">
+                        <p>لا بأس به إن شاء الله؛ ولكن قوله حفظاً أفضل.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Q12 -->
+            <div class="accordion__item" id="q12">
+                <button class="accordion__trigger" aria-expanded="false">
+                    <span class="accordion__question-badge">12</span>
+                    <span>حكم الاستخارة لكبير السن الذي لا يقرأ ولا يحفظ؟</span>
+                    <span class="accordion__icon" aria-hidden="true"></span>
+                </button>
+                <div class="accordion__body">
+                    <div class="accordion__content">
+                        <p>لا بأس بذلك ولا حرج.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Q13 -->
+            <div class="accordion__item" id="q13">
+                <button class="accordion__trigger" aria-expanded="false">
+                    <span class="accordion__question-badge">13</span>
+                    <span>هل تجوز صلاة الاستخارة في أوقات النهي؟</span>
+                    <span class="accordion__icon" aria-hidden="true"></span>
+                </button>
+                <div class="accordion__body">
+                    <div class="accordion__content">
+                        <p>في هذا خلاف بين أهل العلم رحمهم الله، والقول الصحيح في هذه المسألة هو حرمة فعلها في أوقات النهي إلا في الأمر الذي سيفوت لو لم تفعل.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Q14 -->
+            <div class="accordion__item" id="q14">
+                <button class="accordion__trigger" aria-expanded="false">
+                    <span class="accordion__question-badge">14</span>
+                    <span>كيف يعرف الإنسان أن الله استجاب استخارته؟</span>
+                    <span class="accordion__icon" aria-hidden="true"></span>
+                </button>
+                <div class="accordion__body">
+                    <div class="accordion__content">
+                        <p>المتقرر عند العلماء إن إجابة الله وإجابته أمر غيبي... فلا يجوز أن تعلق إجابة الله لبي رؤيا أراها إذ لا دليل على ربط الإجابة بالرؤيا. وكذلك لا تعلق استجابة الله لك براحة قلبك وانشراح صدرك.</p>
+                        <p>والفعل الصحيح هو المضي في الأمر مباشرة بعد الاستخارة بكمال الثقة أن الله قد استجاب لك وسوف يُخيِّرك، مع كمال الثقة والتوكل على الله وإحسان الظن.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Q15 -->
+            <div class="accordion__item" id="q15">
+                <button class="accordion__trigger" aria-expanded="false">
+                    <span class="accordion__question-badge">15</span>
+                    <span>ما الذي يمنع من إجابة دعاء الاستخارة؟</span>
+                    <span class="accordion__icon" aria-hidden="true"></span>
+                </button>
+                <div class="accordion__body">
+                    <div class="accordion__content">
+                        <p>كلُّ ما دل من الأدلة على أنه سبب لمنع استجابة الدعاء العام فهو سبب لمنع استجابة الدعاء الخاص، مثل: أكل الحرام، والاستعجال في الإجابة، والدعاء بالقطيعة أو الإثم وغيرها.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Q16 -->
+            <div class="accordion__item" id="q16">
+                <button class="accordion__trigger" aria-expanded="false">
+                    <span class="accordion__question-badge">16</span>
+                    <span>هل يرفع يديه عند دعاء الاستخارة؟</span>
+                    <span class="accordion__icon" aria-hidden="true"></span>
+                </button>
+                <div class="accordion__body">
+                    <div class="accordion__content">
+                        <p>في هذا خلاف... والقول الصحيح أنه يرفع يديه لأن دعاء الاستخارة من المواضع التي ثبت الترغيب فيها ولم يثبت عنه ﷺ أنه رفع أو لم يرفع، فترد في هذه الحالة إلى الأصل وهو الرفع.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Q17 -->
+            <div class="accordion__item" id="q17">
+                <button class="accordion__trigger" aria-expanded="false">
+                    <span class="accordion__question-badge">17</span>
+                    <span>ما حكم الفصل الطويل بين الصلاة والدعاء؟</span>
+                    <span class="accordion__icon" aria-hidden="true"></span>
+                </button>
+                <div class="accordion__body">
+                    <div class="accordion__content">
+                        <p>في هذا خلاف... هو يبطل بالفصل الطويل أو القصير عرفاً، فإن كان الفصل طويلاً عرفاً فحينئذ يشرع إعادتها مرة أخرى، وإن كان الفصل قصيراً عرفاً فإنه يكتفي بالصلاة السابقة ويدعو.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Q18 -->
+            <div class="accordion__item" id="q18">
+                <button class="accordion__trigger" aria-expanded="false">
+                    <span class="accordion__question-badge">18</span>
+                    <span>هل تكفي استخارة واحدة لأكثر من أمر؟</span>
+                    <span class="accordion__icon" aria-hidden="true"></span>
+                </button>
+                <div class="accordion__body">
+                    <div class="accordion__content">
+                        <p>هذا يختلف باختلاف حقيقة هذين الأمرين، فإن كانا فرعين متصلين لأصل واحد فيكفيهما صلاة واحدة، وإن كانا فرعين منفصلين لا تعلق لأحدهما بالآخر فالأفضل أن ينفرد لكل أمر منهم صلاة مستقلة.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Q19 -->
+            <div class="accordion__item" id="q19">
+                <button class="accordion__trigger" aria-expanded="false">
+                    <span class="accordion__question-badge">19</span>
+                    <span>كيف تستخير الحائض؟</span>
+                    <span class="accordion__icon" aria-hidden="true"></span>
+                </button>
+                <div class="accordion__body">
+                    <div class="accordion__content">
+                        <p>تقتصر في استخارتها على الدعاء فقط، إلا في أمر يمكن تأخيره إلى ما بعد الطهر.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Q20 -->
+            <div class="accordion__item" id="q20">
+                <button class="accordion__trigger" aria-expanded="false">
+                    <span class="accordion__question-badge">20</span>
+                    <span>أيهما يُقدَّم: الاستشارة أم الاستخارة؟</span>
+                    <span class="accordion__icon" aria-hidden="true"></span>
+                </button>
+                <div class="accordion__body">
+                    <div class="accordion__content">
+                        <p>تذكر حفظك الله قاعدة مهمة: وهي أن طلب الاستهداء من الخالق مقدم على طلب الاستهداء من المخلوق.</p>
+                        <p>وعليه فإن الأفضل أن يقدم الإنسان الاستخارة ثم بعد ذلك يستشير من يثق برأيه وإن قدم هذا على هذا فلا حرج.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Q21 -->
+            <div class="accordion__item" id="q21">
+                <button class="accordion__trigger" aria-expanded="false">
+                    <span class="accordion__question-badge">21</span>
+                    <span>حكم دعاء الاستخارة في سجود الفريضة؟</span>
+                    <span class="accordion__icon" aria-hidden="true"></span>
+                </button>
+                <div class="accordion__body">
+                    <div class="accordion__content">
+                        <p>أما كونه دعاء في السجود فلا حرج فيه، لأن من مواضع الدعاء في الصلاة السجود. لكن لا يُطلق على هذا الفعل اسم الاستخارة الشرعية لأن الشارع قال فليركع ركعتين من غير الفريضة.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Q22 -->
+            <div class="accordion__item" id="q22">
+                <button class="accordion__trigger" aria-expanded="false">
+                    <span class="accordion__question-badge">22</span>
+                    <span>كيف يوفق بين الاستخارة وحصول ما يكرهه المستخير؟</span>
+                    <span class="accordion__icon" aria-hidden="true"></span>
+                </button>
+                <div class="accordion__body">
+                    <div class="accordion__content">
+                        <p>أجاب العلماء عن ذلك بعدة أجوبة:</p>
+                        <div class="answer-item">
+                            <strong>الجواب الأول:</strong> إنك إنما أعظمت هذا الضرر الذي حصل لك بعد الاستخارة لأنك لا تعلم الضرر الأكبر الذي قد صرفه الله عنك لخفائه.
+                        </div>
+                        <div class="answer-item">
+                            <strong>الجواب الثاني:</strong> أن العبرة بكمال النهايات لا بنقص البدايات.
+                        </div>
+                        <div class="answer-item">
+                            <strong>الجواب الثالث:</strong> أن الاستخارة دعاء، والدعاء قد يستجاب وقد لا يستجاب لوجود مانع.
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Q23 (Istikhara on behalf of someone else) -->
+            <div class="accordion__item" id="q23">
+                <button class="accordion__trigger" aria-expanded="false">
+                    <span class="accordion__question-badge">23</span>
+                    <span>الاستخارة عن الغير؟</span>
+                    <span class="accordion__icon" aria-hidden="true"></span>
+                </button>
+                <div class="accordion__body">
+                    <div class="accordion__content">
+                        <p>منهم من قال لا مطلقاً، ومنهم من قال نعم مطلقاً... والقول الصحيح عندي والله أعلم هو التفصيل:</p>
+                        <p>وهو أن من تريد الاستخارة عنه إن كان عالماً يأمره بالاستخارة عارفاً بفقهها فيقوم هو بها، لأن المطلوب في كل عبادة أن يقوم بها الإنسان بنفسه.</p>
+                        <p>وأما إن كان المستخار عنه صغيراً أو سفيهاً أو مجنوناً لا يعرف الاستخارة وكانت الاستخارة متعلقة به فلا بأس بذلك.</p>
+                    </div>
+                </div>
+            </div>
+
+        </div><!-- /accordion -->
+
+        <!-- Attribution -->
+        <div class="page-attribution">
+            <p>المرجع</p>
+            <p class="sheikh-name">فضيلة الشيخ وليد بن راشد السعيدان حفظه الله</p>
+        </div>
+
+    </main>
+
+    <!-- ========== Footer ========== -->
+    <footer class="footer-simple">
+        <div class="footer-brand">مواضيع فقهية | Fiqh Topics</div>
+        <p>Compiled from the works of trusted scholars for educational purposes.</p>
+        <div class="sources">
+            <p>Sources include: Shaykh Waleed Ibn Rashid As-Sa'idan and other trusted scholars.</p>
+        </div>
+    </footer>
+
+    <!-- ========== Back to Top ========== -->
+    <button class="back-to-top-btn" id="backToTop" aria-label="العودة للأعلى" title="العودة للأعلى"></button>
+
+    <!-- ========== JavaScript ========== -->
+    <script src="../js/main.js"></script>
+    <script>
+        // === Accordion Toggle ===
+        document.querySelectorAll('.accordion__trigger').forEach(function(trigger) {
+            trigger.addEventListener('click', function() {
+                var item = this.closest('.accordion__item');
+                var isActive = item.classList.contains('active');
+                var expanded = this.getAttribute('aria-expanded') === 'true';
+
+                // Close all items in the same accordion
+                var accordion = this.closest('.accordion');
+                accordion.querySelectorAll('.accordion__item').forEach(function(el) {
+                    el.classList.remove('active');
+                    el.querySelector('.accordion__trigger').setAttribute('aria-expanded', 'false');
+                });
+
+                // Toggle the clicked item
+                if (!isActive) {
+                    item.classList.add('active');
+                    this.setAttribute('aria-expanded', 'true');
+                }
+            });
+        });
+
+        // === Mobile Menu Toggle ===
+        var menuToggle = document.getElementById('menu-toggle');
+        var navLinks = document.getElementById('nav-links');
+        if (menuToggle && navLinks) {
+            menuToggle.addEventListener('click', function() {
+                navLinks.classList.toggle('open');
+            });
+        }
+
+        // === Back to Top Button ===
+        var backToTopBtn = document.getElementById('backToTop');
+        if (backToTopBtn) {
+            window.addEventListener('scroll', function() {
+                if (window.scrollY > 400) {
+                    backToTopBtn.classList.add('visible');
+                } else {
+                    backToTopBtn.classList.remove('visible');
+                }
+            });
+
+            backToTopBtn.addEventListener('click', function() {
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            });
+        }
+
+        // === Navbar scroll shadow ===
+        var navbar = document.querySelector('.navbar');
+        if (navbar) {
+            window.addEventListener('scroll', function() {
+                if (window.scrollY > 10) {
+                    navbar.classList.add('navbar--scrolled');
+                } else {
+                    navbar.classList.remove('navbar--scrolled');
+                }
+            });
+        }
+        // Force Arabic-only page settings
+        document.body.classList.add('lang-ar');
+        document.documentElement.lang = 'ar';
+        document.documentElement.dir = 'rtl';
+    </script>
+
+</body>
+</html>
