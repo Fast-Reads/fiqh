@@ -504,6 +504,58 @@
             line-height: 2;
             color: #444;
         }
+        /* Scenario Box Flow Diagram */
+        .scenario-box__flow {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 4px;
+            padding: 8px 12px;
+            margin: 10px 0 8px;
+            background: rgba(255,255,255,0.6);
+            border-radius: 8px;
+        }
+        .scenario-box__flow .flow-step {
+            padding: 3px 10px;
+            border-radius: 16px;
+            font-size: 0.73rem;
+            font-weight: 600;
+            color: #888;
+            white-space: nowrap;
+            background: white;
+            border: 1px solid #e0e3e6;
+        }
+        .scenario-box__flow .flow-step--active {
+            color: white;
+            border-color: transparent;
+        }
+        .scenario-box--one .flow-step--active { background: var(--pillar-green); }
+        .scenario-box--two .flow-step--active { background: var(--accent-blue); }
+        .scenario-box--three .flow-step--active { background: #8e44ad; }
+        .scenario-box__flow .flow-conn {
+            flex: 1;
+            height: 2px;
+            min-width: 8px;
+            max-width: 24px;
+            background: #ddd;
+        }
+        .scenario-box__flow .flow-result {
+            padding: 3px 10px;
+            border-radius: 16px;
+            font-size: 0.73rem;
+            font-weight: 700;
+            white-space: nowrap;
+        }
+        .scenario-box__flow .flow-result--ok {
+            background: #d5f5e3;
+            color: #1e8449;
+            border: 1px solid #a9dfbf;
+        }
+        .scenario-box__flow .flow-result--warn {
+            background: #d6eaf8;
+            color: #1a5276;
+            border: 1px solid #aed6f1;
+        }
 
         /* =============================================
            SECTION 2: SUJOOD AS-SAHW
@@ -789,6 +841,269 @@
         }
 
         /* =============================================
+           QUIZ SECTION
+           ============================================= */
+        .quiz-section {
+            margin-top: 60px;
+            padding-top: 40px;
+            border-top: 2px solid var(--accent-blue-border);
+        }
+        .quiz-container {
+            max-width: 700px;
+            margin: 36px auto 0;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+            border: 1px solid #e8ecef;
+            overflow: hidden;
+        }
+        /* Start Screen */
+        .quiz-start {
+            text-align: center;
+            padding: 50px 30px;
+        }
+        .quiz-start__icon {
+            font-size: 3rem;
+            margin-bottom: 16px;
+        }
+        .quiz-start__title {
+            font-family: 'Noto Naskh Arabic', 'Amiri', serif;
+            font-size: 1.5rem;
+            color: #2d2d2d;
+            margin-bottom: 8px;
+            line-height: 1.7;
+        }
+        .quiz-start__desc {
+            color: #666;
+            font-size: 1rem;
+            margin-bottom: 28px;
+            max-width: none;
+            line-height: 1.7;
+        }
+        /* Buttons */
+        .quiz-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            padding: 14px 36px;
+            border: none;
+            border-radius: 12px;
+            font-size: 1.05rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.25s;
+            font-family: inherit;
+        }
+        .quiz-btn--start, .quiz-btn--retry {
+            background: linear-gradient(135deg, var(--accent-blue), var(--accent-blue-dark));
+            color: white;
+            box-shadow: 0 4px 14px rgba(41, 128, 185, 0.3);
+        }
+        .quiz-btn--start:hover, .quiz-btn--retry:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(41, 128, 185, 0.4);
+        }
+        .quiz-btn--next {
+            background: var(--accent-blue);
+            color: white;
+            margin-top: 20px;
+            width: 100%;
+        }
+        .quiz-btn--next:hover {
+            background: var(--accent-blue-dark);
+        }
+        /* Progress */
+        .quiz-progress {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            margin-bottom: 24px;
+        }
+        .quiz-progress__bar {
+            flex: 1;
+            height: 6px;
+            background: #eef1f4;
+            border-radius: 3px;
+            overflow: hidden;
+        }
+        .quiz-progress__fill {
+            height: 100%;
+            background: linear-gradient(90deg, var(--accent-blue), #3498db);
+            border-radius: 3px;
+            transition: width 0.4s ease;
+            width: 0%;
+        }
+        .quiz-progress__text {
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: #888;
+            white-space: nowrap;
+            font-family: 'Inter', sans-serif;
+        }
+        /* Question */
+        .quiz-body {
+            padding: 28px 30px 30px;
+        }
+        .quiz-question__text {
+            font-size: 1.15rem;
+            font-weight: 700;
+            line-height: 2;
+            color: #2d2d2d;
+            margin-bottom: 22px;
+        }
+        /* Options */
+        .quiz-options {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        .quiz-option {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            width: 100%;
+            padding: 14px 18px;
+            border: 2px solid #e8ecef;
+            border-radius: 12px;
+            background: white;
+            font-size: 1rem;
+            line-height: 1.8;
+            color: #333;
+            cursor: pointer;
+            transition: all 0.2s;
+            text-align: inherit;
+            font-family: inherit;
+        }
+        .quiz-option:hover:not(.quiz-option--disabled) {
+            border-color: var(--accent-blue);
+            background: var(--accent-blue-light);
+        }
+        .quiz-option--disabled { cursor: default; }
+        .quiz-option__letter {
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 0.85rem;
+            background: #f0f2f4;
+            color: #666;
+            flex-shrink: 0;
+            transition: all 0.2s;
+        }
+        .quiz-option--correct {
+            border-color: var(--pillar-green) !important;
+            background: #eaf7ee !important;
+        }
+        .quiz-option--correct .quiz-option__letter {
+            background: var(--pillar-green);
+            color: white;
+        }
+        .quiz-option--wrong {
+            border-color: #e74c3c !important;
+            background: #fdedec !important;
+        }
+        .quiz-option--wrong .quiz-option__letter {
+            background: #e74c3c;
+            color: white;
+        }
+        /* Feedback */
+        .quiz-feedback {
+            margin-top: 16px;
+            padding: 12px 16px;
+            border-radius: 10px;
+            font-size: 0.92rem;
+            font-weight: 600;
+            line-height: 1.7;
+            display: none;
+        }
+        .quiz-feedback--correct {
+            background: #eaf7ee;
+            color: #1a6b3a;
+            border: 1px solid #a9dfbf;
+        }
+        .quiz-feedback--wrong {
+            background: #fdedec;
+            color: #922b21;
+            border: 1px solid #f5b7b1;
+        }
+        /* Results */
+        .quiz-results {
+            text-align: center;
+            padding: 44px 30px;
+        }
+        .quiz-results__circle {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            margin: 0 auto 24px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+        .quiz-results__circle--great {
+            background: linear-gradient(135deg, var(--pillar-green), #27ae60);
+            box-shadow: 0 6px 24px rgba(30, 132, 73, 0.3);
+        }
+        .quiz-results__circle--good {
+            background: linear-gradient(135deg, var(--accent-blue), #3498db);
+            box-shadow: 0 6px 24px rgba(41, 128, 185, 0.3);
+        }
+        .quiz-results__circle--ok {
+            background: linear-gradient(135deg, #e67e22, #d35400);
+            box-shadow: 0 6px 24px rgba(230, 126, 34, 0.3);
+        }
+        .quiz-results__pct {
+            font-size: 2rem;
+            font-weight: 800;
+            color: white;
+            line-height: 1;
+            font-family: 'Inter', sans-serif;
+        }
+        .quiz-results__pct-label {
+            font-size: 0.7rem;
+            font-weight: 600;
+            color: rgba(255,255,255,0.8);
+            margin-top: 2px;
+        }
+        .quiz-results__msg {
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: #2d2d2d;
+            margin-bottom: 6px;
+            line-height: 1.7;
+        }
+        .quiz-results__sub {
+            font-size: 0.95rem;
+            color: #666;
+            margin-bottom: 28px;
+            max-width: none;
+            line-height: 1.7;
+        }
+        .quiz-results__stats {
+            display: flex;
+            justify-content: center;
+            gap: 32px;
+            margin-bottom: 28px;
+        }
+        .quiz-results__stat-num {
+            font-size: 1.6rem;
+            font-weight: 800;
+            display: block;
+            font-family: 'Inter', sans-serif;
+        }
+        .quiz-results__stat-num--correct { color: var(--pillar-green); }
+        .quiz-results__stat-num--wrong { color: #e74c3c; }
+        .quiz-results__stat-label {
+            font-size: 0.8rem;
+            color: #888;
+        }
+
+        /* =============================================
            RESPONSIVE
            ============================================= */
         @media (max-width: 900px) {
@@ -849,6 +1164,15 @@
             }
             .scenario-card__body {
                 padding: 20px;
+            }
+            .quiz-body {
+                padding: 22px 20px 24px;
+            }
+            .quiz-start {
+                padding: 36px 20px;
+            }
+            .quiz-results {
+                padding: 36px 20px;
             }
             .sub-cases-grid {
                 grid-template-columns: 1fr;
@@ -931,7 +1255,8 @@
         body.lang-en .ruling-note--critical { border-left-color: #e74c3c; }
         body.lang-en .ruling-note--info { border-left-color: var(--accent-blue); }
         body.lang-en .ruling-note--scholarly { border-left-color: #c9a84c; }
-        body.lang-en .sub-case__flow {
+        body.lang-en .sub-case__flow,
+        body.lang-en .scenario-box__flow {
             direction: ltr;
         }
         body.lang-en .detail-list li {
@@ -1218,6 +1543,15 @@
                                             <span class="state-num">&#1633;</span>
                                             <span class="state-text">الحالة الأولى</span>
                                         </div>
+                                        <div class="scenario-box__flow">
+                                            <span class="flow-step">في الركن</span>
+                                            <span class="flow-conn"></span>
+                                            <span class="flow-step flow-step--active">تذكّر</span>
+                                            <span class="flow-conn"></span>
+                                            <span class="flow-step">تصحيح</span>
+                                            <span class="flow-conn"></span>
+                                            <span class="flow-result flow-result--ok">&#10003; لا سجود</span>
+                                        </div>
                                         <div class="scenario-box__content">
                                             أن يتذكر له بأن يأتي بالذكر موضعه قبل أن يرفع... فيقول في السجود سبحان ربي العظيم ثم يرفع من الركوع ويقول في السجود سبحان ربي الأعلى وهو في الصحيح... لا يجب عليه سجود السهو لأنه لم يترك واجباً.
                                         </div>
@@ -1227,6 +1561,15 @@
                                             <span class="state-num">&#1634;</span>
                                             <span class="state-text">الحالة الثانية</span>
                                         </div>
+                                        <div class="scenario-box__flow">
+                                            <span class="flow-step">في الركن</span>
+                                            <span class="flow-conn"></span>
+                                            <span class="flow-step">انتقل</span>
+                                            <span class="flow-conn"></span>
+                                            <span class="flow-step flow-step--active">تذكّر</span>
+                                            <span class="flow-conn"></span>
+                                            <span class="flow-result flow-result--warn">سجود قبل السلام</span>
+                                        </div>
                                         <div class="scenario-box__content">
                                             لا يتذكر أن له بأتي بالذكر موضعه إلا بعد الركوع والسجود... فهنا واجب ويحتاج سجود السهو قبل السلام لأنه ترك واجباً.
                                         </div>
@@ -1235,6 +1578,15 @@
                                         <div class="scenario-box__label">
                                             <span class="state-num">&#1635;</span>
                                             <span class="state-text">الحالة الثالثة</span>
+                                        </div>
+                                        <div class="scenario-box__flow">
+                                            <span class="flow-step">الصلاة</span>
+                                            <span class="flow-conn"></span>
+                                            <span class="flow-step">انتهت</span>
+                                            <span class="flow-conn"></span>
+                                            <span class="flow-step flow-step--active">تذكّر</span>
+                                            <span class="flow-conn"></span>
+                                            <span class="flow-result flow-result--ok">&#10003; صحيحة</span>
                                         </div>
                                         <div class="scenario-box__content">
                                             أن لا يتذكر له بأتي بالذكر موضعه إلا بعد فراغ الصلاة... الصلاة صحيحة والسجود باقٍ عند أحد من أهل العلم سنة ولم يسجد عليه سجود السهو لأنه ترك.
@@ -1290,6 +1642,15 @@
                                             <span class="state-num">1</span>
                                             <span class="state-text">Case One</span>
                                         </div>
+                                        <div class="scenario-box__flow">
+                                            <span class="flow-step">In position</span>
+                                            <span class="flow-conn"></span>
+                                            <span class="flow-step flow-step--active">Recalled</span>
+                                            <span class="flow-conn"></span>
+                                            <span class="flow-step">Corrected</span>
+                                            <span class="flow-conn"></span>
+                                            <span class="flow-result flow-result--ok">&#10003; No sujood</span>
+                                        </div>
                                         <div class="scenario-box__content">
                                             He remembers and says the dhikr in its proper place before moving on. For example, he says "Subhana Rabbiyal-Adheem" in Rukoo' and then "Subhana Rabbiyal-A'la" in Sujood correctly. Sujood As-Sahw is not required because he did not leave an obligation.
                                         </div>
@@ -1299,6 +1660,15 @@
                                             <span class="state-num">2</span>
                                             <span class="state-text">Case Two</span>
                                         </div>
+                                        <div class="scenario-box__flow">
+                                            <span class="flow-step">In position</span>
+                                            <span class="flow-conn"></span>
+                                            <span class="flow-step">Moved on</span>
+                                            <span class="flow-conn"></span>
+                                            <span class="flow-step flow-step--active">Recalled</span>
+                                            <span class="flow-conn"></span>
+                                            <span class="flow-result flow-result--warn">Sujood before Tasleem</span>
+                                        </div>
                                         <div class="scenario-box__content">
                                             He does not remember until after moving past its position (after Rukoo' and Sujood). In this case, it is an obligation that was missed, and Sujood As-Sahw is required before the Tasleem.
                                         </div>
@@ -1307,6 +1677,15 @@
                                         <div class="scenario-box__label">
                                             <span class="state-num">3</span>
                                             <span class="state-text">Case Three</span>
+                                        </div>
+                                        <div class="scenario-box__flow">
+                                            <span class="flow-step">Prayer</span>
+                                            <span class="flow-conn"></span>
+                                            <span class="flow-step">Ended</span>
+                                            <span class="flow-conn"></span>
+                                            <span class="flow-step flow-step--active">Recalled</span>
+                                            <span class="flow-conn"></span>
+                                            <span class="flow-result flow-result--ok">&#10003; Valid</span>
                                         </div>
                                         <div class="scenario-box__content">
                                             He does not remember until after finishing the prayer entirely. The prayer is valid. According to some scholars, the Sujood is a Sunnah and he is not required to perform Sujood As-Sahw since the time has passed.
@@ -1512,46 +1891,86 @@
                             <p class="scenario-card__text">
                                 إذا كان المأموم مسبوقاً وسها الإمام في الجزء الذي لم يدركه المأموم ففيه تفصيل:
                             </p>
-                            <div class="sub-case sub-case--before">
-                                <div class="sub-case__label">
-                                    <span class="case-icon">&#9654;</span>
-                                    إن سجد الإمام <strong>قبل</strong> السلام
+                            <div class="sub-cases-grid">
+                                <div class="sub-case sub-case--before">
+                                    <div class="sub-case__header">
+                                        <div class="sub-case__icon-wrap">
+                                            <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg>
+                                        </div>
+                                        <div class="sub-case__label">إن سجد الإمام <strong>قبل</strong> السلام</div>
+                                    </div>
+                                    <div class="sub-case__flow">
+                                        <span class="sub-case__flow-step">الصلاة</span>
+                                        <span class="sub-case__flow-connector"></span>
+                                        <span class="sub-case__flow-step sub-case__flow-step--active">سجود السهو</span>
+                                        <span class="sub-case__flow-connector"></span>
+                                        <span class="sub-case__flow-step">التسليم</span>
+                                    </div>
+                                    <div class="sub-case__body">
+                                        <p class="sub-case__text">تابعه المأموم ثم أتم صلاته ولا يلزمه السجود مرة أخرى لأنه لم يلحقه حكم سهو إمامه.</p>
+                                    </div>
                                 </div>
-                                <p class="sub-case__text">
-                                    تابعه المأموم ثم أتم صلاته ولا يلزمه السجود مرة أخرى لأنه لم يلحقه حكم سهو إمامه.
-                                </p>
-                            </div>
-                            <div class="sub-case sub-case--after">
-                                <div class="sub-case__label">
-                                    <span class="case-icon">&#9654;</span>
-                                    إن سجد الإمام <strong>بعد</strong> السلام
+                                <div class="sub-case sub-case--after">
+                                    <div class="sub-case__header">
+                                        <div class="sub-case__icon-wrap">
+                                            <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/></svg>
+                                        </div>
+                                        <div class="sub-case__label">إن سجد الإمام <strong>بعد</strong> السلام</div>
+                                    </div>
+                                    <div class="sub-case__flow">
+                                        <span class="sub-case__flow-step">الصلاة</span>
+                                        <span class="sub-case__flow-connector"></span>
+                                        <span class="sub-case__flow-step">التسليم</span>
+                                        <span class="sub-case__flow-connector"></span>
+                                        <span class="sub-case__flow-step sub-case__flow-step--active">سجود السهو</span>
+                                    </div>
+                                    <div class="sub-case__body">
+                                        <p class="sub-case__text">لم يتابعه المأموم ولم يلزمه السجود في نهاية الصلاة أيضاً لأنه لم يلحقه حكم سهو إمامه لأن السهو وقع قبل أن يلتحق بإمامه في الصلاة.</p>
+                                    </div>
                                 </div>
-                                <p class="sub-case__text">
-                                    لم يتابعه المأموم ولم يلزمه السجود في نهاية الصلاة أيضاً لأنه لم يلحقه حكم سهو إمامه لأن السهو وقع قبل أن يلتحق بإمامه في الصلاة.
-                                </p>
                             </div>
                         </div>
                         <div class="content-en" style="direction:ltr; text-align:left;">
                             <p class="scenario-card__text">
                                 If the follower joined late and the Imam made a mistake in the portion that the follower missed (before the follower joined), there are two sub-cases:
                             </p>
-                            <div class="sub-case sub-case--before">
-                                <div class="sub-case__label">
-                                    <span class="case-icon">&#9654;</span>
-                                    If the Imam prostrated <strong>before</strong> the Tasleem
+                            <div class="sub-cases-grid">
+                                <div class="sub-case sub-case--before">
+                                    <div class="sub-case__header">
+                                        <div class="sub-case__icon-wrap">
+                                            <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg>
+                                        </div>
+                                        <div class="sub-case__label">If the Imam prostrated <strong>before</strong> the Tasleem</div>
+                                    </div>
+                                    <div class="sub-case__flow">
+                                        <span class="sub-case__flow-step">Prayer</span>
+                                        <span class="sub-case__flow-connector"></span>
+                                        <span class="sub-case__flow-step sub-case__flow-step--active">Sujood</span>
+                                        <span class="sub-case__flow-connector"></span>
+                                        <span class="sub-case__flow-step">Tasleem</span>
+                                    </div>
+                                    <div class="sub-case__body">
+                                        <p class="sub-case__text">The follower follows the Imam in the prostration, then completes his prayer. He does not need to prostrate again because the ruling of the Imam's forgetfulness does not apply to him (since the mistake occurred before he joined).</p>
+                                    </div>
                                 </div>
-                                <p class="sub-case__text">
-                                    The follower follows the Imam in the prostration, then completes his prayer. He does not need to prostrate again because the ruling of the Imam's forgetfulness does not apply to him (since the mistake occurred before he joined).
-                                </p>
-                            </div>
-                            <div class="sub-case sub-case--after">
-                                <div class="sub-case__label">
-                                    <span class="case-icon">&#9654;</span>
-                                    If the Imam prostrated <strong>after</strong> the Tasleem
+                                <div class="sub-case sub-case--after">
+                                    <div class="sub-case__header">
+                                        <div class="sub-case__icon-wrap">
+                                            <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/></svg>
+                                        </div>
+                                        <div class="sub-case__label">If the Imam prostrated <strong>after</strong> the Tasleem</div>
+                                    </div>
+                                    <div class="sub-case__flow">
+                                        <span class="sub-case__flow-step">Prayer</span>
+                                        <span class="sub-case__flow-connector"></span>
+                                        <span class="sub-case__flow-step">Tasleem</span>
+                                        <span class="sub-case__flow-connector"></span>
+                                        <span class="sub-case__flow-step sub-case__flow-step--active">Sujood</span>
+                                    </div>
+                                    <div class="sub-case__body">
+                                        <p class="sub-case__text">The follower does not follow the Imam, and he is not required to prostrate at the end of his prayer either, because the ruling of the Imam's forgetfulness does not apply to him, as the mistake occurred before he joined the Imam in prayer.</p>
+                                    </div>
                                 </div>
-                                <p class="sub-case__text">
-                                    The follower does not follow the Imam, and he is not required to prostrate at the end of his prayer either, because the ruling of the Imam's forgetfulness does not apply to him, as the mistake occurred before he joined the Imam in prayer.
-                                </p>
                             </div>
                         </div>
                     </div>
@@ -1569,6 +1988,26 @@
                     <p><strong>Reference:</strong> Ash-Sharh Al-Mumti' 'ala Zad Al-Mustaqni' by Shaykh Ibn 'Uthaymeen (may Allah have mercy on him)</p>
                 </div>
             </div>
+        </section>
+
+        <!-- ================================================
+             SECTION 3: INTERACTIVE QUIZ
+             ================================================ -->
+        <div class="ornament-divider" aria-hidden="true">&#10022; &nbsp; &#10022; &nbsp; &#10022;</div>
+        <section id="section-quiz" class="quiz-section fade-up">
+            <div class="section-header">
+                <div class="content-ar">
+                    <span class="section-number">&#1635;</span>
+                    <h2>اختبر معلوماتك</h2>
+                    <p class="section-subtitle">اختبار تفاعلي لتثبيت أحكام أركان الصلاة وواجباتها وسجود السهو</p>
+                </div>
+                <div class="content-en" style="direction:ltr; text-align:center;">
+                    <span class="section-number">3</span>
+                    <h2 style="font-family:'Inter',sans-serif;">Test Your Knowledge</h2>
+                    <p class="section-subtitle">Interactive quiz to master prayer pillars, obligations &amp; Sujood As-Sahw</p>
+                </div>
+            </div>
+            <div class="quiz-container" id="quiz-container"></div>
         </section>
 
     </main>

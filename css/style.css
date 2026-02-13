@@ -287,9 +287,10 @@ body {
   line-height: 2.2;
 }
 
-/* Keep main titles centered in Arabic content */
+/* Keep main titles and paragraphs centered in Arabic content */
 .content-ar h1,
-.content-ar h2 {
+.content-ar h2,
+.content-ar p {
   text-align: center;
 }
 
