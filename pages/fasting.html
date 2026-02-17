@@ -496,6 +496,224 @@
             .fasting-hero h1 { font-size: 1.6rem; }
             .fasting-hero .arabic-main-title { font-size: 1.5rem; }
         }
+
+        /* ================================================================
+           QUIZ SECTION
+           ================================================================ */
+        .quiz-header { border-color: #c9a84c !important; }
+        .quiz-header .section-icon { background: #faf0d4; color: #c9a84c; }
+        .quiz-container { position: relative; }
+        .quiz-screen { display: none; }
+        .quiz-screen.active { display: block; animation: quizFadeIn 0.4s ease; }
+        @keyframes quizFadeIn {
+            from { opacity: 0; transform: translateY(12px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes quizShake {
+            0%,100% { transform: translateX(0); }
+            20%,60% { transform: translateX(-6px); }
+            40%,80% { transform: translateX(6px); }
+        }
+        @keyframes quizPop {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.08); }
+            100% { transform: scale(1); }
+        }
+
+        /* Mastery Mini Dashboard */
+        .quiz-mastery-mini {
+            display: flex; align-items: center; gap: 20px;
+            padding: 20px 24px; background: white; border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05); border: 1px solid #ede9e0;
+            margin-bottom: 24px; flex-wrap: wrap;
+        }
+        .quiz-mastery-mini .mastery-stat { text-align: center; flex: 1; min-width: 80px; }
+        .quiz-mastery-mini .mastery-stat .ms-value { font-size: 1.8rem; font-weight: 800; color: #1a535c; }
+        .quiz-mastery-mini .mastery-stat .ms-label { font-size: 0.78rem; color: #888; margin-top: 2px; }
+        .quiz-mastery-mini .mastery-stat.ms-streak .ms-value { color: #c9a84c; }
+        .quiz-mastery-mini .mastery-stat.ms-mastered .ms-value { color: #27ae60; }
+        .quiz-mastery-mini .mastery-bar-wrap { flex: 3; min-width: 200px; }
+        .quiz-mastery-bar { height: 10px; background: #f0ede6; border-radius: 10px; overflow: hidden; }
+        .quiz-mastery-bar .bar-fill { height: 100%; border-radius: 10px; background: linear-gradient(90deg, #27ae60, #2ecc71); transition: width 0.6s ease; }
+        .quiz-mastery-bar-label { font-size: 0.78rem; color: #888; margin-top: 4px; text-align: right; }
+
+        /* Mode Cards */
+        .quiz-modes-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+        .quiz-mode-card {
+            background: white; border-radius: 14px; padding: 28px 22px;
+            border: 2px solid #ede9e0; cursor: pointer; transition: all 0.3s ease;
+            position: relative; overflow: hidden;
+        }
+        .quiz-mode-card:hover { transform: translateY(-4px); box-shadow: 0 8px 24px rgba(0,0,0,0.1); border-color: #1a535c; }
+        .quiz-mode-card .mode-icon { font-size: 2.2rem; margin-bottom: 12px; display: block; }
+        .quiz-mode-card .mode-title { font-size: 1.15rem; font-weight: 700; color: #2d2d2d; margin-bottom: 6px; }
+        .quiz-mode-card .mode-desc { font-size: 0.85rem; color: #777; line-height: 1.5; margin-bottom: 12px; }
+        .quiz-mode-card .mode-badge {
+            display: inline-block; padding: 4px 12px; border-radius: 20px;
+            font-size: 0.75rem; font-weight: 700;
+        }
+        .quiz-mode-card.mode-classify .mode-badge { background: #eafaf1; color: #27ae60; }
+        .quiz-mode-card.mode-scenario .mode-badge { background: #e6f3f5; color: #1a535c; }
+        .quiz-mode-card.mode-detail .mode-badge { background: #faf0d4; color: #a68a3a; }
+        .quiz-mode-card.mode-speed .mode-badge { background: #fdecea; color: #c0392b; }
+
+        /* Quiz Active */
+        .quiz-topbar { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 24px; flex-wrap: wrap; }
+        .quiz-progress-wrap { flex: 1; min-width: 150px; }
+        .quiz-progress { height: 8px; background: #f0ede6; border-radius: 8px; overflow: hidden; }
+        .quiz-progress .progress-fill { height: 100%; background: linear-gradient(90deg, #1a535c, #2a7a87); border-radius: 8px; transition: width 0.4s ease; }
+        .quiz-progress-text { font-size: 0.78rem; color: #888; margin-top: 4px; }
+        .quiz-score-live { font-size: 1.1rem; font-weight: 700; color: #1a535c; white-space: nowrap; }
+        .quiz-timer { font-size: 1.3rem; font-weight: 800; color: #c0392b; font-family: monospace; min-width: 60px; text-align: center; }
+        .quiz-timer.warning { animation: timerPulse 0.5s ease infinite alternate; }
+        @keyframes timerPulse { from { opacity: 1; } to { opacity: 0.4; } }
+        .quiz-quit-btn {
+            padding: 6px 14px; border: 2px solid #e0ddd5; background: white;
+            border-radius: 8px; cursor: pointer; font-size: 0.82rem; font-weight: 600;
+            color: #999; transition: all 0.2s ease;
+        }
+        .quiz-quit-btn:hover { border-color: #c0392b; color: #c0392b; }
+
+        /* Question Area */
+        .quiz-question-area {
+            background: white; border-radius: 14px; padding: 36px 30px;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.06); border: 1px solid #ede9e0;
+            margin-bottom: 24px; text-align: center;
+        }
+        .quiz-question-label {
+            font-size: 0.78rem; font-weight: 700; text-transform: uppercase;
+            letter-spacing: 0.05em; color: #1a535c; margin-bottom: 14px; opacity: 0.7;
+        }
+        .quiz-question { font-size: 1.35rem; font-weight: 700; color: #2d2d2d; line-height: 1.6; margin-bottom: 8px; }
+        .quiz-question-note { font-size: 0.88rem; color: #999; font-style: italic; }
+
+        /* Answer Buttons */
+        .quiz-answers { display: grid; gap: 12px; margin-bottom: 20px; }
+        .quiz-answers.two-col { grid-template-columns: 1fr 1fr; }
+        .quiz-answer-btn {
+            display: flex; align-items: center; gap: 12px; padding: 16px 20px;
+            background: white; border: 2px solid #e0ddd5; border-radius: 12px;
+            cursor: pointer; font-size: 1rem; font-weight: 500; color: #2d2d2d;
+            transition: all 0.2s ease; text-align: left; line-height: 1.5;
+        }
+        .quiz-answer-btn:hover:not(.disabled) { border-color: #1a535c; background: #f5f9fa; transform: translateX(4px); }
+        .quiz-answer-btn .answer-key {
+            width: 32px; height: 32px; border-radius: 8px; background: #f5f3ee;
+            display: flex; align-items: center; justify-content: center;
+            font-weight: 700; font-size: 0.85rem; color: #999; flex-shrink: 0;
+            transition: all 0.2s ease;
+        }
+        .quiz-answer-btn:hover:not(.disabled) .answer-key { background: #1a535c; color: white; }
+        .quiz-answer-btn.correct { border-color: #27ae60; background: #eafaf1; }
+        .quiz-answer-btn.correct .answer-key { background: #27ae60; color: white; }
+        .quiz-answer-btn.wrong { border-color: #c0392b; background: #fdecea; animation: quizShake 0.4s ease; }
+        .quiz-answer-btn.wrong .answer-key { background: #c0392b; color: white; }
+        .quiz-answer-btn.disabled { cursor: default; opacity: 0.55; }
+        .quiz-answer-btn.disabled.correct { opacity: 1; }
+
+        /* Classify big buttons */
+        .quiz-answer-btn.classify-btn { justify-content: center; text-align: center; padding: 28px; font-size: 1.15rem; font-weight: 700; }
+        .quiz-answer-btn.classify-btn.btn-invalidates { border-color: rgba(192,57,43,0.3); color: #c0392b; }
+        .quiz-answer-btn.classify-btn.btn-invalidates:hover:not(.disabled) { background: #fdecea; border-color: #c0392b; transform: translateY(-3px) translateX(0); }
+        .quiz-answer-btn.classify-btn.btn-valid { border-color: rgba(39,174,96,0.3); color: #27ae60; }
+        .quiz-answer-btn.classify-btn.btn-valid:hover:not(.disabled) { background: #eafaf1; border-color: #27ae60; transform: translateY(-3px) translateX(0); }
+
+        /* Feedback */
+        .quiz-feedback { padding: 18px 22px; border-radius: 12px; margin-bottom: 16px; display: none; animation: quizFadeIn 0.3s ease; }
+        .quiz-feedback.visible { display: block; }
+        .quiz-feedback.feedback-correct { background: #eafaf1; border: 1px solid rgba(39,174,96,0.2); }
+        .quiz-feedback.feedback-wrong { background: #fdecea; border: 1px solid rgba(192,57,43,0.2); }
+        .quiz-feedback .feedback-title { font-weight: 700; font-size: 1rem; margin-bottom: 4px; }
+        .quiz-feedback.feedback-correct .feedback-title { color: #27ae60; }
+        .quiz-feedback.feedback-wrong .feedback-title { color: #c0392b; }
+        .quiz-feedback .feedback-text { font-size: 0.9rem; color: #555; line-height: 1.6; }
+
+        .quiz-next-btn {
+            display: none; width: 100%; padding: 14px;
+            background: linear-gradient(135deg, #1a535c, #2a7a87); color: white;
+            border: none; border-radius: 10px; font-size: 1rem; font-weight: 700;
+            cursor: pointer; transition: all 0.2s ease;
+        }
+        .quiz-next-btn.visible { display: block; }
+        .quiz-next-btn:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,83,92,0.3); }
+
+        /* Results */
+        .quiz-results-inner { text-align: center; padding: 20px 0; }
+        .quiz-score-circle {
+            width: 160px; height: 160px; border-radius: 50%; margin: 0 auto 24px;
+            display: flex; flex-direction: column; align-items: center; justify-content: center;
+        }
+        .quiz-score-circle.grade-excellent { background: linear-gradient(135deg, #eafaf1, #d4f5e2); border: 4px solid #27ae60; }
+        .quiz-score-circle.grade-good { background: linear-gradient(135deg, #e6f3f5, #cce8ed); border: 4px solid #1a535c; }
+        .quiz-score-circle.grade-fair { background: linear-gradient(135deg, #faf0d4, #f5e6b8); border: 4px solid #c9a84c; }
+        .quiz-score-circle.grade-poor { background: linear-gradient(135deg, #fdecea, #fbd4d0); border: 4px solid #c0392b; }
+        .quiz-score-circle .score-pct { font-size: 2.8rem; font-weight: 800; line-height: 1; }
+        .grade-excellent .score-pct { color: #27ae60; }
+        .grade-good .score-pct { color: #1a535c; }
+        .grade-fair .score-pct { color: #a68a3a; }
+        .grade-poor .score-pct { color: #c0392b; }
+        .quiz-score-circle .score-label { font-size: 0.82rem; font-weight: 600; margin-top: 4px; color: #888; }
+        .quiz-grade-msg { font-size: 1.4rem; font-weight: 800; margin-bottom: 6px; color: #2d2d2d; }
+        .quiz-grade-sub { font-size: 0.95rem; color: #888; margin-bottom: 30px; }
+
+        .quiz-review-section { text-align: left; margin-bottom: 30px; }
+        .quiz-review-title { font-size: 0.88rem; font-weight: 700; color: #555; text-transform: uppercase; letter-spacing: 0.04em; margin-bottom: 12px; }
+        .quiz-review-item {
+            display: flex; align-items: flex-start; gap: 12px; padding: 12px 16px;
+            background: #fef5f4; border-radius: 10px; margin-bottom: 8px; border-left: 3px solid #c0392b;
+        }
+        .quiz-review-item .review-icon { flex-shrink: 0; margin-top: 2px; }
+        .quiz-review-item .review-text { font-size: 0.9rem; color: #555; line-height: 1.5; }
+        .quiz-review-item .review-text strong { color: #2d2d2d; }
+
+        .quiz-result-actions { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+        .quiz-btn {
+            padding: 12px 28px; border-radius: 10px; font-size: 0.95rem; font-weight: 700;
+            cursor: pointer; transition: all 0.2s ease; border: 2px solid transparent;
+        }
+        .quiz-btn:hover { transform: translateY(-2px); }
+        .quiz-btn-primary { background: linear-gradient(135deg, #1a535c, #2a7a87); color: white; }
+        .quiz-btn-primary:hover { box-shadow: 0 4px 12px rgba(26,83,92,0.3); }
+        .quiz-btn-secondary { background: white; color: #1a535c; border-color: #e0ddd5; }
+        .quiz-btn-secondary:hover { border-color: #1a535c; }
+        .quiz-btn-wrong-only { background: linear-gradient(135deg, #c0392b, #e74c3c); color: white; }
+        .quiz-btn-wrong-only:hover { box-shadow: 0 4px 12px rgba(192,57,43,0.3); }
+
+        .quiz-reset-wrap { text-align: center; margin-top: 20px; }
+        .quiz-reset-btn {
+            padding: 8px 20px; background: transparent; border: 1px solid #e0ddd5;
+            border-radius: 8px; font-size: 0.8rem; color: #aaa; cursor: pointer; transition: all 0.2s ease;
+        }
+        .quiz-reset-btn:hover { border-color: #c0392b; color: #c0392b; }
+
+        /* Streak badge animation */
+        .streak-badge { display: inline-block; animation: quizPop 0.4s ease; }
+
+        /* Confetti */
+        @keyframes confettiFall {
+            0% { transform: translateY(-100px) rotate(0deg); opacity: 1; }
+            100% { transform: translateY(600px) rotate(720deg); opacity: 0; }
+        }
+        .confetti-piece { position: fixed; width: 10px; height: 10px; top: -10px; z-index: 9999; animation: confettiFall 3s ease-out forwards; pointer-events: none; border-radius: 2px; }
+
+        /* Quiz print hide */
+        @media print { .quiz-container, #quizSection { display: none !important; } }
+
+        /* Quiz responsive */
+        @media (max-width: 768px) {
+            .quiz-modes-grid { grid-template-columns: 1fr; }
+            .quiz-answers.two-col { grid-template-columns: 1fr; }
+            .quiz-question { font-size: 1.15rem; }
+            .quiz-question-area { padding: 24px 18px; }
+            .quiz-mastery-mini { flex-direction: column; gap: 12px; }
+            .quiz-result-actions { flex-direction: column; }
+            .quiz-btn { width: 100%; }
+        }
+        @media (max-width: 480px) {
+            .quiz-mode-card { padding: 20px 16px; }
+            .quiz-score-circle { width: 130px; height: 130px; }
+            .quiz-score-circle .score-pct { font-size: 2.2rem; }
+        }
     </style>
 </head>
 <body class="lang-en">
@@ -1115,6 +1333,120 @@
             </div>
         </div>
 
+        <!-- ============================================================
+             SECTION 3: INTERACTIVE QUIZ
+             ============================================================ -->
+        <div class="section-block" id="quizSection">
+            <div class="section-header quiz-header">
+                <div class="section-icon">&#127891;</div>
+                <div class="section-titles">
+                    <h2 class="lang-en">Test Your Knowledge</h2>
+                    <h2 class="lang-ar" style="direction:rtl;">&#1575;&#1582;&#1578;&#1576;&#1585; &#1605;&#1593;&#1604;&#1608;&#1605;&#1575;&#1578;&#1603;</h2>
+                    <div class="section-titles__sub lang-en" style="color:#888; font-size:0.9rem;">Master the fasting rulings through smart repetition</div>
+                    <div class="section-titles__sub lang-ar" style="color:#888; font-size:0.9rem; direction:rtl;">&#1571;&#1578;&#1602;&#1606; &#1571;&#1581;&#1603;&#1575;&#1605; &#1575;&#1604;&#1589;&#1610;&#1575;&#1605; &#1576;&#1575;&#1604;&#1578;&#1603;&#1585;&#1575;&#1585; &#1575;&#1604;&#1584;&#1603;&#1610;</div>
+                </div>
+            </div>
+
+            <div class="quiz-container" id="quizContainer">
+                <!-- MODE SELECT SCREEN -->
+                <div class="quiz-screen active" id="quizModeSelect">
+                    <div class="quiz-mastery-mini" id="quizMasteryMini">
+                        <div class="mastery-stat ms-mastered">
+                            <div class="ms-value" id="msMastered">0</div>
+                            <div class="ms-label">Mastered</div>
+                        </div>
+                        <div class="mastery-stat">
+                            <div class="ms-value" id="msTotal">0/32</div>
+                            <div class="ms-label">Items Seen</div>
+                        </div>
+                        <div class="mastery-stat ms-streak">
+                            <div class="ms-value" id="msStreak">0</div>
+                            <div class="ms-label">Best Streak</div>
+                        </div>
+                        <div class="mastery-bar-wrap">
+                            <div class="quiz-mastery-bar"><div class="bar-fill" id="msBarFill" style="width:0%"></div></div>
+                            <div class="quiz-mastery-bar-label"><span id="msPct">0</span>% Mastery</div>
+                        </div>
+                    </div>
+
+                    <div class="quiz-modes-grid">
+                        <div class="quiz-mode-card mode-classify" data-mode="classify">
+                            <span class="mode-icon">&#9878;&#65039;</span>
+                            <div class="mode-title">Classify</div>
+                            <div class="mode-desc">Does it invalidate the fast or not? Sort each item into the correct category.</div>
+                            <span class="mode-badge">20 Questions</span>
+                        </div>
+                        <div class="quiz-mode-card mode-scenario" data-mode="scenario">
+                            <span class="mode-icon">&#128161;</span>
+                            <div class="mode-title">Scenarios</div>
+                            <div class="mode-desc">Real-life situations to test your ability to apply the rulings practically.</div>
+                            <span class="mode-badge">15 Questions</span>
+                        </div>
+                        <div class="quiz-mode-card mode-detail" data-mode="detail">
+                            <span class="mode-icon">&#128218;</span>
+                            <div class="mode-title">Detail Master</div>
+                            <div class="mode-desc">Deep-dive into conditions, exceptions and scholarly notes.</div>
+                            <span class="mode-badge">15 Questions</span>
+                        </div>
+                        <div class="quiz-mode-card mode-speed" data-mode="speed">
+                            <span class="mode-icon">&#9889;</span>
+                            <div class="mode-title">Speed Challenge</div>
+                            <div class="mode-desc">All 32 items with an 8-second timer per question. How fast can you go?</div>
+                            <span class="mode-badge">32 Questions &middot; Timed</span>
+                        </div>
+                    </div>
+
+                    <div class="quiz-reset-wrap">
+                        <button class="quiz-reset-btn" id="quizResetBtn">Reset All Progress</button>
+                    </div>
+                </div>
+
+                <!-- ACTIVE QUIZ SCREEN -->
+                <div class="quiz-screen" id="quizActive">
+                    <div class="quiz-topbar">
+                        <div class="quiz-progress-wrap">
+                            <div class="quiz-progress"><div class="progress-fill" id="qProgressFill" style="width:0%"></div></div>
+                            <div class="quiz-progress-text"><span id="qCurrent">1</span> of <span id="qTotal">20</span></div>
+                        </div>
+                        <div class="quiz-score-live" id="qScoreLive">0 correct</div>
+                        <div class="quiz-timer" id="qTimer" style="display:none;">8</div>
+                        <button class="quiz-quit-btn" id="qQuitBtn">Quit</button>
+                    </div>
+                    <div class="quiz-question-area">
+                        <div class="quiz-question-label" id="qLabel">CLASSIFY</div>
+                        <div class="quiz-question" id="qQuestion"></div>
+                        <div class="quiz-question-note" id="qNote"></div>
+                    </div>
+                    <div class="quiz-answers" id="qAnswers"></div>
+                    <div class="quiz-feedback" id="qFeedback">
+                        <div class="feedback-title" id="qFeedbackTitle"></div>
+                        <div class="feedback-text" id="qFeedbackText"></div>
+                    </div>
+                    <button class="quiz-next-btn" id="qNextBtn">Next Question</button>
+                </div>
+
+                <!-- RESULTS SCREEN -->
+                <div class="quiz-screen" id="quizResults">
+                    <div class="quiz-results-inner">
+                        <div class="quiz-score-circle" id="qScoreCircle">
+                            <div class="score-pct" id="qScorePct">0%</div>
+                            <div class="score-label" id="qScoreOf">0/20</div>
+                        </div>
+                        <div class="quiz-grade-msg" id="qGradeMsg">Well Done!</div>
+                        <div class="quiz-grade-sub" id="qGradeSub">Keep practicing to master all rulings.</div>
+                        <div class="quiz-review-section" id="qReviewSection" style="display:none;">
+                            <div class="quiz-review-title">Review Incorrect Answers</div>
+                            <div id="qReviewList"></div>
+                        </div>
+                        <div class="quiz-result-actions" id="qResultActions">
+                            <button class="quiz-btn quiz-btn-primary" id="qRetryBtn">Try Again</button>
+                            <button class="quiz-btn quiz-btn-secondary" id="qBackBtn">Back to Modes</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
     </div><!-- /.page-container -->
 
 
@@ -1246,6 +1578,642 @@
             window.scrollTo({ top: 0, behavior: 'smooth' });
         });
 
+    })();
+
+    /* ================================================================
+       QUIZ ENGINE - Fasting Rulings
+       ================================================================ */
+    (function() {
+        'use strict';
+        var STORAGE_KEY = 'fasting-quiz-mastery';
+        var STREAK_KEY = 'fasting-quiz-streak';
+
+        /* ── DATA: All 32 items ── */
+        var ITEMS = [
+            {id:'i1',  r:'Deliberate Intercourse During the Day of Fasting', inv:true, n:'Requires Kaffarah (severe expiation), making up the fast, and refraining from eating/drinking for the rest of the day.'},
+            {id:'i2',  r:'Deliberate Eating and Drinking During the Day of Fasting', inv:true, n:'Must refrain from eating/drinking for the rest of the day and make up the fast.'},
+            {id:'i3',  r:'Deliberately Inducing Vomiting', inv:true, n:''},
+            {id:'i4',  r:'Masturbation (Deliberate Ejaculation of Semen)', inv:true, n:'Whether by touching, direct contact, looking, or other means.'},
+            {id:'i5',  r:'Cupping (Hijama) & Phlebotomy', inv:true, n:'This is the preferred opinion.'},
+            {id:'i6',  r:'Menstruation & Postnatal Blood', inv:true, n:''},
+            {id:'i7',  r:'Upper Endoscopy (Bronchoscopy)', inv:true, n:'Invalidates if lubricated or accompanied by solutions such as saline.'},
+            {id:'i8',  r:'Nutritional Intravenous Injection', inv:true, n:''},
+            {id:'i9',  r:'Blood Transfusion', inv:true, n:''},
+            {id:'i10', r:'Smoking While Fasting', inv:true, n:''},
+            {id:'i11', r:'Losing Consciousness for the Entire Day', inv:true, n:'If he wakes up during the day even for a moment, his fast is valid.'},
+            {id:'i12', r:'Blood Donation', inv:true, n:''},
+            {id:'i13', r:'Kidney Dialysis', inv:true, n:'This is the preferred opinion.'},
+            {id:'i14', r:'Nebulizer Machine (Vaporizer) with Medications or Water', inv:true, n:'If only air, it does not break the fast.'},
+            {id:'v1',  r:'Lower Endoscopy (Colonoscopy)', inv:false, n:''},
+            {id:'v2',  r:'Non-Nutritive Injections', inv:false, n:''},
+            {id:'v3',  r:'Insulin & Antibiotics Injections', inv:false, n:''},
+            {id:'v4',  r:'Suppositories & Enemas', inv:false, n:''},
+            {id:'v5',  r:'Wound Disinfectants, Ointments & Perfumes', inv:false, n:''},
+            {id:'v6',  r:'Using Kohl & Henna', inv:false, n:''},
+            {id:'v7',  r:'Wet Dreams & Pre-Ejaculatory Fluid (Madhy)', inv:false, n:''},
+            {id:'v8',  r:'Ear or Eye Drops', inv:false, n:''},
+            {id:'v9',  r:'Using Toothpaste', inv:false, n:'Must be careful not to swallow any of it.'},
+            {id:'v10', r:'Whatever Enters The Body Unintentionally', inv:false, n:'Examples: road dust, flies, etc.'},
+            {id:'v11', r:'Swallowing Saliva', inv:false, n:''},
+            {id:'v12', r:'Blood Test & Oxygen Masks', inv:false, n:''},
+            {id:'v13', r:'Asthma Spray (Inhaler)', inv:false, n:'This is the preferred opinion.'},
+            {id:'v14', r:'Pills Placed Under The Tongue', inv:false, n:'Must be careful not to swallow any residue.'},
+            {id:'v15', r:'Incense (Bakhoor)', inv:false, n:'Inhaling Bakhoor directly is prohibited, merely smelling its fragrance is fine.'},
+            {id:'v16', r:'Minor Bleeding & Nosebleed', inv:false, n:''},
+            {id:'v17', r:'Swimming', inv:false, n:'Permissible if confident no water will enter stomach through mouth or nose.'},
+            {id:'v18', r:'Tooth Extraction & Filling', inv:false, n:'Must avoid swallowing any medicine or blood.'}
+        ];
+
+        /* ── DATA: Scenario questions ── */
+        var SCENARIOS = [
+            {q:'Ahmed accidentally swallowed a small insect while walking outdoors during Ramadan. Is his fast still valid?',
+             o:['Fast is invalidated \u2013 he swallowed something','Fast is still valid \u2013 it was unintentional','He must make up the day as a precaution','He should break his fast for the rest of the day'], c:1,
+             e:'Whatever enters the body unintentionally (road dust, flies, etc.) does not invalidate the fast.'},
+            {q:'Fatima needs to use her asthma inhaler because she is having difficulty breathing while fasting. What is the ruling?',
+             o:['Her fast is invalidated','Her fast is still valid (preferred opinion)','She should delay using it until Maghrib','She must make up the day'], c:1,
+             e:'Asthma spray (inhaler) does not invalidate the fast according to the preferred opinion.'},
+            {q:'Omar went for a routine blood test at the clinic while fasting. What is the ruling on his fast?',
+             o:['Fast is invalidated \u2013 blood was drawn','Fast is still valid','Only valid if less than one syringe','Must make up the day'], c:1,
+             e:'Blood tests (small amounts) and oxygen masks do not invalidate the fast.'},
+            {q:'Khalid decided to donate blood at a blood bank during Ramadan while fasting. What happens to his fast?',
+             o:['Fast is still valid \u2013 it is a good deed','Fast is invalidated','Valid if he feels fine afterwards','Only invalidated if he faints'], c:1,
+             e:'Blood donation invalidates the fast, similar to cupping (hijama).'},
+            {q:'Aisha felt nauseous and deliberately put her finger in her throat to make herself vomit while fasting. What is the ruling?',
+             o:['Fast is still valid \u2013 vomiting is natural','Fast is invalidated','Valid if she did not swallow anything back','Only invalidated during Ramadan'], c:1,
+             e:'Deliberately inducing vomiting invalidates the fast.'},
+            {q:'Ibrahim uses eye drops for a medical condition. Can he use them while fasting?',
+             o:['No, it invalidates the fast','Yes, it does not invalidate the fast','Only if prescribed by a doctor','Only one drop is allowed'], c:1,
+             e:'Ear and eye drops do not invalidate the fast.'},
+            {q:'Yusuf brushed his teeth with toothpaste during fasting hours. What is the ruling?',
+             o:['His fast is invalidated','Valid as long as he does not swallow any','Toothpaste is forbidden while fasting','He must rinse 3 times to be safe'], c:1,
+             e:'Using toothpaste does not invalidate the fast, but one should be careful not to swallow any of it.'},
+            {q:'Maryam is in the hospital and needs to receive a nutritional IV drip. Does this break her fast?',
+             o:['No, injections do not break the fast','Yes, nutritional IV invalidates the fast','Only if it contains sugar','Only if it is more than 500ml'], c:1,
+             e:'Nutritional intravenous injections invalidate the fast because they provide nourishment, unlike non-nutritive injections.'},
+            {q:'Hassan fainted early in the morning after making his intention to fast, but woke up at Dhuhr time. Is his fast valid?',
+             o:['Invalid \u2013 he lost consciousness','Valid \u2013 he woke up during the day','Must make up and pay Kaffarah','Valid only if he ate Suhoor'], c:1,
+             e:'If a fasting person loses consciousness but wakes up during the day, even for a moment, their fast is valid. It is only invalid if the fainting lasts the entire day.'},
+            {q:'Layla had cupping (hijama) done while fasting. What is the ruling?',
+             o:['Fast is still valid','Fast is invalidated (preferred opinion)','Valid if done after Asr','Only invalidated in Ramadan'], c:1,
+             e:'Cupping (hijama) and phlebotomy invalidate the fast according to the preferred opinion.'},
+            {q:'Bilal was prescribed suppositories by his doctor. Can he use them while fasting?',
+             o:['No, anything entering the body breaks the fast','Yes, suppositories do not invalidate the fast','Only allowed if medically necessary','Must break fast and make up the day'], c:1,
+             e:'Suppositories and enemas do not invalidate the fast.'},
+            {q:'Zaynab lit some Bakhoor (incense) in her home while fasting and its fragrance filled the room. Is her fast affected?',
+             o:['Yes, incense breaks the fast','No, as long as she does not deliberately inhale it','Only breaks fast if inhaled deeply','Only Oud is prohibited while fasting'], c:1,
+             e:'The prohibited thing when fasting is inhaling Bakhoor directly, not merely smelling its fragrance in the air.'},
+            {q:'Ali needed an insulin injection for his diabetes while fasting. What is the ruling?',
+             o:['Fast is invalidated \u2013 it is an injection','Fast is still valid','Must break fast and eat immediately','Only subcutaneous insulin is allowed'], c:1,
+             e:'Insulin and antibiotics injections are non-nutritive and do not invalidate the fast.'},
+            {q:'Huda went swimming on a hot day while fasting, being careful that no water enters her mouth or nose. Is her fast valid?',
+             o:['No, swimming always breaks the fast','Yes, if she is careful about water entering','Only in a pool, not the sea','Must make up the day as a precaution'], c:1,
+             e:'Swimming does not invalidate the fast as long as one is careful that no water enters the stomach through the mouth or nose.'},
+            {q:'Salim had a nosebleed while fasting. Is his fast still valid?',
+             o:['Invalidated \u2013 blood came out','Still valid \u2013 minor bleeding does not affect it','Must stop the fast immediately','Valid only if bleeding stops within minutes'], c:1,
+             e:'Minor bleeding and nosebleeds do not invalidate the fast.'},
+            {q:'Noor takes sublingual heart medication (pills placed under the tongue). Can she do this while fasting?',
+             o:['No, anything in the mouth breaks the fast','Yes, as long as she does not swallow any residue','Only in emergencies','Must dissolve in water first'], c:1,
+             e:'Pills placed under the tongue do not invalidate the fast, but one should be careful not to swallow any residue.'},
+            {q:'Tariq had an upper endoscopy and the scope was lubricated with a gel. Does this break his fast?',
+             o:['No, medical procedures do not break the fast','Yes, if lubricated or with solutions it invalidates','Only if done without anesthesia','Only breaks fast if swallowed'], c:1,
+             e:'Upper endoscopy invalidates the fast if the scope is lubricated or accompanied by solutions like saline.'},
+            {q:'Amina had a wet dream during a daytime nap while fasting in Ramadan. What is the ruling?',
+             o:['Her fast is invalidated','Her fast is still valid','She must perform ghusl and make up the day','She must pay Kaffarah'], c:1,
+             e:'Wet dreams and pre-ejaculatory fluid (Madhy) do not invalidate the fast as they are involuntary.'},
+            {q:'Jamal needed a blood transfusion at the hospital. Does this break his fast?',
+             o:['No, it is medical treatment','Yes, blood transfusion invalidates the fast','Only if more than one unit','Only invalid in obligatory fasts'], c:1,
+             e:'Blood transfusion invalidates the fast.'},
+            {q:'Khadijah applied henna to her hands and kohl to her eyes while fasting. Is her fast affected?',
+             o:['Yes, cosmetics break the fast','No, kohl and henna do not invalidate the fast','Only henna is allowed','Only kohl is allowed'], c:1,
+             e:'Using kohl and henna does not invalidate the fast.'}
+        ];
+
+        /* ── DATA: Detail questions ── */
+        var DETAILS = [
+            {q:'What additional obligation is required specifically for deliberate intercourse during the day of Ramadan?',
+             o:['Only making up the missed day','Kaffarah (severe expiation) + make up + refrain rest of day','Feeding ten poor people','Fasting three consecutive days'], c:1,
+             e:'Deliberate intercourse requires the severe Kaffarah in addition to making up the fast and refraining from eating/drinking for the rest of the day.'},
+            {q:'What makes "losing consciousness" while fasting unique compared to normal sleep?',
+             o:['Sleep always invalidates the fast','Losing consciousness invalidates only if it covers the entire day','Both invalidate the fast equally','Neither affects the fast'], c:1,
+             e:'If the person loses consciousness for the entire day, the fast is invalid. But if they wake up at any point during the day, even briefly, the fast remains valid.'},
+            {q:'What distinguishes a nutritional IV injection from a regular (non-nutritive) injection?',
+             o:['The needle size determines the ruling','Nutritional IVs invalidate; non-nutritive ones do not','Both types invalidate the fast','Neither type invalidates the fast'], c:1,
+             e:'Only nutritional intravenous injections invalidate the fast. Non-nutritive injections like antibiotics and insulin do not.'},
+            {q:'What condition makes a nebulizer (vaporizer) invalidate the fast?',
+             o:['Using it at any time invalidates the fast','Only if medications or water are added to it','Only if used more than twice a day','It never invalidates the fast'], c:1,
+             e:'If medications or water are added to the nebulizer, it invalidates the fast. If it uses only air, it does not.'},
+            {q:'What is the difference between blood donation and a blood test regarding fasting?',
+             o:['Both invalidate the fast','Neither invalidates the fast','Blood donation invalidates; blood test does not','Blood test invalidates; donation does not'], c:2,
+             e:'Blood donation involves a large amount of blood (similar to cupping) and invalidates the fast. A blood test takes only a small amount and does not.'},
+            {q:'What is the correct ruling about Bakhoor (incense) while fasting?',
+             o:['All incense is forbidden while fasting','Deliberately inhaling it is prohibited; merely smelling its fragrance is fine','It is completely permissible in all ways','Only certain types of incense are forbidden'], c:1,
+             e:'The prohibition is specifically about inhaling Bakhoor directly, not merely smelling its fragrance in the air.'},
+            {q:'Why is cupping (hijama) considered to invalidate the fast according to the preferred opinion?',
+             o:['Because it involves pain','Because a large amount of blood is extracted','Because it requires a wound on the skin','Because it is a cosmetic procedure'], c:1,
+             e:'Cupping invalidates the fast because a significant amount of blood is extracted. This is the preferred opinion among scholars.'},
+            {q:'What precaution should be taken when using toothpaste while fasting?',
+             o:['Do not brush teeth at all while fasting','Be careful not to swallow any of it','Only use miswak instead','Rinse with water seven times after'], c:1,
+             e:'Using toothpaste does not invalidate the fast, but one must be careful to avoid swallowing any of it.'},
+            {q:'What makes an upper endoscopy invalidate the fast while a lower endoscopy does not?',
+             o:['The duration of the procedure','Upper endoscopy with lubrication/solutions reaches the stomach area','The type of anesthesia used','Both actually invalidate the fast'], c:1,
+             e:'Upper endoscopy (bronchoscopy) invalidates when accompanied by lubricants or solutions. Lower endoscopy (colonoscopy) does not invalidate the fast.'},
+            {q:'If vomit comes up involuntarily (without the person inducing it), what is the ruling?',
+             o:['The fast is invalidated','The fast is still valid','Must refrain from eating rest of day','Must pay fidyah'], c:1,
+             e:'Only deliberately inducing vomiting invalidates the fast. Involuntary vomiting does not affect it.'},
+            {q:'How does deliberate eating/drinking differ from deliberate intercourse in terms of required actions?',
+             o:['Both have the same ruling \u2013 both require Kaffarah','Eating/drinking requires make up + refrain; intercourse also requires Kaffarah','Eating is less severe \u2013 only refrain rest of day','Both only require making up the fast'], c:1,
+             e:'Deliberate eating/drinking requires making up the fast and refraining for the rest of the day. Deliberate intercourse additionally requires the severe Kaffarah (expiation).'},
+            {q:'What is the ruling on swimming while fasting?',
+             o:['Swimming always invalidates the fast','Permissible if confident no water will enter stomach via mouth or nose','Only permissible in a swimming pool','Prohibited in all cases while fasting'], c:1,
+             e:'Swimming is permissible while fasting if the person is confident that no water will enter the stomach through the mouth or nose.'},
+            {q:'After a tooth extraction while fasting, what must the person be careful about?',
+             o:['Nothing \u2013 extraction invalidates the fast anyway','Must avoid swallowing any medicine or blood','Must break the fast immediately','Only the anesthesia injection matters'], c:1,
+             e:'Tooth extraction and filling do not invalidate the fast, but the person must be careful to avoid swallowing any medicine or blood.'},
+            {q:'What is the ruling on Kidney Dialysis while fasting?',
+             o:['Does not invalidate the fast','Invalidates the fast (preferred opinion)','Only invalidates if done for more than 2 hours','Scholars unanimously agree it is fine'], c:1,
+             e:'Kidney dialysis invalidates the fast. This is the preferred opinion among scholars.'},
+            {q:'What is the ruling regarding sublingual pills (placed under the tongue) while fasting?',
+             o:['They always invalidate the fast','They do not invalidate but must avoid swallowing residue','Only heart medications are allowed','Only one pill per day is allowed'], c:1,
+             e:'Pills placed under the tongue do not invalidate the fast, but one should be careful not to swallow any residue that may come from them.'}
+        ];
+
+        /* ── MASTERY SYSTEM ── */
+        function loadMastery() {
+            try { return JSON.parse(localStorage.getItem(STORAGE_KEY)) || {}; } catch(e) { return {}; }
+        }
+        function saveMastery(m) { localStorage.setItem(STORAGE_KEY, JSON.stringify(m)); }
+        function loadStreak() {
+            try { return JSON.parse(localStorage.getItem(STREAK_KEY)) || {best:0,current:0}; } catch(e) { return {best:0,current:0}; }
+        }
+        function saveStreak(s) { localStorage.setItem(STREAK_KEY, JSON.stringify(s)); }
+
+        function getMasteryLevel(id) { var m = loadMastery(); return m[id] || 0; }
+        function updateMasteryItem(id, correct) {
+            var m = loadMastery();
+            var cur = m[id] || 0;
+            if (correct) { m[id] = Math.min(cur + 1, 3); }
+            else { m[id] = Math.max(cur - 1, 0); }
+            saveMastery(m);
+        }
+        function getMasteryStats() {
+            var m = loadMastery();
+            var mastered = 0, seen = 0, total = 0;
+            ITEMS.forEach(function(item) {
+                var lv = m[item.id] || 0;
+                if (lv > 0) seen++;
+                if (lv >= 3) mastered++;
+                total += lv;
+            });
+            var pct = Math.round((total / (ITEMS.length * 3)) * 100);
+            return { mastered: mastered, seen: seen, pct: pct, total: ITEMS.length };
+        }
+
+        /* ── HELPERS ── */
+        function shuffle(arr) {
+            var a = arr.slice();
+            for (var i = a.length - 1; i > 0; i--) {
+                var j = Math.floor(Math.random() * (i + 1));
+                var t = a[i]; a[i] = a[j]; a[j] = t;
+            }
+            return a;
+        }
+        function $(id) { return document.getElementById(id); }
+
+        /* ── Select questions prioritizing low mastery ── */
+        function selectClassifyItems(count) {
+            var m = loadMastery();
+            var sorted = ITEMS.slice().sort(function(a, b) {
+                return (m[a.id] || 0) - (m[b.id] || 0);
+            });
+            // Take lower mastery items first, then shuffle within the selection
+            var selected = sorted.slice(0, count);
+            return shuffle(selected);
+        }
+
+        /* ── UI REFERENCES ── */
+        var screens = {
+            modeSelect: $('quizModeSelect'),
+            active: $('quizActive'),
+            results: $('quizResults')
+        };
+
+        function showScreen(name) {
+            Object.keys(screens).forEach(function(k) { screens[k].classList.remove('active'); });
+            screens[name].classList.add('active');
+            // Scroll quiz into view
+            $('quizSection').scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+
+        /* ── UPDATE DASHBOARD ── */
+        function updateDashboard() {
+            var s = getMasteryStats();
+            var st = loadStreak();
+            $('msMastered').textContent = s.mastered;
+            $('msTotal').textContent = s.seen + '/' + s.total;
+            $('msStreak').textContent = st.best;
+            $('msBarFill').style.width = s.pct + '%';
+            $('msPct').textContent = s.pct;
+        }
+
+        /* ── QUIZ STATE ── */
+        var quiz = {
+            mode: '', questions: [], current: 0, score: 0,
+            answered: false, timer: null, timerVal: 0,
+            wrongItems: [], currentStreak: 0
+        };
+
+        /* ── BUILD QUESTIONS ── */
+        function buildClassify(count) {
+            var items = selectClassifyItems(count);
+            return items.map(function(item) {
+                return {
+                    type: 'classify', label: 'CLASSIFY THIS ITEM',
+                    q: item.r, itemId: item.id,
+                    correctIdx: item.inv ? 0 : 1,
+                    options: ['Invalidates the Fast', 'Does NOT Invalidate the Fast'],
+                    explain: item.inv
+                        ? 'Correct! ' + item.r + ' INVALIDATES the fast.' + (item.n ? ' Note: ' + item.n : '')
+                        : 'Correct! ' + item.r + ' does NOT invalidate the fast.' + (item.n ? ' Note: ' + item.n : '')
+                };
+            });
+        }
+        function buildScenarios(count) {
+            var pool = shuffle(SCENARIOS).slice(0, count);
+            return pool.map(function(s) {
+                return { type: 'scenario', label: 'SCENARIO', q: s.q, options: s.o, correctIdx: s.c, explain: s.e };
+            });
+        }
+        function buildDetails(count) {
+            var pool = shuffle(DETAILS).slice(0, count);
+            return pool.map(function(d) {
+                return { type: 'detail', label: 'DETAIL QUESTION', q: d.q, options: d.o, correctIdx: d.c, explain: d.e };
+            });
+        }
+        function buildSpeed() {
+            var items = shuffle(ITEMS.slice());
+            return items.map(function(item) {
+                return {
+                    type: 'speed', label: 'SPEED ROUND',
+                    q: item.r, itemId: item.id,
+                    correctIdx: item.inv ? 0 : 1,
+                    options: ['Invalidates', 'Does NOT Invalidate'],
+                    explain: item.inv
+                        ? item.r + ' INVALIDATES the fast.' + (item.n ? ' ' + item.n : '')
+                        : item.r + ' does NOT invalidate the fast.' + (item.n ? ' ' + item.n : '')
+                };
+            });
+        }
+
+        /* ── START QUIZ ── */
+        function startQuiz(mode) {
+            quiz.mode = mode;
+            quiz.current = 0;
+            quiz.score = 0;
+            quiz.answered = false;
+            quiz.wrongItems = [];
+            quiz.currentStreak = 0;
+
+            switch (mode) {
+                case 'classify': quiz.questions = buildClassify(20); break;
+                case 'scenario': quiz.questions = buildScenarios(15); break;
+                case 'detail':   quiz.questions = buildDetails(15); break;
+                case 'speed':    quiz.questions = buildSpeed(); break;
+            }
+
+            $('qTotal').textContent = quiz.questions.length;
+            $('qTimer').style.display = mode === 'speed' ? '' : 'none';
+            showScreen('active');
+            renderQuestion();
+        }
+
+        /* ── RENDER QUESTION ── */
+        function renderQuestion() {
+            var q = quiz.questions[quiz.current];
+            quiz.answered = false;
+
+            // Update progress
+            var pct = ((quiz.current) / quiz.questions.length) * 100;
+            $('qProgressFill').style.width = pct + '%';
+            $('qCurrent').textContent = quiz.current + 1;
+            $('qScoreLive').textContent = quiz.score + ' correct';
+
+            // Question text
+            $('qLabel').textContent = q.label;
+            $('qQuestion').textContent = q.q;
+            $('qNote').textContent = '';
+
+            // Hide feedback & next
+            $('qFeedback').classList.remove('visible', 'feedback-correct', 'feedback-wrong');
+            $('qFeedback').style.display = '';
+            $('qNextBtn').classList.remove('visible');
+
+            // Build answers
+            var answersDiv = $('qAnswers');
+            answersDiv.innerHTML = '';
+            answersDiv.className = 'quiz-answers';
+
+            if (q.type === 'classify' || q.type === 'speed') {
+                answersDiv.classList.add('two-col');
+                q.options.forEach(function(opt, idx) {
+                    var btn = document.createElement('button');
+                    btn.className = 'quiz-answer-btn classify-btn ' + (idx === 0 ? 'btn-invalidates' : 'btn-valid');
+                    btn.innerHTML = '<span class="answer-key">' + (idx === 0 ? '\u2716' : '\u2714') + '</span><span>' + opt + '</span>';
+                    btn.addEventListener('click', function() { handleAnswer(idx); });
+                    answersDiv.appendChild(btn);
+                });
+            } else {
+                var keys = ['A', 'B', 'C', 'D'];
+                q.options.forEach(function(opt, idx) {
+                    var btn = document.createElement('button');
+                    btn.className = 'quiz-answer-btn';
+                    btn.innerHTML = '<span class="answer-key">' + keys[idx] + '</span><span>' + opt + '</span>';
+                    btn.addEventListener('click', function() { handleAnswer(idx); });
+                    answersDiv.appendChild(btn);
+                });
+            }
+
+            // Timer for speed mode
+            if (quiz.mode === 'speed') { startTimer(); }
+        }
+
+        /* ── TIMER ── */
+        function startTimer() {
+            clearInterval(quiz.timer);
+            quiz.timerVal = 8;
+            $('qTimer').textContent = quiz.timerVal;
+            $('qTimer').classList.remove('warning');
+            quiz.timer = setInterval(function() {
+                quiz.timerVal--;
+                $('qTimer').textContent = quiz.timerVal;
+                if (quiz.timerVal <= 3) $('qTimer').classList.add('warning');
+                if (quiz.timerVal <= 0) {
+                    clearInterval(quiz.timer);
+                    handleAnswer(-1); // Time's up = wrong
+                }
+            }, 1000);
+        }
+
+        /* ── HANDLE ANSWER ── */
+        function handleAnswer(chosenIdx) {
+            if (quiz.answered) return;
+            quiz.answered = true;
+            clearInterval(quiz.timer);
+
+            var q = quiz.questions[quiz.current];
+            var isCorrect = chosenIdx === q.correctIdx;
+            var btns = $('qAnswers').querySelectorAll('.quiz-answer-btn');
+
+            // Update mastery for classify/speed
+            if (q.itemId) { updateMasteryItem(q.itemId, isCorrect); }
+
+            // Update streak
+            var streakData = loadStreak();
+            if (isCorrect) {
+                quiz.score++;
+                quiz.currentStreak++;
+                if (quiz.currentStreak > streakData.best) {
+                    streakData.best = quiz.currentStreak;
+                    saveStreak(streakData);
+                }
+            } else {
+                quiz.currentStreak = 0;
+                quiz.wrongItems.push({
+                    question: q.q,
+                    correct: q.options[q.correctIdx],
+                    explain: q.explain
+                });
+            }
+
+            // Highlight buttons
+            btns.forEach(function(btn, idx) {
+                btn.classList.add('disabled');
+                if (idx === q.correctIdx) btn.classList.add('correct');
+                if (idx === chosenIdx && !isCorrect) btn.classList.add('wrong');
+            });
+
+            // Show feedback
+            var fb = $('qFeedback');
+            fb.classList.remove('feedback-correct', 'feedback-wrong');
+            fb.classList.add('visible', isCorrect ? 'feedback-correct' : 'feedback-wrong');
+
+            if (isCorrect) {
+                var praise = ['Correct!', 'Well done!', 'Exactly right!', 'Perfect!', 'You got it!'];
+                $('qFeedbackTitle').textContent = praise[Math.floor(Math.random() * praise.length)];
+                if (quiz.currentStreak >= 3) {
+                    $('qFeedbackTitle').textContent += ' \ud83d\udd25 ' + quiz.currentStreak + ' streak!';
+                }
+            } else {
+                var miss = chosenIdx === -1 ? "Time's up!" : 'Not quite!';
+                $('qFeedbackTitle').textContent = miss;
+            }
+            $('qFeedbackText').textContent = q.explain;
+
+            $('qScoreLive').textContent = quiz.score + ' correct';
+
+            // Show next button (auto-advance in speed mode after short delay)
+            if (quiz.mode === 'speed') {
+                setTimeout(function() { nextQuestion(); }, 1500);
+            } else {
+                $('qNextBtn').classList.add('visible');
+            }
+        }
+
+        /* ── NEXT QUESTION ── */
+        function nextQuestion() {
+            quiz.current++;
+            if (quiz.current >= quiz.questions.length) {
+                showResults();
+            } else {
+                renderQuestion();
+            }
+        }
+
+        /* ── SHOW RESULTS ── */
+        function showResults() {
+            clearInterval(quiz.timer);
+            var total = quiz.questions.length;
+            var pct = Math.round((quiz.score / total) * 100);
+
+            $('qProgressFill').style.width = '100%';
+
+            // Score circle
+            var circle = $('qScoreCircle');
+            circle.className = 'quiz-score-circle';
+            var grade;
+            if (pct >= 90) { grade = 'excellent'; }
+            else if (pct >= 70) { grade = 'good'; }
+            else if (pct >= 50) { grade = 'fair'; }
+            else { grade = 'poor'; }
+            circle.classList.add('grade-' + grade);
+            $('qScorePct').textContent = pct + '%';
+            $('qScoreOf').textContent = quiz.score + '/' + total;
+
+            // Grade message
+            var msgs = {
+                excellent: ['Outstanding!', 'You clearly know these rulings well. Keep it up!'],
+                good: ['Great job!', 'You have a solid understanding. A bit more practice and you will master them all!'],
+                fair: ['Good effort!', 'Review the items you missed and try again to strengthen your knowledge.'],
+                poor: ['Keep learning!', 'Each attempt helps you memorize. Focus on the items below and try again.']
+            };
+            $('qGradeMsg').textContent = msgs[grade][0];
+            $('qGradeSub').textContent = msgs[grade][1];
+
+            // Review missed items
+            var reviewSection = $('qReviewSection');
+            var reviewList = $('qReviewList');
+            reviewList.innerHTML = '';
+            if (quiz.wrongItems.length > 0) {
+                reviewSection.style.display = '';
+                quiz.wrongItems.forEach(function(item) {
+                    var div = document.createElement('div');
+                    div.className = 'quiz-review-item';
+                    div.innerHTML = '<span class="review-icon">\u274c</span>' +
+                        '<div class="review-text"><strong>' + item.question + '</strong><br>' +
+                        'Correct answer: ' + item.correct + '<br>' +
+                        '<em>' + item.explain + '</em></div>';
+                    reviewList.appendChild(div);
+                });
+            } else {
+                reviewSection.style.display = 'none';
+            }
+
+            // Retry wrong only button
+            var actions = $('qResultActions');
+            actions.innerHTML = '';
+            var retryBtn = document.createElement('button');
+            retryBtn.className = 'quiz-btn quiz-btn-primary';
+            retryBtn.textContent = 'Try Again';
+            retryBtn.addEventListener('click', function() { startQuiz(quiz.mode); });
+            actions.appendChild(retryBtn);
+
+            if (quiz.wrongItems.length > 0 && (quiz.mode === 'classify' || quiz.mode === 'speed')) {
+                var wrongBtn = document.createElement('button');
+                wrongBtn.className = 'quiz-btn quiz-btn-wrong-only';
+                wrongBtn.textContent = 'Practice Missed Items (' + quiz.wrongItems.length + ')';
+                wrongBtn.addEventListener('click', function() { retryWrongOnly(); });
+                actions.appendChild(wrongBtn);
+            }
+
+            var backBtn = document.createElement('button');
+            backBtn.className = 'quiz-btn quiz-btn-secondary';
+            backBtn.textContent = 'Back to Modes';
+            backBtn.addEventListener('click', function() { updateDashboard(); showScreen('modeSelect'); });
+            actions.appendChild(backBtn);
+
+            // Confetti for perfect/excellent scores
+            if (pct >= 90) { launchConfetti(); }
+
+            showScreen('results');
+            updateDashboard();
+        }
+
+        /* ── RETRY WRONG ONLY ── */
+        function retryWrongOnly() {
+            // Rebuild questions from wrong items only
+            var wrongQs = quiz.wrongItems.map(function(w) {
+                // Find matching item
+                var found = ITEMS.find(function(item) { return item.r === w.question; });
+                if (found) {
+                    return {
+                        type: 'classify', label: 'PRACTICE: MISSED ITEM',
+                        q: found.r, itemId: found.id,
+                        correctIdx: found.inv ? 0 : 1,
+                        options: ['Invalidates the Fast', 'Does NOT Invalidate the Fast'],
+                        explain: found.inv
+                            ? found.r + ' INVALIDATES the fast.' + (found.n ? ' Note: ' + found.n : '')
+                            : found.r + ' does NOT invalidate the fast.' + (found.n ? ' Note: ' + found.n : '')
+                    };
+                }
+                return null;
+            }).filter(Boolean);
+
+            if (wrongQs.length === 0) { startQuiz(quiz.mode); return; }
+
+            quiz.questions = shuffle(wrongQs);
+            quiz.current = 0;
+            quiz.score = 0;
+            quiz.answered = false;
+            quiz.wrongItems = [];
+            quiz.currentStreak = 0;
+            $('qTotal').textContent = quiz.questions.length;
+            $('qTimer').style.display = 'none';
+            showScreen('active');
+            renderQuestion();
+        }
+
+        /* ── CONFETTI ── */
+        function launchConfetti() {
+            var colors = ['#27ae60', '#c9a84c', '#1a535c', '#c0392b', '#2ecc71', '#f5e6b8'];
+            for (var i = 0; i < 50; i++) {
+                (function(i) {
+                    setTimeout(function() {
+                        var el = document.createElement('div');
+                        el.className = 'confetti-piece';
+                        el.style.left = Math.random() * 100 + 'vw';
+                        el.style.background = colors[Math.floor(Math.random() * colors.length)];
+                        el.style.animationDuration = (2 + Math.random() * 2) + 's';
+                        el.style.animationDelay = '0s';
+                        el.style.width = (6 + Math.random() * 8) + 'px';
+                        el.style.height = (6 + Math.random() * 8) + 'px';
+                        if (Math.random() > 0.5) el.style.borderRadius = '50%';
+                        document.body.appendChild(el);
+                        setTimeout(function() { el.remove(); }, 4000);
+                    }, i * 40);
+                })(i);
+            }
+        }
+
+        /* ── EVENT LISTENERS ── */
+        // Mode cards
+        document.querySelectorAll('.quiz-mode-card').forEach(function(card) {
+            card.addEventListener('click', function() {
+                var mode = card.getAttribute('data-mode');
+                startQuiz(mode);
+            });
+        });
+
+        // Next button
+        $('qNextBtn').addEventListener('click', nextQuestion);
+
+        // Quit button
+        $('qQuitBtn').addEventListener('click', function() {
+            clearInterval(quiz.timer);
+            updateDashboard();
+            showScreen('modeSelect');
+        });
+
+        // Reset progress
+        $('quizResetBtn').addEventListener('click', function() {
+            if (confirm('Reset all quiz progress? This will clear your mastery data and streak.')) {
+                localStorage.removeItem(STORAGE_KEY);
+                localStorage.removeItem(STREAK_KEY);
+                updateDashboard();
+            }
+        });
+
+        // Keyboard support
+        document.addEventListener('keydown', function(e) {
+            if (!screens.active.classList.contains('active')) return;
+            if (quiz.answered && (e.key === 'Enter' || e.key === ' ')) {
+                e.preventDefault();
+                nextQuestion();
+                return;
+            }
+            if (quiz.answered) return;
+            var q = quiz.questions[quiz.current];
+            if (q.type === 'classify' || q.type === 'speed') {
+                if (e.key === '1' || e.key === 'ArrowLeft') handleAnswer(0);
+                if (e.key === '2' || e.key === 'ArrowRight') handleAnswer(1);
+            } else {
+                if (e.key === '1' || e.key === 'a' || e.key === 'A') handleAnswer(0);
+                if (e.key === '2' || e.key === 'b' || e.key === 'B') handleAnswer(1);
+                if (e.key === '3' || e.key === 'c' || e.key === 'C') handleAnswer(2);
+                if (e.key === '4' || e.key === 'd' || e.key === 'D') handleAnswer(3);
+            }
+        });
+
+        // Init dashboard
+        updateDashboard();
     })();
     </script>
     <script src="../js/main.js"></script>
